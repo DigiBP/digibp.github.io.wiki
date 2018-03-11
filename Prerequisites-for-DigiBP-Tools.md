@@ -1,5 +1,5 @@
 ## Camunda-based Projects
-To run the provided projects containing the Camunda workflow engine locally, the Java Development Kit 8 (1.8.0) must be installed on your machine.
+The Java Development Kit 8 (1.8.0) must be installed on your machine to run the provided projects containing the Camunda workflow engine locally.
 
 > Note: Currently only JDK version 8 (1.8.0) is supported
 
