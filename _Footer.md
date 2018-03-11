@@ -1,4 +1,5 @@
-**A FHNW Original Production**  
+**© FHNW - DigiBP - Digitalisation of Business Processes.**
+
 [![DigiBP GitHub](https://img.shields.io/badge/DigiBP-GitHub-lightgrey.svg)](https://github.com/DigiBP)
 [![DigiBP Portal](https://img.shields.io/badge/DigiBP-Portal-brightgreen.svg)](https://digibp.github.io)
 [![DigiBP Wiki](https://img.shields.io/badge/DigiBP-Wiki-yellow.svg)](https://github.com/DigiBP/digibp.github.io/wiki)
