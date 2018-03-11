@@ -1,5 +1,6 @@
-## Camunda-based Projects
-The Java Development Kit 8 (1.8.0) must be installed on your machine to run the provided projects containing the Camunda workflow engine locally.
+## Java-based Projects
+The Java Development Kit 8 (1.8.0) must be installed on your machine to run the provided projects containing:
+- Camunda Workflow Engine
 
 > Note: Currently only JDK version 8 (1.8.0) is supported
 
@@ -9,7 +10,7 @@ If JDK 8 (1.8.0) is not installed on your local machine, then you can download i
 ![](https://github.com/DigiBP/digibp.github.io/blob/master/images/JDK%20Download.png)
 
 ### JAVA_HOME
-For completing the JDK 8 (1.8.0) installation which is required form Camunda-based projects, the JAVA_HOME environment variable must be set.
+For completing the JDK 8 (1.8.0) installation which is required form Java-based projects, the JAVA_HOME environment variable must be set.
 
 > Note: The following instruction has been taken from [http://www.baeldung.com/java-home-on-windows-7-8-10-mac-os-x-linux](http://www.baeldung.com/java-home-on-windows-7-8-10-mac-os-x-linux).
 
