@@ -1,3 +1,3 @@
-* [Home](Home)
-* [Prerequisites](Prerequisites)
-* [Getting Started](Getting-Started)
+[Home](Home)
+[Prerequisites](Prerequisites)
+[Getting Started](Getting-Started)
