@@ -25,7 +25,7 @@ To run the Camunda Spring Boot template engine locally (later on Heroku), downlo
 
 Extract the ZIP file and copy its content to the folder of your new project:
 
-![](https://digibp.github.io/images/wiki/2018-03-13_13h45_39.png)
+![](https://digibp.github.io/images/wiki/digibp-camunda-template-stucture.png)
 
 ### Configuration
 
