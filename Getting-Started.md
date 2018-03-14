@@ -75,3 +75,42 @@ Based on the default configuration in the `application.yaml`, the admin username
 
 ## Stage 2: Modelling the workflow
 
+Try to model the Food Service process using the Camunda modeller.
+
+> If you just copy existing files, make sure that you create new ids for the process and the messages.
+
+Model the process as follows and check `executable`:
+
+![](https://digibp.github.io/images/wiki/2018-03-13_15h44_28.png)
+
+You may have to generate a new `message`, if you have a message start event:
+
+![](https://digibp.github.io/images/wiki/2018-03-13_15h46_11.png)
+
+Define some form fields (workflow variables) on the start event:
+
+![](https://digibp.github.io/images/wiki/2018-03-13_15h44_46.png)
+
+You may want to assign a user group to a user task:
+
+![](https://digibp.github.io/images/wiki/2018-03-13_15h44_56.png)
+
+Besides, you also want to reuse the fields (workflow variables) here:
+
+![](https://digibp.github.io/images/wiki/2018-03-13_15h45_09.png)
+
+You may want to assign a user group to a user task:
+
+![](https://digibp.github.io/images/wiki/2018-03-13_15h45_20.png)
+
+Besides, you also want to reuse the fields (workflow variables) here - form fields can also be made read-only:
+
+![](https://digibp.github.io/images/wiki/2018-03-13_15h45_27.png)
+
+You may want to assign a user group to a user task:
+
+![](https://digibp.github.io/images/wiki/2018-03-13_15h45_36.png)
+
+Finally, you also want to reuse the fields (workflow variables) here as well - form fields can also be made read-only:
+
+![](https://digibp.github.io/images/wiki/2018-03-13_15h45_42.png)
