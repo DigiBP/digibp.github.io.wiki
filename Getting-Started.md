@@ -6,3 +6,4 @@ This getting-started can be used to create a fresh Camunda-based workflow includ
 
 > To locally run the Camunda project template using the Maven wrapper, the Java development kit (JDK) must be installed and configured as [described in the prerequisites](Prerequisites).
 
+Test
