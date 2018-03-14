@@ -7,7 +7,7 @@ The Java Development Kit 8 (1.8.0) must be installed on your machine to run the 
 ### Download Java Development Kit 8 (1.8.0)
 If JDK 8 (1.8.0) is not installed on your local machine, then you can download it from [http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html). Download and install JDK 8 (1.8.0) for your operating system.
 
-![](https://github.com/DigiBP/digibp.github.io/blob/master/images/JDK%20Download.png)
+![](https://github.com/DigiBP/digibp.github.io/blob/master/images/wiki/JDK%20Download.png)
 
 ### JAVA_HOME
 For completing the JDK 8 (1.8.0) installation which is required form Java-based projects, the JAVA_HOME environment variable must be set.
@@ -19,12 +19,12 @@ For completing the JDK 8 (1.8.0) installation which is required form Java-based 
 2. In the shown options, select the View advanced system settings link
 3. Under the Advanced tab, click Environment Variables
 
-   ![Environment Variables Windows](https://github.com/DigiBP/digibp.github.io/blob/master/images/Environment%20Variables%20Windows.png)
+   ![Environment Variables Windows](https://github.com/DigiBP/digibp.github.io/blob/master/images/wiki/Environment%20Variables%20Windows.png)
 
 4. In the System variables section, click New (or User variables for single user setting)
 5. Set JAVA_HOME as the Variable name and the path to the JDK installation as the Variable value and click OK
 
-   ![](https://github.com/DigiBP/digibp.github.io/blob/master/images/JAVA_HOME%20Windows.png)
+   ![](https://github.com/DigiBP/digibp.github.io/blob/master/images/wiki/JAVA_HOME%20Windows.png)
 
 6. Click OK and click Apply to apply the changes
 
