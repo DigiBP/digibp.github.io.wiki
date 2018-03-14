@@ -5,7 +5,14 @@ This getting-started can be used to create a fresh Camunda-based workflow includ
     - [Configuration](#configuration)
     - [First Compilation and Boot](#first-compilation-and-boot)
     - [Camunda Web App](#camunda-web-app)
-- [Stage 2: Modelling the workflow](#stage-2-modelling-the-workflow)
+- [Stage 2: Modelling the Workflow](#stage-2-modelling-the-workflow)
+    - [Workflow Modelling](#workflow-modelling)
+    - [Re-Compilation and Re-Boot](#re-compilation-and-re-boot)
+    - [Camunda Tasklist](#camunda-tasklist)
+- [Stage 3 - optional: Users and Groups](#stage-3---optional-users-and-groups)
+    - [Enable Authorisation](#enable-authorisation)
+    - [Define Users and Groups](#define-users-and-groups)
+    - [Define Authorisations](#define-authorisations)
 
 ## Stage 1: Running the Camunda Template
 
@@ -73,11 +80,13 @@ Once the server has been started, the web-based Camunda web app (tasklist, cockp
 
 Based on the default configuration in the `application.yaml`, the admin username is `demo`, and the password is as well `demo`.
 
-## Stage 2: Modelling the workflow
+## Stage 2: Modelling the Workflow
 
 Try to model the Food Service process using the Camunda modeller.
 
 > If you just copy existing files, make sure that you create new ids for the process and the messages.
+
+### Workflow Modelling
 
 Model the process as follows and check `executable`:
 
@@ -114,3 +123,65 @@ You may want to assign a user group to a user task:
 Finally, you also want to reuse the fields (workflow variables) here as well - form fields can also be made read-only:
 
 ![](https://digibp.github.io/images/wiki/2018-03-13_15h45_42.png)
+
+### Re-Compilation and Re-Boot
+
+Restart and recompile the Camunda Spring Boot microservice.
+- On a Windows-based system use the `mvnw.cmd` file to run the application.
+- On a OS X and Linux based system use the `mvnw` file.
+
+### Camunda Tasklist
+
+Once the server has been started, the web-based Camunda web app (tasklist, cockpit, admin) can be requested: [https://localhost:8080/](https://localhost:8080/)
+
+Go to the Camunda tasklist and start the modelled workflow.
+
+## Stage 3 - optional: Users and Groups
+
+In the following we are going to create some users and groups in the Camunda admin, to reflect the group assignments in the previous workflow modelling stage.
+
+### Enable Authorisation
+
+Per default, the authorisation has been disabled in the Camunda template. Since we are going to use users and groups, the authorisation should be enabled:
+
+```YAML
+camunda:
+  bpm:
+    admin-user:
+      id: demo
+      password: demo
+    filter:
+      create: All Tasks
+    authorization:
+      enabled: true
+```
+
+### Define Users and Groups
+
+First, we are going to create three groups - assistant, chef and courier:
+
+![](https://digibp.github.io/images/wiki/2018-03-13_15h41_04.png)
+
+Then we create three users and assign them to the groups - Beppe (assistant), Matteo (chef) and Silvio (courier):
+
+![](https://digibp.github.io/images/wiki/2018-03-13_15h41_21.png)
+
+### Define Authorisations
+
+As a next step, we are going to give some rights (authorisations) to the groups and users.
+
+First, we define which group has access to which Camunda application (Resource ID: tasklist):
+
+![](https://digibp.github.io/images/wiki/2018-03-13_15h41_32.png)
+
+Then, we define which filter the groups can see in the tasklist:
+
+![](https://digibp.github.io/images/wiki/2018-03-13_15h41_43.png)
+
+Next, we define who can do what concerning process definitions:
+
+![](https://digibp.github.io/images/wiki/2018-03-13_15h42_05.png)
+
+And finally, the assistant group can start a process (create an instance):
+
+![](https://digibp.github.io/images/wiki/2018-03-13_15h42_11.png)
