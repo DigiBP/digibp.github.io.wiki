@@ -9,7 +9,7 @@ This getting-started can be used to create a fresh Camunda-based workflow includ
     - [Workflow Modelling](#workflow-modelling)
     - [Re-Compilation and Re-Boot](#re-compilation-and-re-boot)
     - [Camunda Tasklist](#camunda-tasklist)
-- [Stage 3 - optional: Users and Groups](#stage-3---optional-users-and-groups)
+- [Stage 3: Users and Groups](#stage-3-users-and-groups)
     - [Enable Authorisation](#enable-authorisation)
     - [Define Users and Groups](#define-users-and-groups)
     - [Define Authorisations](#define-authorisations)
@@ -140,7 +140,7 @@ Once the server has been started, the web-based Camunda web app (tasklist, cockp
 
 Go to the Camunda tasklist and start the modelled workflow.
 
-## Stage 3 - optional: Users and Groups
+## Stage 3: Users and Groups
 
 In the following we are going to create some users and groups in the Camunda admin, to reflect the group assignments in the previous workflow modelling stage.
 
