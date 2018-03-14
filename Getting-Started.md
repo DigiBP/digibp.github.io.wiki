@@ -13,6 +13,10 @@ This getting-started can be used to create a fresh Camunda-based workflow includ
     - [Enable Authorisation](#enable-authorisation)
     - [Define Users and Groups](#define-users-and-groups)
     - [Define Authorisations](#define-authorisations)
+- [Stage 4: Heroku PaaS Deployment](#stage-4-heroku-paas-deployment)
+    - [New Heroku App](#new-heroku-app)
+    - [GitHub-based Deployment](#github-based-deployment)
+    - [Logs and Camunda on Heroku](#logs-and-camunda-on-heroku)
 
 ## Stage 1: Running the Camunda Template
 
@@ -185,3 +189,45 @@ Next, we define who can do what concerning process definitions:
 And finally, the assistant group can start a process (create an instance):
 
 ![](https://digibp.github.io/images/wiki/2018-03-13_15h42_11.png)
+
+## Stage 4: Heroku PaaS Deployment
+
+In this final step, we are going to the deploy our `digibp-camunda-template` based project to Heroku PaaS using a GitHub repository.
+
+Commit and push your changes to a GitHub repository, which you have admin access.
+
+> Please make sure, if you are working in a team, that only one person is committing and pushing the changes to the repository.
+
+### New Heroku App
+
+If haven't already registered to the Heroku PaaS, you have to do so first. Then you can create a new App as shown here (use a different name):
+
+![](https://digibp.github.io/images/wiki/2018-03-13_15h57_24.png)
+
+Since `digibp-camunda-template` is preconfigured in a way that on Heroku a Postgres database is used, you will have to add the Heroku Postgres add-on:
+
+![](https://digibp.github.io/images/wiki/2018-03-13_15h57_49.png)
+
+### GitHub-based Deployment
+
+Then switch to `deploy`, use the GitHub deployment method, and you may have to authorise Heroku to access your GitHub account:
+
+![](https://digibp.github.io/images/wiki/2018-03-13_15h58_16.png)
+
+Search for your GitHub repository and connect it:
+
+![](https://digibp.github.io/images/wiki/2018-03-13_15h59_26.png)
+
+Finally, you can press the button `Deploy Branch` to trigger the deployment process:
+
+![](https://digibp.github.io/images/wiki/2018-03-13_15h59_37.png)
+
+### Logs and Camunda on Heroku
+
+You may want to have a look at the current Logs, which you can find under `more`:
+
+![](https://digibp.github.io/images/wiki/2018-03-13_16h01_00.png)
+
+After the `state changed from starting to up`, you can open the app by using the button `open app`. You should see the Camunda login view:
+
+![](https://digibp.github.io/images/wiki/2018-03-13_16h01_13.png)
