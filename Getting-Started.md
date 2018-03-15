@@ -146,7 +146,7 @@ In the following we are going to create some users and groups in the Camunda adm
 
 ### Enable Authorisation
 
-Per default, the authorisation has been disabled in the Camunda template. Since we are going to use users and groups, the authorisation should be enabled:
+Per default, the authorisation has been disabled in the Camunda template. Since we are going to use users and groups, the authorisation should be enabled in the `application.yaml` file:
 
 ```YAML
 camunda:
