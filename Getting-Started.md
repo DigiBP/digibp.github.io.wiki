@@ -80,7 +80,7 @@ Some common errors are:
 
 ### Camunda Web App
 
-Once the server has been started, the web-based Camunda web app (tasklist, cockpit, admin) can be requested: [https://localhost:8080/](https://localhost:8080/)
+Once the server has been started, the web-based Camunda web app (tasklist, cockpit, admin) can be requested: [http://localhost:8080/](http://localhost:8080/)
 
 Based on the default configuration in the `application.yaml`, the admin username is `demo`, and the password is as well `demo`.
 
