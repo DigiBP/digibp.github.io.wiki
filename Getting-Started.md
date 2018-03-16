@@ -158,9 +158,9 @@ Save your model under `src\main\resources\modelling` to get collected by the Cam
 ## 4. Testing
 
 There are three options for testing your workflow models using the Camunda engine. You can select just one option or a combination of it.
-- [Option A](#Option-A-Local) is the local testing execution of the Camunda engine, locally on your machine (computer). This option is preferred to iteratively test your process models, HTML forms or JavaScript files, without the requirement of committing un-tested artefacts to your repository.
-- [Option B](#Option-B-GitHub-and-Heroku) is the remote testing method on the Heroku PaaS using the GitHub repository. This option is preferred test your process models, HTML forms or JavaScript files when it is not possible to start the Camunda engine on a local machine. As a drawback, you may have to commit un-tested artefacts to your repository, and you may have to consult the logs on Heroku.
-- [Option C](#Option-C-Camunda-Modeler-and-Heroku) is the remote testing method on the Heroku PaaS using the Camunda modeller. This option is preferred if you want to test BPMN, DMN and CMMN files only and it is not possible to start the Camunda engine on a local machine. As a drawback, you can prove BPMN, DMN and CMMN models only and you may have to consult the logs on Heroku.
+- [Option A: Local](#option-a-local) is the local testing execution of the Camunda engine, locally on your machine (computer). This option is preferred to iteratively test your process models, HTML forms or JavaScript files, without the requirement of committing un-tested artefacts to your repository.
+- [Option B: GitHub and Heroku](#option-b-github-and-heroku) is the remote testing method on the Heroku PaaS using the GitHub repository. This option is preferred test your process models, HTML forms or JavaScript files when it is not possible to start the Camunda engine on a local machine. As a drawback, you may have to commit un-tested artefacts to your repository, and you may have to consult the logs on Heroku.
+- [Option C: Camunda Modeler and Heroku](#option-c-camunda-modeler-and-heroku) is the remote testing method on the Heroku PaaS using the Camunda modeller. This option is preferred if you want to test BPMN, DMN and CMMN files only and it is not possible to start the Camunda engine on a local machine. As a drawback, you can prove BPMN, DMN and CMMN models only and you may have to consult the logs on Heroku.
 
 ### Option A: Local
 
@@ -193,7 +193,7 @@ Commit and push your changes to a GitHub repository, which you have admin access
 
 > Please make sure, if you are working in a team, that only one person is committing and pushing the changes of the same file(s) to the repository.
 
-[Re-deploy your application on Heroku](#GitHub-based-Deployment) your application on Heroku (option B and C) to reflect the changes.
+[Re-deploy your application on Heroku](#github-based-deployment) your application on Heroku (option B and C) to reflect the changes.
 
 After the `state changed from starting to up`, you can open the app by using the button `open app`. You should see the Camunda login view:
 
@@ -225,7 +225,7 @@ camunda:
       enabled: true
 ```
 
-> Depending on the preferred testing and deployment option. You may have to restart and recompile the Camunda Spring Boot microservice (option A) or [re-deploy your application on Heroku](#GitHub-based-Deployment) your application on Heroku (option B and C) to enable the authorisation.
+> Depending on the preferred testing and deployment option. You may have to restart and recompile the Camunda Spring Boot microservice (option A) or [re-deploy your application on Heroku](#github-based-deployment) your application on Heroku (option B and C) to enable the authorisation.
 
 ### Define Users and Groups
 
