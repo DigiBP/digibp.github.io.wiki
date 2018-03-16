@@ -203,7 +203,17 @@ Based on the default configuration in the `application.yaml`, the admin username
 
 ### Option C: Camunda Modeler and Heroku
 
-- [ ] Todo - writing about: [Deploy Diagrams directly from the Camunda Modeler](https://blog.camunda.com/post/2018/03/camunda-modeler-1120-alpha-3-released/#deploy-diagrams-directly-from-the-camunda-modeler)
+> Please note that this feature is [currently available in the ALPHA version of the Camunda modeler only](https://blog.camunda.com/post/2018/03/camunda-modeler-1120-alpha-3-released/#deploy-diagrams-directly-from-the-camunda-modeler). You may download the alpha version: [https://camunda.org/release/camunda-modeler/1.12.0-alpha-3/](https://camunda.org/release/camunda-modeler/1.12.0-alpha-3/)
+
+You can deploy BPMN, DMN and CMMN diagrams directly from the modeler.
+
+First, you must have a configured deployment endpoint - preferably to the Heroku instantiation:
+
+![](https://digibp.github.io/images/wiki/2018-03-16_18h57_09.gif)
+
+Then you can deploy the current diagram by clicking the deploy icon in the menu bar and choose `Deploy Current Diagram`:
+
+![](https://digibp.github.io/images/wiki/2018-03-16_19h10_09.gif)
 
 ## 5. Configuration of Users and Groups
 
