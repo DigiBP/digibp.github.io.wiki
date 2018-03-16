@@ -183,7 +183,7 @@ Some common errors are:
 - Port 8080 is already in use by another application. Then try to change to port in the `application-local.yaml` file.
 - Maven could not download all dependencies accurately due to network errors. Then try to delete the `.m2` folder in your `users` folder.
 
-Once the server has been started, the web-based Camunda web app (tasklist, cockpit, admin) can be requested: [https://localhost:8080/](https://localhost:8080/)
+Once the server has been started, the web-based Camunda web app (tasklist, cockpit, admin) can be requested: [http://localhost:8080/](http://localhost:8080/)
 
 Based on the default configuration in the `application.yaml`, the admin username is `demo`, and the password is as well `demo`.
 
