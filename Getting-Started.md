@@ -193,7 +193,7 @@ Commit and push your changes to a GitHub repository, which you have admin access
 
 > Please make sure, if you are working in a team, that only one person is committing and pushing the changes of the same file(s) to the repository.
 
-[Re-deploy your application on Heroku](#github-based-deployment) your application on Heroku (option B and C) to reflect the changes.
+[Re-deploy your application on Heroku](#github-based-deployment) your application on Heroku to reflect the changes.
 
 After the `state changed from starting to up`, you can open the app by using the button `open app`. You should see the Camunda login view:
 
