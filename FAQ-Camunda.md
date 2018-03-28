@@ -10,11 +10,11 @@ This is our FAQ (Frequently Asked Questions) page concerning the Camunda BPM sta
 
 ### What is an expression?
 
-> An expression in Camunda is based on the Unified Expression Language (EL) <sup id="ref-1-r">[1](#ref-1)</sup>
+> An expression in Camunda is based on the Unified Expression Language (EL) <sup id="ref1r">[1](#ref1)</sup>
 
 Process variables (sometimes form fields) of the current scope are available inside an expression such as conditional expression of a sequence flow following an (X)OR gateway.
 
-<sup id="ref-1">[1](#ref-1-r)</sup> _Expression Language_ • [docs.camunda.org/manual/latest/user-guide/process-engine/expression-language](https://docs.camunda.org/manual/latest/user-guide/process-engine/expression-language)
+<sup id="ref1">[1](#ref1r)</sup> _Expression Language_ • [docs.camunda.org/manual/latest/user-guide/process-engine/expression-language](https://docs.camunda.org/manual/latest/user-guide/process-engine/expression-language)
 
 ## Other
 
