@@ -1,6 +1,6 @@
 This getting-started can be used to create a fresh Camunda-based workflow including variables and form fields. Finally, the application can be executed on the Heroku PaaS platform.
 
-#### Contents
+#### Contents:
 - [1. Camunda Template](#1-camunda-template)
   - [Download Camunda Template](#download-camunda-template)
   - [Configuration](#configuration)
