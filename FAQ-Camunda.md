@@ -6,13 +6,9 @@ This is our FAQ (Frequently Asked Questions) page concerning the Camunda BPM sta
 - [Other](#other)
     - [XYZ?](#xyz)
 
----
-
 ## Expression
 
 ### What is an expression?
-
----
 
 ## Other
 
