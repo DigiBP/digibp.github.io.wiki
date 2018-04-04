@@ -3,4 +3,6 @@ This is the Wiki space containing tutorials, FAQs and instructions for the FHNW 
 #### Contents:
 * [Prerequisites](Prerequisites)
 * [Getting Started](Getting-Started)
+    * [Workflow - Getting Started](Getting-Started-Workflow)
+    * [Service Integration - Getting Started](Getting-Started-Service-Integration)
 * [FAQ Camunda](FAQ-Camunda)
