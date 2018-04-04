@@ -1,4 +1,6 @@
 * [Home](Home)
 * [Prerequisites](Prerequisites)
 * [Getting Started](Getting-Started)
+    * [Workflow](Getting-Started-Workflow)
+    * [Service Integration](Getting-Started-Service-Integration)
 * [FAQ Camunda](FAQ-Camunda)
