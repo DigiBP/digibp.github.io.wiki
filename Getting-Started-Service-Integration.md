@@ -43,39 +43,49 @@ For global template discovery (alternative option), you may have to create the r
 
 Start:
 
-[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/fc981c033de9b22ce8db#?env%5BCamunda%5D=W3siZW5hYmxlZCI6dHJ1ZSwia2V5IjoiY2FtdW5kYSIsInZhbHVlIjoidmFyIGV4ZWN1dGlvbj1uZXcgY2xhc3N7Y29uc3RydWN0b3IoKXt0aGlzLmRhdGE9bmV3IE1hcH1nZXRQcm9jZXNzSW5zdGFuY2VJZCgpe3JldHVybiBudWxsPT10aGlzLnByb2Nlc3NJbnN0YW5jZUlkJiYodGhpcy5wcm9jZXNzSW5zdGFuY2VJZD1NYXRoLmZsb29yKDY1NTM2KigxK01hdGgucmFuZG9tKCkpKSksdGhpcy5wcm9jZXNzSW5zdGFuY2VJZH1zZXRQcm9jZXNzSW5zdGFuY2VJZChiKXtudWxsPT10aGlzLnByb2Nlc3NJbnN0YW5jZUlkP3RoaXMucHJvY2Vzc0luc3RhbmNlSWQ9Yjpjb25zb2xlLmVycm9yKFwiSW5pdCBwcm9jZXNzIGluc3RhbmNlIGlkIG9ubHkgb25jZVwiKX1nZXRQcm9jZXNzQnVzaW5lc3NLZXkoKXtyZXR1cm4gbnVsbD09dGhpcy5wcm9jZXNzQnVzaW5lc3NLZXkmJih0aGlzLnByb2Nlc3NCdXNpbmVzc0tleT1NYXRoLmZsb29yKDY1NTM2KigxK01hdGgucmFuZG9tKCkpKSksdGhpcy5wcm9jZXNzQnVzaW5lc3NLZXl9c2V0UHJvY2Vzc0J1c2luZXNzS2V5KGIpe251bGw9PXRoaXMucHJvY2Vzc0J1c2luZXNzS2V5P3RoaXMucHJvY2Vzc0J1c2luZXNzS2V5PWI6Y29uc29sZS5lcnJvcihcIkluaXQgcHJvY2VzcyBidXNpbmVzcyBrZXkgb25seSBvbmNlXCIpfX0scGF5bG9hZD1uZXcgY2xhc3N7c2V0KGIpe3RoaXMuYm9keT1iLHBtLnZhcmlhYmxlcy5zZXQoXCJwYXlsb2FkXCIsYil9fTtpZihwbS5yZXNwb25zZSl7dHJ5e3ZhciByZXNwb25zZT1KU09OLnN0cmluZ2lmeShwbS5yZXNwb25zZS5qc29uKCkpfWNhdGNoKGEpe3ZhciByZXNwb25zZT1KU09OLnN0cmluZ2lmeShcImludmFsaWQganNvblwiKX12YXIgc3RhdHVzQ29kZT1wbS5yZXNwb25zZS5jb2RlfSIsInR5cGUiOiJ0ZXh0In1d)
+[![Run Exercise in Postman](https://img.shields.io/badge/Run%20Exercise%20in-Postman-F47023.svg?longCache=true)](https://app.getpostman.com/run-collection/fc981c033de9b22ce8db#?env%5BCamunda%5D=W3siZW5hYmxlZCI6dHJ1ZSwia2V5IjoiY2FtdW5kYSIsInZhbHVlIjoidmFyIGV4ZWN1dGlvbj1uZXcgY2xhc3N7Y29uc3RydWN0b3IoKXt0aGlzLmRhdGE9bmV3IE1hcH1nZXRQcm9jZXNzSW5zdGFuY2VJZCgpe3JldHVybiBudWxsPT10aGlzLnByb2Nlc3NJbnN0YW5jZUlkJiYodGhpcy5wcm9jZXNzSW5zdGFuY2VJZD1NYXRoLmZsb29yKDY1NTM2KigxK01hdGgucmFuZG9tKCkpKSksdGhpcy5wcm9jZXNzSW5zdGFuY2VJZH1zZXRQcm9jZXNzSW5zdGFuY2VJZChiKXtudWxsPT10aGlzLnByb2Nlc3NJbnN0YW5jZUlkP3RoaXMucHJvY2Vzc0luc3RhbmNlSWQ9Yjpjb25zb2xlLmVycm9yKFwiSW5pdCBwcm9jZXNzIGluc3RhbmNlIGlkIG9ubHkgb25jZVwiKX1nZXRQcm9jZXNzQnVzaW5lc3NLZXkoKXtyZXR1cm4gbnVsbD09dGhpcy5wcm9jZXNzQnVzaW5lc3NLZXkmJih0aGlzLnByb2Nlc3NCdXNpbmVzc0tleT1NYXRoLmZsb29yKDY1NTM2KigxK01hdGgucmFuZG9tKCkpKSksdGhpcy5wcm9jZXNzQnVzaW5lc3NLZXl9c2V0UHJvY2Vzc0J1c2luZXNzS2V5KGIpe251bGw9PXRoaXMucHJvY2Vzc0J1c2luZXNzS2V5P3RoaXMucHJvY2Vzc0J1c2luZXNzS2V5PWI6Y29uc29sZS5lcnJvcihcIkluaXQgcHJvY2VzcyBidXNpbmVzcyBrZXkgb25seSBvbmNlXCIpfX0scGF5bG9hZD1uZXcgY2xhc3N7c2V0KGIpe3RoaXMuYm9keT1iLHBtLnZhcmlhYmxlcy5zZXQoXCJwYXlsb2FkXCIsYil9fTtpZihwbS5yZXNwb25zZSl7dHJ5e3ZhciByZXNwb25zZT1KU09OLnN0cmluZ2lmeShwbS5yZXNwb25zZS5qc29uKCkpfWNhdGNoKGEpe3ZhciByZXNwb25zZT1KU09OLnN0cmluZ2lmeShcImludmFsaWQganNvblwiKX12YXIgc3RhdHVzQ29kZT1wbS5yZXNwb25zZS5jb2RlfSIsInR5cGUiOiJ0ZXh0In1d)
 
 > You may have to close Postman first.
 
 ### Echo-Endpoint
+**URL**: [`https://www.putsreq.com/AnfG0hKuA9sNHqEIp6hf`](https://www.putsreq.com/AnfG0hKuA9sNHqEIp6hf)
 
-* **URL**
+**Method:** `POST`
 
-https://www.putsreq.com/AnfG0hKuA9sNHqEIp6hf
+**Sample Request**  • *Header:* `Content-Type: application/json` • *Body:*
 
-* **Method:**
-
-  `POST`
+```JSON
+{
+    "variableA": "Data A",
+    "variableB": "Data B",
+    "businessKey": "case-001"
+}
+```
   
-* **Success Response:**
-  
-  * **Code:** 200 <br />
-    **Content:** 
-    ```JSON
-    {
-        "variableA": "Data A ECHO!!!",
-        "variableB": "Data B ECHO!!!",
+**Success Response**  • *Code:* `200 OK` • *Sample Body:*
+
+```JSON
+{
+    "variableA": "Data A ECHO!!!",
+    "variableB": "Data B ECHO!!!",
+    "businessKey": "case-001"
+}
+```
+
+**Error Response** • *Code:* `404 UNAUTHORIZED`
+
+**Sample Call:**
+
+```bash
+curl -X POST \
+  https://putsreq.com/AnfG0hKuA9sNHqEIp6hf \
+  -H 'Content-Type: application/json' \
+  -d '{
+        "variableA": "Data A",
+        "variableB": "Data B",
         "businessKey": "case-001"
-    }
-    ```
- 
-* **Error Response:**
-
-  * **Code:** 404 UNAUTHORIZED
-
-* **Sample Call:**
-
-  <_Just a sample call to your endpoint in a runnable format ($.ajax call or a curl request) - this makes life easier and more predictable._> 
+      }'
+```
 
 
 - [ ] First Echo Engineering in Postman
@@ -84,7 +94,7 @@ https://www.putsreq.com/AnfG0hKuA9sNHqEIp6hf
 
 Final solution:
 
-[![Run in Postman](https://run.pstmn.io/button.svg)](https://app.getpostman.com/run-collection/d817a87add491220b418#?env%5BCamunda%5D=W3siZW5hYmxlZCI6dHJ1ZSwia2V5IjoiY2FtdW5kYSIsInZhbHVlIjoidmFyIGV4ZWN1dGlvbj1uZXcgY2xhc3N7Y29uc3RydWN0b3IoKXt0aGlzLmRhdGE9bmV3IE1hcH1nZXRQcm9jZXNzSW5zdGFuY2VJZCgpe3JldHVybiBudWxsPT10aGlzLnByb2Nlc3NJbnN0YW5jZUlkJiYodGhpcy5wcm9jZXNzSW5zdGFuY2VJZD1NYXRoLmZsb29yKDY1NTM2KigxK01hdGgucmFuZG9tKCkpKSksdGhpcy5wcm9jZXNzSW5zdGFuY2VJZH1zZXRQcm9jZXNzSW5zdGFuY2VJZChiKXtudWxsPT10aGlzLnByb2Nlc3NJbnN0YW5jZUlkP3RoaXMucHJvY2Vzc0luc3RhbmNlSWQ9Yjpjb25zb2xlLmVycm9yKFwiSW5pdCBwcm9jZXNzIGluc3RhbmNlIGlkIG9ubHkgb25jZVwiKX1nZXRQcm9jZXNzQnVzaW5lc3NLZXkoKXtyZXR1cm4gbnVsbD09dGhpcy5wcm9jZXNzQnVzaW5lc3NLZXkmJih0aGlzLnByb2Nlc3NCdXNpbmVzc0tleT1NYXRoLmZsb29yKDY1NTM2KigxK01hdGgucmFuZG9tKCkpKSksdGhpcy5wcm9jZXNzQnVzaW5lc3NLZXl9c2V0UHJvY2Vzc0J1c2luZXNzS2V5KGIpe251bGw9PXRoaXMucHJvY2Vzc0J1c2luZXNzS2V5P3RoaXMucHJvY2Vzc0J1c2luZXNzS2V5PWI6Y29uc29sZS5lcnJvcihcIkluaXQgcHJvY2VzcyBidXNpbmVzcyBrZXkgb25seSBvbmNlXCIpfX0scGF5bG9hZD1uZXcgY2xhc3N7c2V0KGIpe3RoaXMuYm9keT1iLHBtLnZhcmlhYmxlcy5zZXQoXCJwYXlsb2FkXCIsYil9fTtpZihwbS5yZXNwb25zZSl7dHJ5e3ZhciByZXNwb25zZT1KU09OLnN0cmluZ2lmeShwbS5yZXNwb25zZS5qc29uKCkpfWNhdGNoKGEpe3ZhciByZXNwb25zZT1KU09OLnN0cmluZ2lmeShcImludmFsaWQganNvblwiKX12YXIgc3RhdHVzQ29kZT1wbS5yZXNwb25zZS5jb2RlfSIsInR5cGUiOiJ0ZXh0In1d)
+[![Run Solution in Postman](https://img.shields.io/badge/Run%20Solution%20in-Postman-F47023.svg?longCache=true)](https://app.getpostman.com/run-collection/d817a87add491220b418#?env%5BCamunda%5D=W3siZW5hYmxlZCI6dHJ1ZSwia2V5IjoiY2FtdW5kYSIsInZhbHVlIjoidmFyIGV4ZWN1dGlvbj1uZXcgY2xhc3N7Y29uc3RydWN0b3IoKXt0aGlzLmRhdGE9bmV3IE1hcH1nZXRQcm9jZXNzSW5zdGFuY2VJZCgpe3JldHVybiBudWxsPT10aGlzLnByb2Nlc3NJbnN0YW5jZUlkJiYodGhpcy5wcm9jZXNzSW5zdGFuY2VJZD1NYXRoLmZsb29yKDY1NTM2KigxK01hdGgucmFuZG9tKCkpKSksdGhpcy5wcm9jZXNzSW5zdGFuY2VJZH1zZXRQcm9jZXNzSW5zdGFuY2VJZChiKXtudWxsPT10aGlzLnByb2Nlc3NJbnN0YW5jZUlkP3RoaXMucHJvY2Vzc0luc3RhbmNlSWQ9Yjpjb25zb2xlLmVycm9yKFwiSW5pdCBwcm9jZXNzIGluc3RhbmNlIGlkIG9ubHkgb25jZVwiKX1nZXRQcm9jZXNzQnVzaW5lc3NLZXkoKXtyZXR1cm4gbnVsbD09dGhpcy5wcm9jZXNzQnVzaW5lc3NLZXkmJih0aGlzLnByb2Nlc3NCdXNpbmVzc0tleT1NYXRoLmZsb29yKDY1NTM2KigxK01hdGgucmFuZG9tKCkpKSksdGhpcy5wcm9jZXNzQnVzaW5lc3NLZXl9c2V0UHJvY2Vzc0J1c2luZXNzS2V5KGIpe251bGw9PXRoaXMucHJvY2Vzc0J1c2luZXNzS2V5P3RoaXMucHJvY2Vzc0J1c2luZXNzS2V5PWI6Y29uc29sZS5lcnJvcihcIkluaXQgcHJvY2VzcyBidXNpbmVzcyBrZXkgb25seSBvbmNlXCIpfX0scGF5bG9hZD1uZXcgY2xhc3N7c2V0KGIpe3RoaXMuYm9keT1iLHBtLnZhcmlhYmxlcy5zZXQoXCJwYXlsb2FkXCIsYil9fTtpZihwbS5yZXNwb25zZSl7dHJ5e3ZhciByZXNwb25zZT1KU09OLnN0cmluZ2lmeShwbS5yZXNwb25zZS5qc29uKCkpfWNhdGNoKGEpe3ZhciByZXNwb25zZT1KU09OLnN0cmluZ2lmeShcImludmFsaWQganNvblwiKX12YXIgc3RhdHVzQ29kZT1wbS5yZXNwb25zZS5jb2RlfSIsInR5cGUiOiJ0ZXh0In1d)
 
 ## 3. Service Tasks
 
