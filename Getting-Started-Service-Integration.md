@@ -2,34 +2,32 @@ This getting-started illustrates how service integration can be realized with Ca
 
 This service integration guide is a follow-up of the [Workflow Getting Started](Getting-Started-Workflow) guide.
 
-> This guide relies on the previous configured settings such as the Camunda Modeler, the GitHub repository and the running Heroku instantiation.
+> This guide relies on the previous configured settings, as part of the [Workflow Getting Started](Getting-Started-Workflow) guide, such as the Camunda Modeler and a running instantiation of the [`digibp-camunda-template`](https://github.com/DigiBP/digibp-camunda-template) locally (on-premise) or remotely (cloud).
 
 #### Contents:
-- [1. Postman and Modeler Templates](#1-postman-and-modeler-templates)
-    - [Postman](#postman)
+- [Pre-requisite: Camunda Modeler Templates and Postman](#pre-requisite-camunda-modeler-templates-and-postman)
     - [Camunda Modeler Templates](#camunda-modeler-templates)
+    - [Postman](#postman)
+- [1. Modelling the Workflow](#1-modelling-the-workflow)
 - [2. Integration Engineering and Testing](#2-integration-engineering-and-testing)
     - [Echo-Endpoint](#echo-endpoint)
-- [3. Service Tasks](#3-service-tasks)
-- [4. Service Integration](#4-service-integration)
+- [3. Service Integration](#3-service-integration)
 - [Echo Endpoint on PutsReq](#echo-endpoint-on-putsreq)
 - [References / Links](#references-links)
 
-## 1. Postman and Modeler Templates
+## Pre-requisite: Camunda Modeler Templates and Postman
 
-You may need to install and configure two artefacts, which are Postman and Camunda Modeler Templates, for running this tutorial. As mentioned above, this guide requires a running instantiation of the [`digibp-camunda-template`](https://github.com/DigiBP/digibp-camunda-template).
-
-### Postman
-
-- [ ] Link to Postman installation
-- [ ] Import of the Example Collection
-- [ ] What is the environment?
+You may need to install and configure two artefacts, which are the Camunda Modeler Templates and Postman, for running this tutorial.
 
 ### Camunda Modeler Templates
 
 Element templates allow you create pre-defined configurations for BPMN elements such as service and user tasks <sup name="ref1r">[1](#ref1)</sup>. Once applied via the properties panel they provide configured custom inputs to the user.
 
-The `digibp-camunda-template` [repository on GitHub](https://github.com/DigiBP/digibp-camunda-template) contains pre-defined Camunda Modeler element templates for the REST-based service integration. You may copy the [`.camunda/element-templates` folder](https://github.com/DigiBP/digibp-camunda-template/tree/master/modelling/.camunda/element-templates) and its [`DigiBP-Templates.json` files/content](https://github.com/DigiBP/digibp-camunda-template/blob/master/modelling/.camunda/element-templates/DigiBP-Templates.json) by considering the following two options:
+The `digibp-camunda-template` [repository on GitHub](https://github.com/DigiBP/digibp-camunda-template) contains pre-defined Camunda Modeler element templates for the REST-based service integration as shown here:
+
+![](https://digibp.github.io/images/wiki/2018-04-05_15h23_48.png)
+
+You may copy the [`.camunda/element-templates` folder](https://github.com/DigiBP/digibp-camunda-template/tree/master/modelling/.camunda/element-templates) and its [`DigiBP-Templates.json` files/content](https://github.com/DigiBP/digibp-camunda-template/blob/master/modelling/.camunda/element-templates/DigiBP-Templates.json) by considering the following two options:
 
 #### Option A: Local Template Discovery (recommended)
 For local template discovery (recommended option), copy or create a `.camunda/element-templates` folder relative in the directory or any parent directory of the diagrams you are editing.
@@ -39,11 +37,25 @@ For global template discovery (alternative option), you may have to create the r
 - On Windows use the `%APPDATA%/camunda-modeler/resources/element-templates` folder.
 - On Mac, add a JSON file to the folder `~/Library/Application Support/camunda-modeler/resources/element-templates`
 
+### Postman
+
+It is strongly recommended, to engineer and test a REST API service integration prior integrating it into an executable process or case model. Therefore, this guide is going to illustrate how the engineering and testing can be done using the API development environment Postman.
+
+You can download Postman from here: https://www.getpostman.com/apps
+
+## 1. Modelling the Workflow
+
+The goal is to model a very basic BPMN model, called echo-process, illustrating how service integration can be realised as animated here:
+
+![](https://digibp.github.io/images/wiki/2018-04-05_21h42.gif)
+
+Try to model the echo-process including process variables (form fields) using the Camunda modeler as shown here:
+
+![](https://digibp.github.io/images/wiki/2018-04-05_20h34.gif)
+
 ## 2. Integration Engineering and Testing
 
-Start:
-
-[![Run Exercise in Postman](https://img.shields.io/badge/Run%20Exercise%20in-Postman-F47023.svg?longCache=true)](https://app.getpostman.com/run-collection/fc981c033de9b22ce8db#?env%5BCamunda%5D=W3siZW5hYmxlZCI6dHJ1ZSwia2V5IjoiY2FtdW5kYSIsInZhbHVlIjoidmFyIGV4ZWN1dGlvbj1uZXcgY2xhc3N7Y29uc3RydWN0b3IoKXt0aGlzLmRhdGE9bmV3IE1hcH1nZXRQcm9jZXNzSW5zdGFuY2VJZCgpe3JldHVybiBudWxsPT10aGlzLnByb2Nlc3NJbnN0YW5jZUlkJiYodGhpcy5wcm9jZXNzSW5zdGFuY2VJZD1NYXRoLmZsb29yKDY1NTM2KigxK01hdGgucmFuZG9tKCkpKSksdGhpcy5wcm9jZXNzSW5zdGFuY2VJZH1zZXRQcm9jZXNzSW5zdGFuY2VJZChiKXtudWxsPT10aGlzLnByb2Nlc3NJbnN0YW5jZUlkP3RoaXMucHJvY2Vzc0luc3RhbmNlSWQ9Yjpjb25zb2xlLmVycm9yKFwiSW5pdCBwcm9jZXNzIGluc3RhbmNlIGlkIG9ubHkgb25jZVwiKX1nZXRQcm9jZXNzQnVzaW5lc3NLZXkoKXtyZXR1cm4gbnVsbD09dGhpcy5wcm9jZXNzQnVzaW5lc3NLZXkmJih0aGlzLnByb2Nlc3NCdXNpbmVzc0tleT1NYXRoLmZsb29yKDY1NTM2KigxK01hdGgucmFuZG9tKCkpKSksdGhpcy5wcm9jZXNzQnVzaW5lc3NLZXl9c2V0UHJvY2Vzc0J1c2luZXNzS2V5KGIpe251bGw9PXRoaXMucHJvY2Vzc0J1c2luZXNzS2V5P3RoaXMucHJvY2Vzc0J1c2luZXNzS2V5PWI6Y29uc29sZS5lcnJvcihcIkluaXQgcHJvY2VzcyBidXNpbmVzcyBrZXkgb25seSBvbmNlXCIpfX0scGF5bG9hZD1uZXcgY2xhc3N7c2V0KGIpe3RoaXMuYm9keT1iLHBtLnZhcmlhYmxlcy5zZXQoXCJwYXlsb2FkXCIsYil9fTtpZihwbS5yZXNwb25zZSl7dHJ5e3ZhciByZXNwb25zZT1KU09OLnN0cmluZ2lmeShwbS5yZXNwb25zZS5qc29uKCkpfWNhdGNoKGEpe3ZhciByZXNwb25zZT1KU09OLnN0cmluZ2lmeShcImludmFsaWQganNvblwiKX12YXIgc3RhdHVzQ29kZT1wbS5yZXNwb25zZS5jb2RlfSIsInR5cGUiOiJ0ZXh0In1d)
+[![Run Exercise in Postman](https://img.shields.io/badge/Run%20Exercise%20in-Postman-F47023.svg?longCache=true)](https://app.getpostman.com/run-collection/fc981c033de9b22ce8db#?env%5BCamunda%5D=W3siZW5hYmxlZCI6dHJ1ZSwia2V5IjoiY2FtdW5kYSIsInZhbHVlIjoidmFyIGV4ZWN1dGlvbj1uZXcgY2xhc3N7Y29uc3RydWN0b3IoKXt0aGlzLmRhdGE9bmV3IE1hcH1nZXRQcm9jZXNzSW5zdGFuY2VJZCgpe3JldHVybiBudWxsPT10aGlzLnByb2Nlc3NJbnN0YW5jZUlkJiYodGhpcy5wcm9jZXNzSW5zdGFuY2VJZD1NYXRoLmZsb29yKDY1NTM2KigxK01hdGgucmFuZG9tKCkpKSksdGhpcy5wcm9jZXNzSW5zdGFuY2VJZH1zZXRQcm9jZXNzSW5zdGFuY2VJZChiKXtudWxsPT10aGlzLnByb2Nlc3NJbnN0YW5jZUlkP3RoaXMucHJvY2Vzc0luc3RhbmNlSWQ9Yjpjb25zb2xlLmVycm9yKFwiSW5pdCBwcm9jZXNzIGluc3RhbmNlIGlkIG9ubHkgb25jZVwiKX1nZXRCdXNpbmVzc0tleSgpe3JldHVybiBudWxsPT10aGlzLnByb2Nlc3NCdXNpbmVzc0tleSYmKHRoaXMucHJvY2Vzc0J1c2luZXNzS2V5PU1hdGguZmxvb3IoNjU1MzYqKDErTWF0aC5yYW5kb20oKSkpKSx0aGlzLnByb2Nlc3NCdXNpbmVzc0tleX1zZXRCdXNpbmVzc0tleShiKXtudWxsPT10aGlzLnByb2Nlc3NCdXNpbmVzc0tleT90aGlzLnByb2Nlc3NCdXNpbmVzc0tleT1iOmNvbnNvbGUuZXJyb3IoXCJJbml0IHByb2Nlc3MgYnVzaW5lc3Mga2V5IG9ubHkgb25jZVwiKX19LHBheWxvYWQ9bmV3IGNsYXNze3NldChiKXt0aGlzLmJvZHk9YixwbS52YXJpYWJsZXMuc2V0KFwicGF5bG9hZFwiLGIpfX07aWYocG0ucmVzcG9uc2Upe3RyeXt2YXIgcmVzcG9uc2U9SlNPTi5zdHJpbmdpZnkocG0ucmVzcG9uc2UuanNvbigpKX1jYXRjaChhKXt2YXIgcmVzcG9uc2U9SlNPTi5zdHJpbmdpZnkoXCJpbnZhbGlkIGpzb25cIil9dmFyIHN0YXR1c0NvZGU9cG0ucmVzcG9uc2UuY29kZX0iLCJ0eXBlIjoidGV4dCJ9XQ==)
 
 > You may have to close Postman first.
 
@@ -92,13 +104,11 @@ curl -X POST \
 - [ ] Pre-request script
 - [ ] Using Test Scripts
 
-Final solution:
+[![Run Solution in Postman](https://img.shields.io/badge/Run%20Solution%20in-Postman-F47023.svg?longCache=true)](https://app.getpostman.com/run-collection/d817a87add491220b418#?env%5BCamunda%5D=W3siZW5hYmxlZCI6dHJ1ZSwia2V5IjoiY2FtdW5kYSIsInZhbHVlIjoidmFyIGV4ZWN1dGlvbj1uZXcgY2xhc3N7Y29uc3RydWN0b3IoKXt0aGlzLmRhdGE9bmV3IE1hcH1nZXRQcm9jZXNzSW5zdGFuY2VJZCgpe3JldHVybiBudWxsPT10aGlzLnByb2Nlc3NJbnN0YW5jZUlkJiYodGhpcy5wcm9jZXNzSW5zdGFuY2VJZD1NYXRoLmZsb29yKDY1NTM2KigxK01hdGgucmFuZG9tKCkpKSksdGhpcy5wcm9jZXNzSW5zdGFuY2VJZH1zZXRQcm9jZXNzSW5zdGFuY2VJZChiKXtudWxsPT10aGlzLnByb2Nlc3NJbnN0YW5jZUlkP3RoaXMucHJvY2Vzc0luc3RhbmNlSWQ9Yjpjb25zb2xlLmVycm9yKFwiSW5pdCBwcm9jZXNzIGluc3RhbmNlIGlkIG9ubHkgb25jZVwiKX1nZXRCdXNpbmVzc0tleSgpe3JldHVybiBudWxsPT10aGlzLnByb2Nlc3NCdXNpbmVzc0tleSYmKHRoaXMucHJvY2Vzc0J1c2luZXNzS2V5PU1hdGguZmxvb3IoNjU1MzYqKDErTWF0aC5yYW5kb20oKSkpKSx0aGlzLnByb2Nlc3NCdXNpbmVzc0tleX1zZXRCdXNpbmVzc0tleShiKXtudWxsPT10aGlzLnByb2Nlc3NCdXNpbmVzc0tleT90aGlzLnByb2Nlc3NCdXNpbmVzc0tleT1iOmNvbnNvbGUuZXJyb3IoXCJJbml0IHByb2Nlc3MgYnVzaW5lc3Mga2V5IG9ubHkgb25jZVwiKX19LHBheWxvYWQ9bmV3IGNsYXNze3NldChiKXt0aGlzLmJvZHk9YixwbS52YXJpYWJsZXMuc2V0KFwicGF5bG9hZFwiLGIpfX07aWYocG0ucmVzcG9uc2Upe3RyeXt2YXIgcmVzcG9uc2U9SlNPTi5zdHJpbmdpZnkocG0ucmVzcG9uc2UuanNvbigpKX1jYXRjaChhKXt2YXIgcmVzcG9uc2U9SlNPTi5zdHJpbmdpZnkoXCJpbnZhbGlkIGpzb25cIil9dmFyIHN0YXR1c0NvZGU9cG0ucmVzcG9uc2UuY29kZX0iLCJ0eXBlIjoidGV4dCJ9XQ==)
 
-[![Run Solution in Postman](https://img.shields.io/badge/Run%20Solution%20in-Postman-F47023.svg?longCache=true)](https://app.getpostman.com/run-collection/d817a87add491220b418#?env%5BCamunda%5D=W3siZW5hYmxlZCI6dHJ1ZSwia2V5IjoiY2FtdW5kYSIsInZhbHVlIjoidmFyIGV4ZWN1dGlvbj1uZXcgY2xhc3N7Y29uc3RydWN0b3IoKXt0aGlzLmRhdGE9bmV3IE1hcH1nZXRQcm9jZXNzSW5zdGFuY2VJZCgpe3JldHVybiBudWxsPT10aGlzLnByb2Nlc3NJbnN0YW5jZUlkJiYodGhpcy5wcm9jZXNzSW5zdGFuY2VJZD1NYXRoLmZsb29yKDY1NTM2KigxK01hdGgucmFuZG9tKCkpKSksdGhpcy5wcm9jZXNzSW5zdGFuY2VJZH1zZXRQcm9jZXNzSW5zdGFuY2VJZChiKXtudWxsPT10aGlzLnByb2Nlc3NJbnN0YW5jZUlkP3RoaXMucHJvY2Vzc0luc3RhbmNlSWQ9Yjpjb25zb2xlLmVycm9yKFwiSW5pdCBwcm9jZXNzIGluc3RhbmNlIGlkIG9ubHkgb25jZVwiKX1nZXRQcm9jZXNzQnVzaW5lc3NLZXkoKXtyZXR1cm4gbnVsbD09dGhpcy5wcm9jZXNzQnVzaW5lc3NLZXkmJih0aGlzLnByb2Nlc3NCdXNpbmVzc0tleT1NYXRoLmZsb29yKDY1NTM2KigxK01hdGgucmFuZG9tKCkpKSksdGhpcy5wcm9jZXNzQnVzaW5lc3NLZXl9c2V0UHJvY2Vzc0J1c2luZXNzS2V5KGIpe251bGw9PXRoaXMucHJvY2Vzc0J1c2luZXNzS2V5P3RoaXMucHJvY2Vzc0J1c2luZXNzS2V5PWI6Y29uc29sZS5lcnJvcihcIkluaXQgcHJvY2VzcyBidXNpbmVzcyBrZXkgb25seSBvbmNlXCIpfX0scGF5bG9hZD1uZXcgY2xhc3N7c2V0KGIpe3RoaXMuYm9keT1iLHBtLnZhcmlhYmxlcy5zZXQoXCJwYXlsb2FkXCIsYil9fTtpZihwbS5yZXNwb25zZSl7dHJ5e3ZhciByZXNwb25zZT1KU09OLnN0cmluZ2lmeShwbS5yZXNwb25zZS5qc29uKCkpfWNhdGNoKGEpe3ZhciByZXNwb25zZT1KU09OLnN0cmluZ2lmeShcImludmFsaWQganNvblwiKX12YXIgc3RhdHVzQ29kZT1wbS5yZXNwb25zZS5jb2RlfSIsInR5cGUiOiJ0ZXh0In1d)
+## 3. Service Integration
 
-## 3. Service Tasks
-
-## 4. Service Integration
+![](https://digibp.github.io/images/wiki/2018-04-05_21h34.gif)
 
 ## Echo Endpoint on PutsReq
 
