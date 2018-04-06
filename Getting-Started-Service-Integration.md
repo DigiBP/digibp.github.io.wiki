@@ -47,11 +47,44 @@ You can download Postman from here: https://www.getpostman.com/apps
 
 The goal is to model a very basic BPMN model, called echo-process, illustrating how service integration can be realised as animated here:
 
-![](https://digibp.github.io/images/wiki/2018-04-05_21h42.gif)
+[![](https://digibp.github.io/images/wiki/2018-04-05_21h42.gif)](https://digibp.github.io/images/wiki/2018-04-05_21h42.gif)
 
 Try to model the echo-process including process variables (form fields) using the Camunda modeler as shown here:
 
-![](https://digibp.github.io/images/wiki/2018-04-05_20h34.gif)
+[![](https://digibp.github.io/images/wiki/2018-04-05_20h34.gif)](https://digibp.github.io/images/wiki/2018-04-05_20h34.gif)
+
+On the start event `Echo requested` you may define three workflow variables:
+
+```XML
+<camunda:formData businessKey="businessKey">
+    <camunda:formField id="processVariableA" label="Process Variable A" type="string" defaultValue="Data A" />
+    <camunda:formField id="processVariableB" label="Process Variable B" type="string" defaultValue="Data B" />
+    <camunda:formField id="businessKey" label="Business Key" type="string" defaultValue="case-001" />
+</camunda:formData>
+```
+
+The service task `Receive echo` can be implemented using a place holder for the moment:
+
+```XML
+<bpmn:serviceTask camunda:expression="${true}"></bpmn:serviceTask>
+```
+
+Besides, you may reuse the process variables in the `Inspect echo` user task:
+
+```XML
+<camunda:formField id="processVariableA" label="Process Variable A" type="string">
+    <camunda:validation>
+        <camunda:constraint name="readonly" config="true" />
+    </camunda:validation>
+</camunda:formField>
+<camunda:formField id="processVariableB" label="Process Variable B" type="string">
+    <camunda:validation>
+        <camunda:constraint name="readonly" config="true" />
+    </camunda:validation>
+</camunda:formField>
+```
+
+And finally, you define the `Echo inspected` end event.
 
 ## 2. Integration Engineering and Testing
 
@@ -108,7 +141,7 @@ curl -X POST \
 
 ## 3. Service Integration
 
-![](https://digibp.github.io/images/wiki/2018-04-05_21h34.gif)
+[![](https://digibp.github.io/images/wiki/2018-04-05_21h34.gif)](https://digibp.github.io/images/wiki/2018-04-05_21h34.gif)
 
 ## Echo Endpoint on PutsReq
 
