@@ -5,4 +5,5 @@ This is the Wiki space containing tutorials, FAQs and instructions for the FHNW 
 * [Getting Started](Getting-Started)
     * [Workflow - Getting Started](Getting-Started-Workflow)
     * [Service Integration - Getting Started](Getting-Started-Service-Integration)
+    * [iSaaS - Integromat](Getting-Started-Integromat)
 * [FAQ Camunda](FAQ-Camunda)
