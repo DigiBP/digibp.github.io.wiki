@@ -1,8 +1,8 @@
-This getting-started illustrates how an iSaaS, in this case Integromat, can be used to integrate services and store data.
+This getting-started illustrates how an iSaaS, in this case, Integromat, can be used to integrate services and store data.
 
 This iSaaS guide is a follow-up of the [Service Integration](Getting-Started-Service-Integration) guide.
 
-> This guide relies on the previous configured settings, as part of the [Workflow Getting Started](Getting-Started-Workflow) guide, and knowledge gained in the [Service Integration](Getting-Started-Service-Integration) guide.
+> This guide relies on the previously configured settings, as part of the [Workflow Getting Started](Getting-Started-Workflow) guide, and knowledge gained in the [Service Integration](Getting-Started-Service-Integration) guide.
 
 #### Contents:
 - [Scenario](#scenario)
@@ -18,8 +18,7 @@ This guide relies on a very basic scenario where customer data will be firstly s
 
 The case data is identified by a business key. The service tasks are connected to two Integromat scenario endpoints `create-customer-data` and `read-customer-data` as shown in the following animation:
 
-[![](https://digibp.github.io/images/wiki/2018-04-07_16h37.gif)](https://digibp.github.io/images/wiki/2018-04-07_16h37.gif
-)
+[![](https://digibp.github.io/images/wiki/2018-04-07_16h37.gif)](https://digibp.github.io/images/wiki/2018-04-07_16h37.gif)
 
 ## 1. Modelling the Workflow
 
@@ -27,7 +26,7 @@ From a starting point, you may model the following workflow:
 
 ![](https://github.com/DigiBP/digibp-camunda-examples/raw/master/service-task/images/isaas-service-task.png)
 
-> Please note that the iSaaS pool is not executable and not BPMN specification compliant - this is just for illustration and may in practise be collapsed.
+> Please note that the iSaaS pool is not executable and not BPMN specification compliant - this is just for illustration and may in practice be collapsed.
 
 > A final version of the process model can be downloaded from here: [isaas-service-task.bpmn](https://github.com/DigiBP/digibp-camunda-examples/raw/master/service-task/src/main/resources/modelling/isaas-service-task.bpmn). Please note that you may have to update the service URLs.
 
@@ -78,9 +77,9 @@ Finally, run the Postman request again to verify that the scenario works.
 
 ## 4. iSaaS Endpoint: read-customer-data
 
-Similar as above, start the `read-customer-data` scenario `custom webhook` module and retrieve the data structure by sending a `GET` request including the following URL query parameter: `https://hook.integromat.com/xyz/?businessKey=case-001`.
+Similar to above, start the `read-customer-data` scenario `custom webhook` module and retrieve the data structure by sending a `GET` request including the following URL query parameter: `https://hook.integromat.com/xyz/?businessKey=case-001`.
 
-Also similar as above, you may set a `timestampRead` variable, which will be used to indicate when the data record has been read at the lastly.
+Also similar to above, you may set a `timestampRead` variable, which will be used to indicate when the data record has been read at the lastly.
 
 Then, retrieve the corresponding sheet row by using the `businessKey` as filtering value:
 
@@ -106,7 +105,7 @@ And define the following response JSON body:
 
 > The number `2.` in the JSON body refers to the module in the Integromat scenario, which is maybe different in your scenario.
 
-Finally, run the `GET` request again in Postman including a test script as exemplary described as follows to verify tha the scenario works:
+Finally, run the `GET` request again in Postman including a test script as exemplarily described as follows to verify that the scenario works:
 
 ```JavaScript
 // Connector-START • Camunda HTTP Connector JavaScript emulation:
@@ -143,12 +142,12 @@ pm.test("Test sheetURL: " + sheetURL, function() {
 
 ## 4. Service Integration and Deployment
 
-Do the service integration in a similar way as described in the [Service Integration](Getting-Started-Service-Integration#3-service-integration) guide.
+Similarly, do the service integration as described in the [Service Integration](Getting-Started-Service-Integration#3-service-integration) guide.
 
 The `GET` request including the `businessKey` as URL query parameter can be realised as follows:
 
 [![](https://digibp.github.io/images/wiki/2018-04-07_18h20_32.png)](https://digibp.github.io/images/wiki/2018-04-07_18h20_32.png)
 
-> In an Camunda environment where dependency injection and/or spring beans are available such as in Camunda Spring Boot, the current `businessKey` can be retrieved by using `${execution.getBusinessKey()}`.
+> In a Camunda environment where dependency injection and/or spring beans are available such as in Camunda Spring Boot, the current `businessKey` can be retrieved by using `${execution.getBusinessKey()}`.
 
 Now you are ready to deploy your process and test if it works as expected.
