@@ -291,9 +291,9 @@ Finally, integrate your services into your process model as described in the sub
 
 Define (or change) the service task implementation by using the `2. Service Task REST with Body` template. 
 
-This template pre-defines to `Camunda HTTP Connector`, which can be inspected by switching to the `Connector` tab.
+This template pre-defines to `Camunda HTTP Connector`<sup name="ref4r">[4](#ref4)</sup>, which can be inspected by switching to the `Connector` tab.
 
-> However the `Camunda HTTP Connector` can also be configured manually without using a template.
+> However the `Camunda HTTP Connector`<sup name="ref4r">[4](#ref4)</sup> can also be configured manually without using a template.
 
 ### Step 2: Input Parameter
 
@@ -346,3 +346,8 @@ if (parsedBody.variableA && parsedBody.variableB && parsedBody.businessKey) {
 <sup name="ref3">[3](#ref3r)</sup> _API Debugging and Testing_ 
 - https://www.getpostman.com/tools#debug
 - https://blog.getpostman.com/2014/03/07/writing-automated-tests-for-apis-using-postman
+
+<sup name="ref4">[4](#ref4r)</sup> _Camunda HTTP Connector_ 
+- https://docs.camunda.org/manual/latest/reference/connect/http-connector
+- DigiBP Example: https://github.com/DigiBP/digibp-camunda-examples/tree/master/service-task
+- Camunda Example: https://github.com/camunda/camunda-bpm-examples/tree/master/servicetask/rest-service
