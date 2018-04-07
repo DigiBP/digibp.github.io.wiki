@@ -23,7 +23,7 @@ Process variables (sometimes form fields) of the current scope are available ins
 
 > Keep in mind that business keys must be defined prior the instantiation of a process.
 
-In an Camunda environment where dependency injection and/or spring beans are available such as in Camunda Spring Boot, `${strongUuidGenerator.getNextId()}` can be used to generate a unique business key by placing this expression into the default value of a form field:
+In a Camunda environment where dependency injection and/or spring beans are available such as in Camunda Spring Boot, `${strongUuidGenerator.getNextId()}` can be used to generate a unique business key by placing this expression into the default value of a form field:
 
 ```XML
 <camunda:formField defaultValue="${strongUuidGenerator.getNextId()}" id="businessKey" label="Business Key" type="string" />
