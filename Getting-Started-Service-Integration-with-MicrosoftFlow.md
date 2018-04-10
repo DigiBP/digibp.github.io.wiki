@@ -1,4 +1,4 @@
-This getting-started illustrates how an iSaaS, in this case, Integromat, can be used to integrate services and store data.
+This getting-started illustrates how an iSaaS, in this case, MicrosoftFlow, can be used to integrate Dropbox and create a file under a path folder and inserts content into it.
 
 This iSaaS guide is a follow-up of the [Service Integration](Getting-Started-Service-Integration) guide.
 
@@ -6,148 +6,122 @@ This iSaaS guide is a follow-up of the [Service Integration](Getting-Started-Ser
 
 #### Contents:
 - [Scenario](#scenario)
-- [1. Modelling the Workflow](#1-modelling-the-workflow)
-- [2. Data Structure](#2-data-structure)
-- [3. iSaaS Endpoint: create-customer-data](#3-isaas-endpoint-create-customer-data)
-- [4. iSaaS Endpoint: read-customer-data](#4-isaas-endpoint-read-customer-data)
-- [4. Service Integration and Deployment](#4-service-integration-and-deployment)
+- [1. Microsoft Flow](#1-MicrosoftFlow)
+- [2. Postman](#2-Postman)
+- [3. Modelling the Workflow in Camunda](#3-Modelling)
 
 ## Scenario
 
-This guide relies on a very basic scenario where customer data will be firstly stored in and secondly retrieved from Google Sheets, in two processes.
+This guide relies on a very basic scenario where a file is created under a path folder in Dropbox and some content is inserted into the file.
 
-The case data is identified by a business key. The service tasks are connected to two Integromat scenario endpoints `create-customer-data` and `read-customer-data` as shown in the following animation:
+## 1. Microsoft Flow
 
-[![](https://digibp.github.io/images/wiki/2018-04-07_16h37.gif)](https://digibp.github.io/images/wiki/2018-04-07_16h37.gif)
+Got to Website: https://flow.microsoft.com
 
-## 1. Modelling the Workflow
+1) Register as a new user
+2) Create a new flow, i.e. select create from blank
+3) Click on  "Search hundreds of connectors and triggers" on the bottom of the page
+4) Look for "http request" and select it (see below image)
 
-From a starting point, you may model the following workflow:
+![](https://raw.githubusercontent.com/DigiBP/digibp.github.io/master/images/wiki/HTTPRequest.JPG)
 
-![](https://github.com/DigiBP/digibp-camunda-examples/raw/master/service-task/images/isaas-service-task.png)
+5) Copy and paste the below script into Request Body JSON Schema (see image below the script)
 
-> Please note that the iSaaS pool is not executable and not BPMN specification compliant - this is just for illustration and may in practice be collapsed.
+```JSON
+{
+    "$schema": "http://json-schema.org/draft-04/schema#",
+    "type": "object",
+    "properties": {
+        "path": {
+            "type": "string"
+        },
+        "file": {
+            "type": "string"
+        },
+        "content": {
+            "type": "string"
+        }
+    },
+    "required": [
+        "path",
+        "file",
+        "content"
+    ]
+}
+```
+![](https://raw.githubusercontent.com/DigiBP/digibp.github.io/master/images/wiki/httpRequestWithBody.JPG)
 
-> A final version of the process model can be downloaded from here: [isaas-service-task.bpmn](https://github.com/DigiBP/digibp-camunda-examples/raw/master/service-task/src/main/resources/modelling/isaas-service-task.bpmn). Please note that you may have to update the service URLs.
+6) Select: "New Step" and then "Add an action"
+7) Look for "Dropbox - Create file" and select it
+8) Connect to your Dropbox account by clicking in the red rectangle shown in the below image 
+9) Select the parameter "path" in the Folder Path, Select the parameter "file" as a File Name and select the parameter "content" as a File Content (see below image)
 
-## 2. Data Structure
+![](https://raw.githubusercontent.com/DigiBP/digibp.github.io/master/images/wiki/dropbox%20-%20create%20file.JPG)
 
-As an additional preparation step, you may define a data structure using Google Sheets as follows:
+10) Save the flow and this will create the URL from the request object. You will need to paste this URL on the client side (Camunda and Postman) in order to make the client-server interaction happening
 
-| Business Key | First Name | Last Name | Date Created | Date Read |
-|---|---|---|---|---|
+![](https://raw.githubusercontent.com/DigiBP/digibp.github.io/master/images/wiki/URLcreated.JPG)
 
-## 3. iSaaS Endpoint: create-customer-data
 
-First, place a `custom webhook` module into the `create-customer-data` scenario and **retrieve the data structure** by sending a `POST` request from Postman including the execution of the following pre-request script:
+## 2. Postman
 
+Open Postman
+
+1) Set the http verb to "POST" (see red arrow in the below image)
+2) Click on "Headers" (see red rectangle in the below image) and enter both "Content-Type" as the Key and "application/json" as the Value
+
+![](https://raw.githubusercontent.com/DigiBP/digibp.github.io/master/images/wiki/postman%20POST%20and%20Headersdropbox%20.png)
+
+3) Click on "Body" (located right next to headers), select "raw" and enter {{payload}} as it is depicted in the image below
+
+![](https://raw.githubusercontent.com/DigiBP/digibp.github.io/master/images/wiki/postman%203%20dropbox%20.png)
+
+4) Click on "Pre-request Script (right next to body) and enter the following script:
 ```JavaScript
 // Connector-START • Camunda HTTP Connector JavaScript emulation:
 eval(pm.environment.get("camunda"));
 // Connector-END
 
 // Test-Data-START • Initialise process variables, and (optionally) business key and/or process id:
-firstName = "Andreas";
-lastName = "Martin";
-execution.setBusinessKey("case-001");
+
+    // execution.setProcessBusinessKey("case-001");
+
 // Test-Data-END
+// Body-START • Postman Body {{payload}}:
+file = "hello.txt";
+path = "/FHNW";
+content = "hello world";
 
 // Service-Task-Input-START • Camunda HTTP Connector Input Parameter payload Script:
-out = JSON.stringify({
-    "firstName": firstName,
-    "lastName": lastName,
-    "businessKey": execution.getBusinessKey()
-});
+     out = JSON.stringify({
+        // Your JSON
+        "file": file,
+        "path": path,
+        "content": content
+
+     });
 // Service-Task-Input-END
 
-// Body-START • Postman Body {{payload}}:
+
 payload.set(out);
-// Body-END 
+// Body-END
+
 ```
 
-Then you may set a `timestampCreated` variable, which will be used to indicate when the data record has been created:
+5) Copy the URL created at the end of the previous section and paste it into the Postman URL (see red arrow in the below image)
 
-[![](https://digibp.github.io/images/wiki/2018-04-07_17h36_55.png)](https://digibp.github.io/images/wiki/2018-04-07_17h36_55.png)
+![](https://raw.githubusercontent.com/DigiBP/digibp.github.io/master/images/wiki/postman%20URL%20dropbox.png)
 
-Add a new row to your sheet by mapping the variables:
+You are now ready to test your Flow
 
-[![](https://digibp.github.io/images/wiki/2018-04-07_17h40_53.png)](https://digibp.github.io/images/wiki/2018-04-07_17h40_53.png)
+6) Click on "Send"
+7) Check your Dropbox, in case the txt file containing the text "hello world!" is created in the folder FHNW, then... 
 
-Finally, run the Postman request again to verify that the scenario works.
+> CONGRATULATIONS!  
 
-## 4. iSaaS Endpoint: read-customer-data
+Otherwise try it again!
 
-Similar to above, start the `read-customer-data` scenario `custom webhook` module and retrieve the data structure by sending a `GET` request including the following URL query parameter: `https://hook.integromat.com/xyz/?businessKey=case-001`.
+## 3. Modelling the Workflow in Camunda
 
-Also similar to above, you may set a `timestampRead` variable, which will be used to indicate when the data record has been read at the lastly.
-
-Then, retrieve the corresponding sheet row by using the `businessKey` as filtering value:
-
-[![](https://digibp.github.io/images/wiki/2018-04-07_18h00_14.png)](https://digibp.github.io/images/wiki/2018-04-07_18h00_14.png)
-
-You may update the retrieved row with the `timestampRead` variable:
-
-[![](https://digibp.github.io/images/wiki/2018-04-07_18h06_53.png)](https://digibp.github.io/images/wiki/2018-04-07_18h06_53.png)
-
-Finalise the scenario with a `Webhook response` module, which returns the retrieved data:
-
-[![](https://digibp.github.io/images/wiki/2018-04-07_18h09_28.png)](https://digibp.github.io/images/wiki/2018-04-07_18h09_28.png)
-
-And define the following response JSON body:
-
-```JSON
-{
-   "firstName":"{{2.columnfirstname}}",
-   "lastName":"{{2.columnlastname}}",
-   "sheetURL":"{{2.sheetUrl}}"
-}
-```
-
-> The number `2.` in the JSON body refers to the module in the Integromat scenario, which is maybe different in your scenario.
-
-Finally, run the `GET` request again in Postman including a test script as exemplarily described as follows to verify that the scenario works:
-
-```JavaScript
-// Connector-START • Camunda HTTP Connector JavaScript emulation:
-eval(pm.environment.get("camunda"));
-// Connector-END
-
-// Service-Task-Output-START • Camunda HTTP Connector Output Parameter firstName Script:
-object = JSON.parse(response);
-firstName = object.firstName;
-// Service-Task-Output-END
-
-// Service-Task-Output-START • Camunda HTTP Connector Output Parameter lastName Script:
-object = JSON.parse(response);
-lastName = object.lastName;
-// Service-Task-Output-END
-
-// Service-Task-Output-START • Camunda HTTP Connector Output Parameter sheetURL Script:
-object = JSON.parse(response);
-sheetURL = object.sheetURL;
-// Service-Task-Output-END
-
-// Test-START • Postman Test:
-pm.test("Test firstName: " + firstName, function() {
-    pm.expect(firstName).to.include("");
-});
-pm.test("Test lastName: " + lastName, function() {
-    pm.expect(lastName).to.include("");
-});
-pm.test("Test sheetURL: " + sheetURL, function() {
-    pm.expect(sheetURL).to.include("http");
-});
-// Test-END
-```
-
-## 4. Service Integration and Deployment
-
-Similarly, do the service integration as described in the [Service Integration](Getting-Started-Service-Integration#3-service-integration) guide.
-
-The `GET` request including the `businessKey` as URL query parameter can be realised as follows:
-
-[![](https://digibp.github.io/images/wiki/2018-04-07_18h20_32.png)](https://digibp.github.io/images/wiki/2018-04-07_18h20_32.png)
-
-> In a Camunda environment where dependency injection and/or spring beans are available such as in Camunda Spring Boot, the current `businessKey` can be retrieved by using `${execution.getBusinessKey()}`.
 
 Now you are ready to deploy your process and test if it works as expected.
