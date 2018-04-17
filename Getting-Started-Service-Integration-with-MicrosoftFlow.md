@@ -152,7 +152,6 @@ Otherwise try it again!
 
 ![](https://raw.githubusercontent.com/DigiBP/digibp.github.io/master/images/wiki/Dropbox%20model%205.png)
 
-
 6) In this same connector add variable method as type text and set its value to  POST.
 
 
@@ -165,6 +164,7 @@ Otherwise try it again!
 )
 
 8) Add another variable payloadscript of type inline script and set its value as follows:-
+    
     var data = execution.getVariable("content");
     var file = execution.getVariable("file");
     var path = execution.getVariable("path");
