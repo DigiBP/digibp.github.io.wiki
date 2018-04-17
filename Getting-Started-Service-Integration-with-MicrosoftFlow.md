@@ -125,34 +125,41 @@ Otherwise try it again!
 
 1) Create a new bpmn diagram in Camunda modeler as below. Model activities and tasks as follows.
 
+
 ![](https://raw.githubusercontent.com/DigiBP/digibp.github.io/master/images/wiki/Dropbox%20model%201.png)
+
 
 2) Click on content written. Create a form with content text field in this start event. This field will hold the content that we want to publish in the file in dropbox account. 
 
+
 ![](https://raw.githubusercontent.com/DigiBP/digibp.github.io/master/images/wiki/Dropbox%20model%202.png)
+
 
 3) In the review file content task go to properties and add following variables in the form fields. Variables like file,path, content, review are string while approved is boolean type.
 
 
 ![](https://raw.githubusercontent.com/DigiBP/digibp.github.io/master/images/wiki/Dropbox%20model%203.png)
 
+
 4) For the service task create publish new file in dropbox go to the properties section. Click on Configure connector to add its properties.
 
 
 ![](https://raw.githubusercontent.com/DigiBP/digibp.github.io/master/images/wiki/Dropbox%20model%204.png)
+
 
 5) In this section add URL as text variable and set its value to the URL of the MSFlow service as discussed in section 2 Postman point 6 above.
 
 
 ![](https://raw.githubusercontent.com/DigiBP/digibp.github.io/master/images/wiki/Dropbox%20model%205.png)
 
+
 6) In this same connector add variable method as type text and set its value to  POST.
+
 
 ![](https://raw.githubusercontent.com/DigiBP/digibp.github.io/master/images/wiki/Dropbox%20model%206.png
 )
 
 7) In this connector add another variable for headers with type Map and set its value to Content-Type = application/json
-
 
 ![](https://raw.githubusercontent.com/DigiBP/digibp.github.io/master/images/wiki/Dropbox%20model%208.png
 )
@@ -168,8 +175,11 @@ Otherwise try it again!
 
 9) Configure show success message and content is rejected tasks as show in figures below. Add variables    in their forms as shown below with messages.
 
+
  ![](https://raw.githubusercontent.com/DigiBP/digibp.github.io/master/images/wiki/Dropbox%20model%209.png)
 
+
  ![](https://raw.githubusercontent.com/DigiBP/digibp.github.io/master/images/wiki/Dropbox%20model%2010.png)
+
 
 Once the process is modeled it can be deployed and started in Camunda workflow system. The steps are given in the earlier guides. The BPMN file can be downloaded from this location.
