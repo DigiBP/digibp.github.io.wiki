@@ -117,6 +117,8 @@ In this guide we are going to integrate the following endpoint:
     "businessKey": "case-001"
 }
 ```
+
+• *Optional:* `businessKey`
   
 **Success Response**  • *Code:* `200 OK` • *Sample Body:*
 
