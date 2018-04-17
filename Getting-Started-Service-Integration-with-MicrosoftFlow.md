@@ -6,9 +6,9 @@ This iSaaS guide is a follow-up of the [Service Integration](Getting-Started-Ser
 
 #### Contents:
 - [Scenario](#scenario)
-- [1. Microsoft Flow](#1.MicrosoftFlow)
-- [2. Postman](#2-Postman)
-- [3. Modelling the Workflow in Camunda](#3-Modelling)
+- [1. Microsoft Flow](#1-microsoft-flow)
+- [2. Postman](#2-postman)
+- [3. Modelling the Workflow in Camunda](#3-modelling-the-workflow-in-camunda)
 
 ## Scenario
 
