@@ -185,5 +185,6 @@ Otherwise try it again!
 
 
 Once the process is modeled it can be deployed and started in Camunda workflow system. The steps are given in the earlier guides. The BPMN file can be downloaded from this github location. The file data is shown in xml format. This data can be copied and pasted in the xml view of the camunda modeler.
+ ![](https://raw.githubusercontent.com/DigiBP/digibp.github.io/master/images/wiki/xml_view.png)
 
 [Dropbox BPMN File](https://github.com/DigiBP/digibp.github.io/blob/master/_data/DropboxProcess.bpmn)
