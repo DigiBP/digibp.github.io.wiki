@@ -319,13 +319,13 @@ You may create an own version of the Echo-Endpoint on [PutsReq](https://www.puts
 const parsedBody = JSON.parse(request.body);
     
 // Build a response
-if (parsedBody.variableA && parsedBody.variableB && parsedBody.businessKey) {
+if (parsedBody.variableA && parsedBody.variableB) {
     response.status = 200;
     response.headers['Content-Type'] = 'application/json';
     response.body = {
         variableA: parsedBody.variableA + " ECHO!!!",
         variableB: parsedBody.variableB  + " ECHO!!!",
-        businessKey: parsedBody.businessKey,
+        businessKey: parsedBody.businessKey // optional
     };
 } else {
     response.status = 404;
