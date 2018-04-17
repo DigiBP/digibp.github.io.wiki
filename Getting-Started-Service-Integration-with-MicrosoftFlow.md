@@ -117,9 +117,10 @@ You are now ready to test your Flow
 6) Click on "Send"
 7) Check your Dropbox, in case the txt file containing the text "hello world!" is created in the folder FHNW, then... 
 
-> CONGRATULATIONS!  
+> CONGRATULATIONS! You a ready to implement the API consumption in Camunda. Go to the following section. 
 
-Otherwise try it again!
+Otherwise, something went wrong. 
+No worries, just try again until it works.
 
 ## 3. Modelling the Workflow in Camunda
 
@@ -175,7 +176,7 @@ Otherwise try it again!
 
     ![](https://raw.githubusercontent.com/DigiBP/digibp.github.io/master/images/wiki/Dropbox%20model%207.png)
 
-9) Configure show success message and content is rejected tasks as show in figures below. Add variables    in their forms as shown below with messages.
+9) Configure show success message and content is rejected tasks as show in figures below. Add variables in their forms as shown below with messages.
 
 
  ![](https://raw.githubusercontent.com/DigiBP/digibp.github.io/master/images/wiki/Dropbox%20model%209.png)
