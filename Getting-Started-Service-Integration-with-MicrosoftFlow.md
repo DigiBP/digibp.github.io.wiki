@@ -164,12 +164,14 @@ Otherwise try it again!
 )
 
 8) Add another variable payloadscript of type inline script and set its value as follows:-
-    
+
+    ```JavaScript
     var data = execution.getVariable("content");
     var file = execution.getVariable("file");
     var path = execution.getVariable("path");
     var out = { "content":data, "file": file, "path":path};
     JSON.stringify(out);
+   ```
 
     ![](https://raw.githubusercontent.com/DigiBP/digibp.github.io/master/images/wiki/Dropbox%20model%207.png)
 
