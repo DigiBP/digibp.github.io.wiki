@@ -3,5 +3,6 @@
 * [Getting Started](Getting-Started)
     * [Workflow](Getting-Started-Workflow)
     * [Service Integration](Getting-Started-Service-Integration)
+    * [Service Integration with Microsoft Flow - Dropbox Use Case](Getting-Started-Service-Integration-with-MicrosoftFlow)
     * [iSaaS Integromat](Getting-Started-Integromat)
 * [FAQ Camunda](FAQ-Camunda)
