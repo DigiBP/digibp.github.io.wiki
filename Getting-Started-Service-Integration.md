@@ -255,7 +255,7 @@ Finally, the test cycle closes here, by writing the Postman test between `// Tes
 
 > Please note that this only works for APIs where you can control the answers.
 
-If you did everything as instructed in shown in the following solution, you should receive a `200 OK` and some passing test.
+If you did everything as instructed and shown in the following solution, you should receive a `200 OK` and some passing test.
 
 ```JavaScript
 // Connector-START • Camunda HTTP Connector JavaScript emulation:
