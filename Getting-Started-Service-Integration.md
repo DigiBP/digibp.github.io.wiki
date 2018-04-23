@@ -5,23 +5,23 @@ This service integration guide is a follow-up of the [Workflow Getting Started](
 > This guide relies on the previous configured settings, as part of the [Workflow Getting Started](Getting-Started-Workflow) guide, such as the Camunda Modeler and a running instantiation of the [`digibp-camunda-template`](https://github.com/DigiBP/digibp-camunda-template) locally (on-premise) or remotely (cloud).
 
 #### Contents:
-- [Pre-requisite: Camunda Modeler Templates and Postman](#pre-requisite-camunda-modeler-templates-and-postman)
+- [Pre-requisite: Camunda Modeler Templates and Postman](#pre-requisite--camunda-modeler-templates-and-postman)
     - [Camunda Modeler Templates](#camunda-modeler-templates)
     - [Postman](#postman)
 - [1. Modelling the Workflow](#1-modelling-the-workflow)
 - [2. Integration Engineering and Testing](#2-integration-engineering-and-testing)
     - [Echo-Endpoint](#echo-endpoint)
-    - [Step 1: Sample Call](#step-1-sample-call)
-    - [Step 2: Import Camunda Environment](#step-2-import-camunda-environment)
-    - [Step 3: Pre-request Script](#step-3-pre-request-script)
-    - [Step 4: Tests](#step-4-tests)
+    - [Step 1: Sample Call](#step-1--sample-call)
+    - [Step 2: Import Camunda Environment](#step-2--import-camunda-environment)
+    - [Step 3: Pre-request Script](#step-3--pre-request-script)
+    - [Step 4: Tests](#step-4--tests)
 - [3. Service Integration](#3-service-integration)
-    - [Step 1: HTTP Connector and Template](#step-1-http-connector-and-template)
-    - [Step 2: Input Parameter](#step-2-input-parameter)
-    - [Step 3: Output Parameters](#step-3-output-parameters)
-    - [Step 4: Deployment](#step-4-deployment)
+    - [Step 1: HTTP Connector and Template](#step-1--http-connector-and-template)
+    - [Step 2: Input Parameter](#step-2--input-parameter)
+    - [Step 3: Output Parameters](#step-3--output-parameters)
+    - [Step 4: Deployment](#step-4--deployment)
 - [Echo Endpoint on PutsReq](#echo-endpoint-on-putsreq)
-- [References / Links](#references-links)
+- [References / Links](#references---links)
 
 ## Pre-requisite: Camunda Modeler Templates and Postman
 
@@ -98,7 +98,6 @@ And finally, you define the `Echo inspected` end event.
 
 In engineering, especially in software development, software testing is a fundamental principle. Developers are writing tests before they start with their actual implementation to specify what the application has to fulfil - this is referred to unit testing<sup name="ref2r">[2](#ref2)</sup>.
 
-
 It is therefore not surprising that testing is not excluded as well when using APIs<sup name="ref3r">[3](#ref3)</sup> and integrating services. Consequently, it is recommended to write API tests prior doing a service integration into a BPMN or CMMN workflow too.
 
 In this guide we are going to integrate the following endpoint:
@@ -161,7 +160,7 @@ As mentioned above testing is an essential part of engineering. And when testing
 
 > This feature enables you to write test with an environment which makes you feel as you would write directly within Camunda. 
 
->And yes for the techies, `eval` is evil, but it is currently the only way to integrate predefined JavaScript code into Postman.
+> And yes for the techies, `eval` is evil, but it is currently the only way to integrate predefined JavaScript code into Postman.
 
 For the following two steps ([Pre-request Script](#step-3:-pre-request-script) and [Tests](#step-4:-tests)) you can import a collection as a blueprint:
 
