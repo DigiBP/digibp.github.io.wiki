@@ -1,7 +1,7 @@
 This page contains the required installations before attending the DigiBP classes.
 
 #### Contents:
-- [1. Installations for the second DigiBP class](#1-installations-for-the-second-digibp-class)
+[1. Installations for the second DigiBP class](#1-installations-for-the-second-digibp-class)
   
 ## 1. Installations for the second DigiBP class
 

@@ -1,7 +1,7 @@
 This page contains the recommended tutorials in preparation to the DigiBP classes. 
 
 #### Contents:
-- [1. Tutorials for the second DigiBP class](#1-tutorials-for-the-second-digibp-class)
+[1. Tutorials for the second DigiBP class](#1-tutorials-for-the-second-digibp-class)
   
 ## 1. Tutorials for the second DigiBP class
 * Getting started Visual Studio Code - https://code.visualstudio.com/docs/introvideos/basics
