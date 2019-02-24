@@ -2,8 +2,9 @@ This is the Wiki space containing tutorials, FAQs and instructions for the FHNW 
 
 #### DigiBP19 Contents:
 * [Installations](Installations)
+* [Group Activity Workflow](Group-Activity-Workflow)
+* [Hands-on Workflow](Hands-On-Workflow)
 * [Tutorials](Tutorials)
-* [Basics in Workflow Modelling and Implementation - Hands-on](Hands-On-Workflow-Basics)
 
 #### DigiBP18 Contents:
 * [Prerequisites](Prerequisites)
