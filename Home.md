@@ -4,6 +4,7 @@ This is the Wiki space containing tutorials, FAQs and instructions for the FHNW 
 * [Installations](Installations)
 * [Group Activity Workflow](Group-Activity-Workflow)
 * [Hands-on Workflow](Hands-On-Workflow)
+* [Deployment to Heroku](Deployment-To-Heroku)
 * [Tutorials](Tutorials)
 
 #### DigiBP18 Contents:

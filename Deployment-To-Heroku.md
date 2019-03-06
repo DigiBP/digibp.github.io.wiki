@@ -1,0 +1,77 @@
+This tutorial describes how to deploy a Camunda application to Heroku PaaS platform from a GitHub repository. 
+
+#### Contents:
+- [1. Heroku PaaS Deployment](#2-heroku-paas-deployment)
+  - [New Heroku App](#new-heroku-app)
+  - [GitHub-based Deployment](#github-based-deployment)
+  - [Logs and Camunda on Heroku](#logs-and-camunda-on-heroku)
+  - [Adding Collaborators](#adding-collaborators)
+- [2. Testing Camunda Modeler and Heroku](#2-testing-camunda-modeler-and-heroku)
+
+
+## 1. Heroku PaaS Deployment
+
+In this step, we are going to the deploy the `digibp-camunda-template` based project to Heroku PaaS using a GitHub repository. 
+
+### New Heroku App
+
+If haven't already registered to the Heroku PaaS, you have to do so first. Then you can create a new App as shown here (use a different name, possibly the name of your group). This step should be performed by only one member of the team. Other members can [access the App as collaborators](#adding-collaborators).
+
+![](https://digibp.github.io/images/wiki/2018-03-13_15h57_24.png)
+
+### GitHub-based Deployment
+
+Then switch to `deploy`, use the GitHub deployment method, and you may have to authorise Heroku to access your GitHub account (only applies for the first time):
+
+![](https://digibp.github.io/images/wiki/2018-03-13_15h58_16.png)
+
+Search for the GitHub repository of your group and connect it (only applies for the first time):
+
+![](https://digibp.github.io/images/wiki/2018-03-13_15h59_26.png)
+
+Finally, you can press the button `Deploy Branch` to trigger the deployment process:
+
+![](https://digibp.github.io/images/wiki/2018-03-13_15h59_37.png)
+
+### Logs and Camunda on Heroku
+
+You may want to have a look at the current Logs, which you can find under `more`:
+
+![](https://digibp.github.io/images/wiki/2018-03-13_16h01_00.png)
+
+After the `state changed from starting to up`, you can open the app by using the button `open app`. You should see the Camunda login view:
+
+![](https://digibp.github.io/images/wiki/2018-03-13_16h01_13.png)
+
+Based on the default configuration, the admin username is `demo`, and the password is as well `demo`.
+
+### Adding Collaborators
+
+The team members can be added as collaborators. This enables the team to access the same deployment on Heroku.
+
+Click on the `Access` or `Manage Access` links as highlighted in the figure:
+
+![](https://digibp.github.io/images/wiki/add_collaborators.png)
+
+Enter the email id of your team members (the one used for Heroku registration):
+
+![](https://digibp.github.io/images/wiki/add_new_collaborator.png)
+
+
+## 2. Testing Camunda Modeler and Heroku
+
+This section describes the remote testing method on the Heroku PaaS using the Camunda modeller. With this method you can test BPMN, DMN and CMMN files. To identify any issues in the execution of the models,  you have to consult the logs on Heroku.
+
+> Please note that this Camunda Modeler feature is available from version 1.12.0+
+
+You can deploy BPMN, DMN and CMMN diagrams directly from the modeler.
+
+First, you must have a configured deployment endpoint - preferably to the Heroku instantiation:
+
+![](https://digibp.github.io/images/wiki/2018-03-16_18h57_09.gif)
+
+Then you can deploy the current diagram by clicking the deploy icon in the menu bar and choose `Deploy Current Diagram`:
+
+![](https://digibp.github.io/images/wiki/2018-03-16_19h10_09.gif)
+
+If you receive a 500 error message, you may have to consult the server logs locally or on Heroku.
