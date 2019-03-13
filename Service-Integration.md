@@ -142,6 +142,8 @@ In this usecase a new pizza can be added to the menu of the Pizzeria.
 
 ### Create Add Pizza Model
 
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration/ProcessModelPOST.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/ProcessModelPOST.PNG)
+
 ### POST using Postman
 
 In this guide we are going to integrate the following endpoint:
@@ -176,7 +178,13 @@ In this guide we are going to integrate the following endpoint:
 
 Integrate your services into your process model as described in the subsequent steps as shown below:
 
-[![](https://digibp.github.io/images/wiki/2018-04-05_21h34.gif)](https://digibp.github.io/images/wiki/2018-04-05_21h34.gif)
+Select method POST. Next, copy&paste the endpoint: `https://putsreq.com/hpPGiAaf1zr8WOKydhnU` next to the POST method. Then, fill in the headers.
+
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration/PostmanPost01.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/PostmanPost01.PNG)
+
+
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration/PostmanPost02.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/PostmanPost02.PNG)
+
 
 ### Step 1: HTTP Connector
 
