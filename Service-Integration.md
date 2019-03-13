@@ -13,7 +13,8 @@ This getting-started illustrates how service integration can be realized with Ca
   - [Step 1: HTTP Connector](#step-1-http-connector)
   - [Step 2: Input Parameter](#step-2-input-parameter)
   - [Step 3: Output Parameters](#step-3-output-parameters)
-  - [Step 4: Deployment](#step-4-deployment)
+  - [Step 4: Show Menu](#step-4-show-menu)
+  - [Step 5: Deployment](#step-5-deployment)
 - [Get Pizza Menu Endpoint on PutsReq](#get-pizza-menu-endpoint-on-putsreq)
 - [2. Add Pizza Service](#2-add-pizza-service)
   - [Create Add Pizza Model](#create-add-pizza-model)
@@ -24,7 +25,7 @@ This getting-started illustrates how service integration can be realized with Ca
   - [Step 1: HTTP Connector](#step-1-http-connector-1)
   - [Step 2: Input Parameter](#step-2-input-parameter-1)
   - [Step 3: Output Parameters](#step-3-output-parameters-1)
-  - [Step 4: Deployment](#step-4-deployment-1)
+  - [Step 4: Deployment](#step-4-deployment)
 - [Add Pizza Endpoint on PutsReq](#add-pizza-endpoint-on-putsreq)
 - [References / Links](#references--links)
 
@@ -89,26 +90,37 @@ Finally, integrate your service into your process model as described in the subs
 
 ### Step 1: HTTP Connector
 
+Select "Get menu" and select "Connector" from the General tab in the panel properties (see left-hand side of the figure below).
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu.PNG)
 
 ### Step 2: Input Parameter
 
-Sevice Task: Get menu. Input parameter: GET method.
+Select "Get menu" and add GET method as input parameter (see in the figure below). 
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-Method.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-Method.PNG)
 
-Sevice Task: Get menu. Input parameter: endpoint URL (see bottom-right corner).
+Select "Get menu" and add the URL input parameter (see bottom-right corner of the figure below). The URL refers to the endpoint created in PutsReq: `https://putsreq.com/0T83h2p0LDp0dxrKiYHH`
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-URL.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-URL.PNG)
 
 
 ### Step 3: Output Parameters
 
-Sevice Task: Get menu. Output parameter: pizzaList. This output paramenter needs to be transformed into a Json object, which is done by the script (see the bottom-right corner).
+Select "Get menu" and add the output parameter "pizzaList". This output paramenter needs to be transformed into a Json object, which is done by the script (see bottom-right corner of the figure below).
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-PizzaList.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-PizzaList.PNG)
 
 
-### Step 4: Deployment
+### Step 4: Show Menu
 
-Now you are ready to deploy your process and test if it works as expected.
+Select "Show Menu" and add the form field "pizzaList". This form field will be populated with the available pizza from the Menu once the process runs. 
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration/ShowMenu-GetScenario.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/ShowMenu-GetScenario.PNG)
+
+### Step 5: Deployment
+
+Now you are ready to deploy your process and test if it works as expected. For that, you are encouraged to use the FHNW DigiBP classroom instantiation. 
+
+- Enter deployment name and your Tenant ID.
+- Enter the deployment endpoint (copy&paste): `https://digibp.herokuapp.com/rest/deployment/create`
+- Go to the DigiBP classroom instantiation welcome and landing page: https://digibp.herokuapp.com
+- If it works, you can yell!!! Else, go back to [step 1](#step-1-http-connector).
 
 ## Get Pizza Menu Endpoint on PutsReq
 
