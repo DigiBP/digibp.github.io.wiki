@@ -1,6 +1,6 @@
 This getting-started illustrates how service integration can be realized with Camunda and the help of Postman.
 
-> This guide relies on the previous configured settings, as part of the [Workflow Getting Started](Getting-Started-Workflow) guide, such as the Camunda Modeler and a running instantiation of the `digibp-camunda-template` on Heroku.
+> This guide relies on the previous configured settings, such as the Camunda Modeler and a running instantiation of the `digibp-camunda-template` on Heroku.
 
 #### Contents:
 - [Pre-requisite: Postman](#pre-requisite-postman)
