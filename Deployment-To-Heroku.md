@@ -7,11 +7,12 @@ This tutorial describes how to deploy a Camunda application to Heroku PaaS platf
   - [Logs and Camunda on Heroku](#logs-and-camunda-on-heroku)
   - [Adding Collaborators](#adding-collaborators)
 - [2. Testing Camunda Modeler and Heroku](#2-testing-camunda-modeler-and-heroku)
+  - [Model Storage](#model-storage)
 
 
 ## 1. Heroku PaaS Deployment
 
-In this step, we are going to the deploy the `digibp-camunda-template` based project to Heroku PaaS using a GitHub repository. 
+In this step, we are going to the deploy the `digibp-camunda-template` based project to Heroku PaaS using a GitHub repository. The contents of the `digibp-camunda-template` are explained [here](Camunda-Template-Structure).
 
 ### New Heroku App
 
@@ -75,3 +76,7 @@ Then you can deploy the current diagram by clicking the deploy icon in the menu 
 ![](https://digibp.github.io/images/wiki/2018-03-16_19h10_09.gif)
 
 If you receive a 500 error message, you may have to consult the server logs locally or on Heroku.
+
+### Model Storage
+
+Save your model under `src\main\resources\modelling` to get collected by the Camunda workflow engine.
