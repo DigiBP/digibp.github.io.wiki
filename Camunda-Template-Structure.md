@@ -6,13 +6,7 @@ From a starting point, your repository already contains some artefacts such as s
 
 Your GitHub group repository already contains the Camunda Template. 
 
-### Camunda Template Structure
-
-
-
-![](https://digibp.github.io/images/wiki/2018-03-13_13h20_03.png)
-
-Extract the ZIP file and copy its content to the folder of your new project:
+### The Structure
 
 ![](https://digibp.github.io/images/wiki/digibp-camunda-template-stucture.png)
 
