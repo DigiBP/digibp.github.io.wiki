@@ -73,24 +73,37 @@ In this guide we are going to integrate the following endpoint:
 
 As a first step try to send the sample call in Postman by following the images:
 
+Set the method to GET and past the endpoint URL.
+
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration/GETPostman01.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/GETPostman01.PNG)
+
+After clicking on "Send" you should receive the response with all the available Pizza from the Menu (see bottom part of the below image).
+
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration/GET-Postman02.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/GET-Postman02.PNG)
+
 
 
 ### Service Integration for GET
 
 Finally, integrate your service into your process model as described in the subsequent steps below:
 
-[![](https://digibp.github.io/images/wiki/2018-04-05_21h34.gif)](https://digibp.github.io/images/wiki/2018-04-05_21h34.gif)
-
 ### Step 1: HTTP Connector
 
-
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu.PNG)
 
 ### Step 2: Input Parameter
 
+Sevice Task: Get menu. Input parameter: GET method.
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-Method.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-Method.PNG)
+
+Sevice Task: Get menu. Input parameter: endpoint URL (see bottom-right corner).
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-URL.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-URL.PNG)
 
 
 ### Step 3: Output Parameters
 
+Sevice Task: Get menu. Output parameter: pizzaList. This output paramenter needs to be transformed into a Json object, which is done by the script (see the bottom-right corner).
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-PizzaList.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-PizzaList.PNG)
 
 
 ### Step 4: Deployment
