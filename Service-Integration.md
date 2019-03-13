@@ -1,4 +1,4 @@
-This getting-started illustrates how service integration can be realized with Camunda and the help of Postman.
+This hands-on contains two usecases for the service integration that can be realized with Camunda. Each usecase starts with the creation and test of the API requests with the help of Postman.
 
 > This guide relies on the previous configured settings, such as the Camunda Modeler and a running instantiation of the `digibp-camunda-template` on Heroku.
 
@@ -6,23 +6,23 @@ This getting-started illustrates how service integration can be realized with Ca
 - [Pre-requisite - Postman](#pre-requisite---postman)
 - [1. Get Pizza Menu Service](#1-get-pizza-menu-service)
   - [Create and Test the HTTP GET request with Postman](#create-and-test-the-http-get-request-with-postman)
-  - [Create Get Pizza Menu Process Model](#create-get-pizza-menu-process-model)
+  - [Create the "Get Pizza Menu Process Model"](#create-the-%22get-pizza-menu-process-model%22)
   - [Step 1: HTTP Connector](#step-1-http-connector)
   - [Step 2: Input Parameter](#step-2-input-parameter)
   - [Step 3: Output Parameters](#step-3-output-parameters)
   - [Step 4: Show Menu](#step-4-show-menu)
   - [Step 5: Deployment](#step-5-deployment)
-- [Get Pizza Menu Endpoint on PutsReq](#get-pizza-menu-endpoint-on-putsreq)
+- [OPTIONAL: Get Pizza Menu Endpoint on PutsReq](#optional-get-pizza-menu-endpoint-on-putsreq)
 - [2. Add Pizza Service](#2-add-pizza-service)
   - [Create and Test the HTTP POST request with Postman](#create-and-test-the-http-post-request-with-postman)
-  - [Create Add Pizza Process Model](#create-add-pizza-process-model)
+  - [Create the "Add Pizza Process Model"](#create-the-%22add-pizza-process-model%22)
   - [Step 1: Form Field](#step-1-form-field)
   - [Step 2: HTTP Connector](#step-2-http-connector)
   - [Step 3: Input Parameter](#step-3-input-parameter)
   - [Step 4: Output Parameters](#step-4-output-parameters)
   - [Step 5: Show Pizza Menu](#step-5-show-pizza-menu)
   - [Step 6: Deployment](#step-6-deployment)
-- [Add Pizza Endpoint on PutsReq](#add-pizza-endpoint-on-putsreq)
+- [OPTIONAL: Add Pizza Endpoint on PutsReq](#optional-add-pizza-endpoint-on-putsreq)
 - [References / Links](#references--links)
 
 ## Pre-requisite - Postman
@@ -63,7 +63,7 @@ In case of **unsuccessful response**, the following message will be returned:
 • *Code:* `404 UNAUTHORIZED`
 
 
-### Create Get Pizza Menu Process Model
+### Create the "Get Pizza Menu Process Model"
 
 Now that the HTTP GET request works, we are ready to implement the service integration using the **Camunda Modeller**. 
 
@@ -106,7 +106,7 @@ For that, we are going to use the FHNW DigiBP classroom instantiation.
 - Go to the DigiBP classroom instantiation welcome and landing page: https://digibp.herokuapp.com
 - If it works, you can yell!!! Else, go back to [step 1](#step-1-http-connector).
 
-## Get Pizza Menu Endpoint on PutsReq
+## OPTIONAL: Get Pizza Menu Endpoint on PutsReq
 
 > This is optional: Just in case the predefined endpoint is not working or may want to create an own instantiation.
 
@@ -170,7 +170,7 @@ In case of **unsuccessful response**, the following message will be returned:
 **Try again. You can make it!!!**
 
 
-### Create Add Pizza Process Model
+### Create the "Add Pizza Process Model"
 
 Now that the HTTP POST request works, we are ready to implement the service integration using the **Camunda Modeller**. 
 
@@ -229,7 +229,7 @@ For that, we are going to use the FHNW DigiBP classroom instantiation.
 - If it works, you can yell and dance!!! 
   Else, go back to [step 1](#step-1-form-field).
 
-## Add Pizza Endpoint on PutsReq
+## OPTIONAL: Add Pizza Endpoint on PutsReq
 
 > This is optional: Just in case the predefined endpoint is not working or may want to create an own instantiation.
 
@@ -257,10 +257,7 @@ if (parsedBody.name) {
 
 ## References / Links
 
-<sup name="ref1">[1](#ref1r)</sup> _Unit testing_
-- https://en.wikipedia.org/wiki/Unit_testing
-
-<sup name="ref2">[2](#ref2r)</sup> _API Debugging and Testing_ 
+<sup name="ref2">[1](#ref2r)</sup> _API Debugging and Testing_ 
 - https://www.getpostman.com/tools#debug
 - https://blog.getpostman.com/2014/03/07/writing-automated-tests-for-apis-using-postman
 
