@@ -1,5 +1,3 @@
-## Camunda Template
-
 From a starting point, your repository already contains some artefacts such as strategic and human flow modelling files (BPMN), images or a `README.md` file:
 
 ![](https://digibp.github.io/images/wiki/2018-03-13_13h44_48.png)
