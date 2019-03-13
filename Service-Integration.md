@@ -3,22 +3,30 @@ This getting-started illustrates how service integration can be realized with Ca
 > This guide relies on the previous configured settings, such as the Camunda Modeler and a running instantiation of the `digibp-camunda-template` on Heroku.
 
 #### Contents:
-- [Pre-requisite: Postman](#pre-requisite-postman)
+- [Pre-requisite - Postman](#pre-requisite---postman)
 - [1. Get Pizza Menu Service](#1-get-pizza-menu-service)
-    - [Create Get Pizza Menu Model](#create-get-pizza-menu-model)
-    - [GET using Postman](#get-using-postman)
-    - [Get Pizza Menu-Endpoint](#get-pizza-menu-endpoint)
-    - [Test the GET call](#test-the-get-call)
-    - [Service Integration for GET](#service-integration-for-get)
-    - [Get Pizza Menu Endpoint on PutsReq](#get-pizza-menu-endpoint-on-putsreq)
+  - [Create Get Pizza Menu Model](#create-get-pizza-menu-model)
+  - [GET using Postman](#get-using-postman)
+  - [Get Pizza Menu-Endpoint](#get-pizza-menu-endpoint)
+  - [Test the GET call](#test-the-get-call)
+  - [Service Integration for GET](#service-integration-for-get)
+  - [Step 1: HTTP Connector](#step-1-http-connector)
+  - [Step 2: Input Parameter](#step-2-input-parameter)
+  - [Step 3: Output Parameters](#step-3-output-parameters)
+  - [Step 4: Deployment](#step-4-deployment)
+- [Get Pizza Menu Endpoint on PutsReq](#get-pizza-menu-endpoint-on-putsreq)
 - [2. Add Pizza Service](#2-add-pizza-service)
-    - [Create Add Pizza Model](#create-add-pizza-model)
-    - [POST using Postman](#post-using-postman)
-    - [Add Pizza-Endpoint](#add-pizza-endpoint)
-    - [Test the POST call](#test-the-post-call)
-    - [Service Integration for POST](#service-integration-for-post)
-    - [Add Pizza Endpoint on PutsReq](#add-pizza-endpoint-on-putsreq)
-- [References / Links](#references---links)
+  - [Create Add Pizza Model](#create-add-pizza-model)
+  - [POST using Postman](#post-using-postman)
+  - [Add Pizza-Endpoint](#add-pizza-endpoint)
+  - [Test the POST call](#test-the-post-call)
+- [Service Integration for POST](#service-integration-for-post)
+  - [Step 1: HTTP Connector](#step-1-http-connector-1)
+  - [Step 2: Input Parameter](#step-2-input-parameter-1)
+  - [Step 3: Output Parameters](#step-3-output-parameters-1)
+  - [Step 4: Deployment](#step-4-deployment-1)
+- [Add Pizza Endpoint on PutsReq](#add-pizza-endpoint-on-putsreq)
+- [References / Links](#references--links)
 
 ## Pre-requisite - Postman
 
@@ -33,13 +41,16 @@ In this usecase we model a simple process that will display the menu of a Pizzer
 
 Using Camunda Modeller, create the process as follows:
 
-(Get_whole_process.png)
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration/ProcessModelGet.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/ProcessModelGet.PNG)
+
 
 ### GET using Postman
 
 In engineering, especially in software development, software testing is a fundamental principle. Developers are writing tests before they start with their actual implementation to specify what the application has to fulfil - this is referred to unit testing<sup name="ref1r">[1](#ref2)</sup>.
 
 It is therefore not surprising that testing is not excluded as well when using APIs<sup name="ref2r">[2](#ref3)</sup> and integrating services. Consequently, it is recommended to test your API calls before doing a service integration into a BPMN or CMMN workflow too.
+
+
 
 In this guide we are going to integrate the following endpoint:
 
@@ -61,6 +72,8 @@ In this guide we are going to integrate the following endpoint:
 ### Test the GET call
 
 As a first step try to send the sample call in Postman by following the images:
+
+
 
 ### Service Integration for GET
 
