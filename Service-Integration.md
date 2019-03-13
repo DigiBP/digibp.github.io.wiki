@@ -75,11 +75,9 @@ In this guide we are going to integrate the following endpoint:
 As a first step try to send the sample call in Postman by following the images:
 
 Set the method to GET and past the endpoint URL.
-
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration/GETPostman01.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/GETPostman01.PNG)
 
-After clicking on "Send" you should receive the response with all the available Pizza from the Menu (see bottom part of the below image).
-
+Click on "Send". Next, have a look at the response (bottom part of the figure below). All the available Pizza from the Menu should be appear in the form of a Json object.
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration/GET-Postman02.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/GET-Postman02.PNG)
 
 
