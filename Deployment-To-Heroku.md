@@ -79,4 +79,4 @@ If you receive a 500 error message, you may have to consult the server logs loca
 
 ### Model Storage
 
-Save your model under `src\main\resources\modelling` to get collected by the Camunda workflow engine.
+Save your models under `src\main\resources\modelling` and push them to GitHub repository after ensuring it works as expected.
