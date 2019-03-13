@@ -16,10 +16,12 @@ This getting-started illustrates how service integration can be realized with Ca
 - [2. Add Pizza Service](#2-add-pizza-service)
   - [Create and Test the HTTP POST request with Postman](#create-and-test-the-http-post-request-with-postman)
   - [Create Add Pizza Process Model](#create-add-pizza-process-model)
-  - [Step 1: HTTP Connector](#step-1-http-connector-1)
-  - [Step 2: Input Parameter](#step-2-input-parameter-1)
-  - [Step 3: Output Parameters](#step-3-output-parameters-1)
-  - [Step 4: Deployment](#step-4-deployment)
+  - [Step 1: Form Field](#step-1-form-field)
+  - [Step 2: HTTP Connector](#step-2-http-connector)
+  - [Step 3: Input Parameter](#step-3-input-parameter)
+  - [Step 4: Output Parameters](#step-4-output-parameters)
+  - [Step 5: Show Pizza Menu](#step-5-show-pizza-menu)
+  - [Step 6: Deployment](#step-6-deployment)
 - [Add Pizza Endpoint on PutsReq](#add-pizza-endpoint-on-putsreq)
 - [References / Links](#references--links)
 
@@ -71,21 +73,21 @@ Open the Camunda Modeller and create the process model as follows:
 
 ### Step 1: HTTP Connector
 
-Select "Get menu" and select "Connector" from the General tab in the panel properties (see left-hand side of the figure below).
+Select "Get menu" and select "Connector" from the **General tab** in the panel properties (see right-hand side of the figure below).
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu.PNG)
 
 ### Step 2: Input Parameter
 
-Select "Get menu" and add GET method as input parameter (see in the figure below). 
+Select **Connector tab** and add GET method as input parameter (see in the figure below). 
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-Method.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-Method.PNG)
 
-Select "Get menu" and add the URL input parameter (see bottom-right corner of the figure below). The URL refers to the endpoint created in PutsReq: `https://putsreq.com/0T83h2p0LDp0dxrKiYHH`
+Add the URL input parameter (see bottom-right corner of the figure below). The URL refers to the endpoint created in PutsReq: `https://putsreq.com/0T83h2p0LDp0dxrKiYHH`
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-URL.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-URL.PNG)
 
 
 ### Step 3: Output Parameters
 
-Select "Get menu" and add the output parameter "pizzaList". This output paramenter needs to be transformed into a Json object, which is done by the script (see bottom-right corner of the figure below).
+Add the output parameter "pizzaList". This output paramenter needs to be transformed into a Json object, which is done by the script (see bottom-right corner of the figure below).
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-PizzaList.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-PizzaList.PNG)
 
 
@@ -96,7 +98,8 @@ Select "Show Menu" and add the form field "pizzaList". This form field will be p
 
 ### Step 5: Deployment
 
-Now you are ready to deploy your process and test if it works as expected. For that, you are encouraged to use the FHNW DigiBP classroom instantiation. 
+Now we are ready to deploy the process and test if it works as expected. 
+For that, we are going to use the FHNW DigiBP classroom instantiation. 
 
 - Enter deployment name and your Tenant ID.
 - Enter the deployment endpoint (copy&paste): `https://digibp.herokuapp.com/rest/deployment/create`
@@ -175,21 +178,56 @@ Open the Camunda Modeller and create the process model as follows:
 
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration/ProcessModelPOST.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/ProcessModelPOST.PNG)
 
-### Step 1: HTTP Connector
+### Step 1: Form Field
 
+Select the **start event** and create a new form field `name` (see the following figure).
 
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration/StartEvent-POSTScenario.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/StartEvent-POSTScenario.PNG)
 
-### Step 2: Input Parameter
+### Step 2: HTTP Connector
 
+Select **Add Pizza** task and select **Connector** from the General tab in the panel properties (see right-hand side of the figure below).
 
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizza-PostScenario.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizza-PostScenario.PNG)
 
-### Step 3: Output Parameters
+### Step 3: Input Parameter
 
+Select **Add Pizza** task and add the method **POST** as input parameter (see the following figure).
 
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizza-Method-POSTscenario.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizza-Method-POSTscenario.PNG)
 
-### Step 4: Deployment
+Add **headers** as input parameter (see the following figure).
 
-Now you are ready to deploy your process and test if it works as expected.
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizza-Headers-POSTScenario.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizza-Headers-POSTScenario.PNG)
+
+Add **payload** as input parameter (see the following figure).
+
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizza-payload-POSTScenario.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizza-payload-POSTScenario.PNG)
+
+Add **url** as input parameter (see the following figure).
+
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizza-url-POSTscenario.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizza-url-POSTscenario.PNG)
+
+### Step 4: Output Parameters
+
+Add the output parameter "pizzaList". This output paramenter needs to be transformed into a Json object, which is done by the script (see bottom-right corner of the figure below).
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizza-PizzaList-POSTscenario.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizza-PizzaList-POSTscenario.PNG)
+
+### Step 5: Show Pizza Menu
+
+Select "Show Pizza Menu" and add the form field "pizzaList". This form field will be populated with the available pizza from the Menu once the process runs. 
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration/ShowPizzaMenu-POSTscenario.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/ShowPizzaMenu-POSTscenario.PNG)
+
+### Step 6: Deployment
+
+Now we are ready to deploy the process and test if it works as expected. 
+For that, we are going to use the FHNW DigiBP classroom instantiation. 
+
+- Enter deployment name and your Tenant ID.
+- Enter the deployment endpoint (copy&paste): `https://digibp.herokuapp.com/rest/deployment/create`
+- Go to the DigiBP classroom instantiation welcome and landing page: https://digibp.herokuapp.com
+- If it works, you can yell and dance!!! 
+  Else, go back to [step 1](#step-1-form-field).
 
 ## Add Pizza Endpoint on PutsReq
 
