@@ -169,7 +169,9 @@ In case of **unsuccessful response**, the following message will be returned:
 
 ### Create Add Pizza Process Model
 
-Integrate your services into your process model as described in the subsequent steps as shown below:
+Now that the HTTP POST request works, we are ready to implement the service integration using the **Camunda Modeller**. 
+
+Open the Camunda Modeller and create the process model as follows:
 
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration/ProcessModelPOST.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/ProcessModelPOST.PNG)
 
