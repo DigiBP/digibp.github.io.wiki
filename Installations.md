@@ -4,6 +4,8 @@ This page contains the required installations before attending the DigiBP classe
 [1. Installations for DigiBP Lecture 2](#1-installations-for-digibp-lecture-2)
 
 [2. Installations for DigiBP Lecture 4](#2-installations-for-digibp-lecture-4)
+
+[3. Registrations for DigiBP Lecture 5](#3-registrations-for-digibp-lecture-5)
   
 ## 1. Installations for DigiBP Lecture 2
 
@@ -19,3 +21,9 @@ More information on this version - https://blog.camunda.com/post/2019/02/camunda
 ## 2. Installations for DigiBP Lecture 4
 
 * Download and install Postman - https://www.getpostman.com/downloads/
+
+## 3. Registrations for DigiBP Lecture 5
+
+* Register on Integromat - https://www.integromat.com/en/register
+
+* Create a Google account - https://accounts.google.com/signup/v2/webcreateaccount?hl=en-GB&flowName=GlifWebSignIn&flowEntry=SignUp
