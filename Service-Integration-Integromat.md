@@ -89,6 +89,7 @@ The next task is to create an API that reads the data from the **Pizza Menu** Go
 
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/Connect_To_GoogleSheet.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/Connect_To_GoogleSheet.png)
 
+
 #### Step 4: Add Tools - Text Aggregator and Set Variable
 
 - Next, add a new module by searching Tools and selecting the Text Aggregator. Click on Show advanced settings and add details as shown in the figure below. This will create a comma-separated list of the pizza names.
@@ -170,7 +171,7 @@ First we are going to create the API using Integromat.
 
 #### Step 1: Add Webhook for POST
 
-- Create a new Scenario and add a Webhook by following steps 1 through 6 of [Get Pizza Service API in Integromat](###b-create-get-pizza-service-api-in-integromat). However, add a new webhook name add-pizza-menu.
+- Create a new Scenario and add a Webhook by following steps 1 through 6 of [Get Pizza Service API in Integromat](###b-create-get-pizza-service-api-in-integromat). However, add a new webhook name add-pizza-menu. Save and schedule the scenario to execute immediately.
 
 - **This step is important to determine the data structure of the payload and should preferrably be carried out before adding other modules**. Click on Re-determine data structure button. While the webhook is waiting, copy the address to the clipboard and paste it in Postman as described below.
 
