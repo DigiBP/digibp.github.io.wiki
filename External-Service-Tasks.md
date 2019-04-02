@@ -1,7 +1,5 @@
 In the following, you will find some information about the implementation of external service tasks in JavaScript / Node.js or Java.
 
-> Please note, that a video lecture accompanies this information, which is available to registered students only.
-
 #### Contents:
 - [1. External Node Task](#1-external-node-task)
   - [Pre-Requisites](#pre-requisites)
