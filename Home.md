@@ -7,6 +7,7 @@ This is the Wiki space containing tutorials, FAQs and instructions for the FHNW 
 * [Deployment to Heroku](Deployment-To-Heroku)
 * [Hands-on Service Integration](Service-Integration)
 * [Hands-on Service Integration using Integromat](Service-Integration-Integromat)
+* [External Service Tasks](External-Service-Tasks)
 * [Tutorials](Tutorials)
 
 #### DigiBP18 Contents:
