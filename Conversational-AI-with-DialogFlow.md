@@ -118,7 +118,7 @@ To enable a conversation flow, you can add Actions and Parameters. All the entit
 You can add additional parameters like Name and Address and choose corresponding "System Entities" i.e entity types provided by DialogFlow. Note that the entities you created earlier are the "Developer Entities". Since it is possible to specify multiple values for the parameter Topping, select the checkbox "IS LIST".
 
 ### d. Add conversation prompts
-Select the checkbox "REQUIRED" for all paramters, because in our example we will be asking the user for each one. In the "PROMPTS" column, specify a question for the user for every parameter, as shown below.
+Select the checkbox "REQUIRED" for all parameters, because in our example we will be asking the user for each one. In the "PROMPTS" column, specify a question for the user for every parameter, as shown below.
 
 [![](https://digibp.github.io/images/wiki/hands-on-dialogflow/Prompt.png)](https://digibp.github.io/images/wiki/hands-on-dialogflow/Prompt.png)
 
@@ -128,7 +128,7 @@ Now your agent can carry on a brief conversation with the user.
 Now it's time to test your conversational agent. Invoke it by saying hi in the testing section as before. The agent should ask questions as specified in the prompts. Conclude the conversation by saying "bye". 
 
 ## 4. Add Fulfillment
-Occasionally, you might want your agent to perform some action besides carrying out a conversation. This can be done by adding a Fulfillment.
+Occasionally, you might want your agent to perform some action besides carrying out a conversation, for example, reading/saving data. This can be done by adding a Fulfillment.
 
 ### a. Enable webhook
 The first step is to enable the webhook for the intent through the control at the bottom of the page.
