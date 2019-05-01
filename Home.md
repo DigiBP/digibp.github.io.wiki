@@ -8,7 +8,6 @@ This is the Wiki space containing tutorials, FAQs and instructions for the FHNW 
 * [Hands-on Service Integration](Service-Integration)
 * [Hands-on Service Integration using Integromat](Service-Integration-Integromat)
 * [External Service Tasks](External-Service-Tasks)
-* [Hands-on Conversational AI with DialogFlow](Conversational-AI-With-DialogFlow)
 * [Tutorials](Tutorials)
 
 #### DigiBP18 Contents:
