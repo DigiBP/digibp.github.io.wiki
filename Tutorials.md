@@ -7,8 +7,7 @@ This page contains the recommended tutorials in preparation for the DigiBP class
 
 [3. Tutorails for DigiBP Lecture 5](#3-tutorials-for-digibp-lecture-5)
 
-[4. Tutorials for DigiBP Lecture 9]
-(#4-tutorials-for-digibp-lecture-9)
+[4. Tutorials for DigiBP Lecture 9](#4-tutorials-for-digibp-lecture-9)
   
 ## 1. Tutorials for DigiBP Lecture 2
 * Getting started Visual Studio Code - https://code.visualstudio.com/docs/introvideos/basics
