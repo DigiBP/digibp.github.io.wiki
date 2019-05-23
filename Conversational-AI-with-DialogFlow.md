@@ -146,7 +146,11 @@ In the ongoing example, a webhook url for an Integromat scenario has been used. 
 
 [![](https://digibp.github.io/images/wiki/hands-on-dialogflow/GoogleSheet_Pizza_Order.png)](https://digibp.github.io/images/wiki/hands-on-dialogflow/GoogleSheet_Pizza_Order.png)
 
+The parameters defined in the Actions and Parameters can be accessed in the Webhook as shown in the image below:
+
 [![](https://digibp.github.io/images/wiki/hands-on-dialogflow/Webhook_Parameters.png)](https://digibp.github.io/images/wiki/hands-on-dialogflow/Webhook_Parameters.png)
+
+The response can be sent to the agent using the key "fulfillmentText". Please note that the text in the "fulfillmentText" will overwrite the default response of your intent.
 
 [![](https://digibp.github.io/images/wiki/hands-on-dialogflow/Webhook_response.png)](https://digibp.github.io/images/wiki/hands-on-dialogflow/Webhook_response.png)
 
