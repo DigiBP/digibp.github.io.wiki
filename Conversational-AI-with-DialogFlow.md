@@ -146,6 +146,10 @@ In the ongoing example, a webhook url for an Integromat scenario has been used. 
 
 [![](https://digibp.github.io/images/wiki/hands-on-dialogflow/GoogleSheet_Pizza_Order.png)](https://digibp.github.io/images/wiki/hands-on-dialogflow/GoogleSheet_Pizza_Order.png)
 
+[![](https://digibp.github.io/images/wiki/hands-on-dialogflow/Webhook_Parameters.png)](https://digibp.github.io/images/wiki/hands-on-dialogflow/Webhook_Parameters.png)
+
+[![](https://digibp.github.io/images/wiki/hands-on-dialogflow/Webhook_response.png)](https://digibp.github.io/images/wiki/hands-on-dialogflow/Webhook_response.png)
+
 Creating Integromat scenarios has been explained in [Hands-on Service Integration using Integromat](Service-Integration-Integromat).
 
 ## 5. Try advanced features
