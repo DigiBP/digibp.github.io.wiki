@@ -1,6 +1,6 @@
 This is the Wiki space containing tutorials, FAQs and instructions for the FHNW module **Digitalisation of Business Processes** of the master of science in business information systems.
 
-#### DigiBP19 Contents:
+#### DigiBP_SS19 Contents:
 * [Installations](Installations)
 * [Group Activity Workflow](Group-Activity-Workflow)
 * [Hands-on Workflow](Hands-On-Workflow)
