@@ -2,7 +2,7 @@ This in-class hands-on gives you a basic introduction into Decision modelling, i
 
 #### Contents:
 - [1. Execute Decision Model using a simulator](#1-execute-decision-model-using-a-simulator)
-- [2. Identify rules to detect possible money laundering](#2-identify-rules-to-detect-possible-money-laundering)
+- [2. Model rules to detect possible money laundering](#2-model-rules-to-detect-possible-money-laundering)
 - [3. Business Process and Decision Model Integration](#3-business-process-and-decision-model-integration)
 
 #### Scenario:
@@ -21,8 +21,13 @@ Please carry out the following steps to execute a ready decision model using the
 3. Drag&Drop the DT into the DMN Simulator
 4. Execute the DT by clicking on "Simulate now"
 
-## 2. Identify rules to detect possible money laundering
-Based on the scenario, an additional Data Input for the possible detection of money laundering is the entity type of whom made the payment
+## 2. Model rules to detect possible money laundering
+
+a. Extend the DT with an additional column "Payment Method" with input and output as shown below:
+
+[![](https://digibp.github.io/images/wiki/DMN/BP_DMN_ExtendDT.png)](https://digibp.github.io/images/wiki/DMN/BP_DMN_ExtendDT.png)
+
+b. Based on the scenario, an additional Data Input for the possible detection of money laundering is the entity type of whom made the payment
 Entity: Legal vs Private 
 
 A possible rule is:
@@ -50,6 +55,11 @@ Click on the Forms tab of the properties of the above user task. Include all fie
 4. Make sure that entry names are consistent with names in the DMN decision table:
 
 Ensure that the form field names match the input expression of the corresponding column in DT (and not the label of the column, eg. Payment Method).
+
+The name of the Decision table should match the Decision Ref field in the process model.
+
+[![](https://digibp.github.io/images/wiki/DMN/BP_DMN_ResultVariable.png)](https://digibp.github.io/images/wiki/DMN/BP_DMN_ResultVariable.png)
+
 [![](https://digibp.github.io/images/wiki/DMN/BP_DMN_PaymentScoring.png)](https://digibp.github.io/images/wiki/DMN/BP_DMN_PaymentScoring.png)
 
 ### b. Deployment
