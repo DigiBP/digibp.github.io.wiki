@@ -25,7 +25,9 @@ Please carry out the following steps to execute a ready decision model using the
 
 a. Extend the DT with an additional column "Payment Method" with input and output as shown below:
 
-[![](https://digibp.github.io/images/wiki/DMN/BP_DMN_ExtendDT.png)](https://digibp.github.io/images/wiki/DMN/BP_DMN_ExtendDT.png)
+<!-- [![](https://digibp.github.io/images/wiki/DMN/BP_DMN_ExtendDT.png)](https://digibp.github.io/images/wiki/DMN/BP_DMN_ExtendDT.png) -->
+
+<img src="https://digibp.github.io/images/wiki/DMN/BP_DMN_ExtendDT.png" alt="" width=500>
 
 b. Based on the scenario, an additional Data Input for the possible detection of money laundering is the entity type of whom made the payment
 Entity: Legal vs Private 
@@ -47,10 +49,16 @@ Execute the new DT on Camunda DMN simulator
 3. Fill in the needed information in the business rule task (in BP):
 
 Select the user task "Take pizza order".
-[![](https://digibp.github.io/images/wiki/DMN/BP_DMN_UserTask.png)](https://digibp.github.io/images/wiki/DMN/BP_DMN_UserTask.png)
+
+<!-- [![](https://digibp.github.io/images/wiki/DMN/BP_DMN_UserTask.png)](https://digibp.github.io/images/wiki/DMN/BP_DMN_UserTask.png) -->
+
+<img src="https://digibp.github.io/images/wiki/DMN/BP_DMN_UserTask.png" alt="" width=400>
 
 Click on the Forms tab of the properties of the above user task. Include all fields involved in calculation of the scoring based on the DT to be integrated.
-[![](https://digibp.github.io/images/wiki/DMN/BP_DMN_FormField.png)](https://digibp.github.io/images/wiki/DMN/BP_DMN_FormField.png)
+
+<!-- [![](https://digibp.github.io/images/wiki/DMN/BP_DMN_FormField.png)](https://digibp.github.io/images/wiki/DMN/BP_DMN_FormField.png) -->
+
+<img src="https://digibp.github.io/images/wiki/DMN/BP_DMN_FormField.png" alt="" width=300>
 
 4. Make sure that entry names are consistent with names in the DMN decision table:
 
@@ -58,9 +66,13 @@ Ensure that the form field names match the input expression of the corresponding
 
 The name of the Decision table should match the Decision Ref field in the process model.
 
-[![](https://digibp.github.io/images/wiki/DMN/BP_DMN_ResultVariable.png)](https://digibp.github.io/images/wiki/DMN/BP_DMN_ResultVariable.png)
+<!-- [![](https://digibp.github.io/images/wiki/DMN/BP_DMN_ResultVariable.png)](https://digibp.github.io/images/wiki/DMN/BP_DMN_ResultVariable.png) -->
 
-[![](https://digibp.github.io/images/wiki/DMN/BP_DMN_PaymentScoring.png)](https://digibp.github.io/images/wiki/DMN/BP_DMN_PaymentScoring.png)
+<img src="https://digibp.github.io/images/wiki/DMN/BP_DMN_ResultVariable.png" alt="" width=300>
+
+<!-- [![](https://digibp.github.io/images/wiki/DMN/BP_DMN_PaymentScoring.png)](https://digibp.github.io/images/wiki/DMN/BP_DMN_PaymentScoring.png) -->
+
+<img src="https://digibp.github.io/images/wiki/DMN/BP_DMN_PaymentScoring.png" alt="" width=500>
 
 ### b. Deployment
 1. Deploy DMN Decision Model in the Classroom Instance. Deployment URL: https://digibp.herokuapp.com/rest/deployment/create
