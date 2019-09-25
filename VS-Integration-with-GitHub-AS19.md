@@ -1,0 +1,68 @@
+This tutorial will demonstrate how project artifacts can be pushed to a GitHub repository directly from Visual Studio Code.
+
+#### Contents
+
+- [1. Cloning a remote GitHub repository](#1-cloning-a-remote-gitHub-repository)
+- [2. Committing changes to the remote repository](#2-committing-changes-to-the-remote-repository)
+- [3. Synchronizing the repository](#3-synchronizing-the-repository)
+- [4. Managing and collaborating changes to the repository](#4-managing-and-collaborating-changes-to-the-repository)
+    - [a. View difference](#a-view-difference)
+    - [b. Staging](#b-staging)
+    - [c. Discard changes](#c-discard-changes)
+    - [d. View changes by other team members](#d-view-changes-by-other-team-members)
+
+## 1. Cloning a remote GitHub repository
+In order to work on your local machine, you need to clone an existing GitHub repository, specifically the team repository that will be used for the final DigiBP project.
+
+Click on the View Menu and select Command Palette...
+[![](https://digibp.github.io/images/wiki/VS_Git/VS_Git_View.png)](https://digibp.github.io/images/wiki/VS_Git/VS_Git_View.png)
+
+Type Git:Clone in the textbox that opens.
+[![](https://digibp.github.io/images/wiki/VS_Git/VS_Git_Clone.png)](https://digibp.github.io/images/wiki/VS_Git/VS_Git_Clone.png)
+
+Copy the URL from the GitHub repository of your team.
+[![](https://digibp.github.io/images/wiki/VS_Git/VS_Git_RepURL.png)](https://digibp.github.io/images/wiki/VS_Git/VS_Git_RepURL.png)
+
+Paste it in VS as shown below:
+[![](https://digibp.github.io/images/wiki/VS_Git/VS_Git_CloneURL.png)](https://digibp.github.io/images/wiki/VS_Git/VS_Git_CloneURL.png)
+
+Select a local folder where the repository will be cloned. The local folder should be created in advance.
+[![](https://digibp.github.io/images/wiki/VS_Git/VS_Git_LocalRep.png)](https://digibp.github.io/images/wiki/VS_Git/VS_Git_LocalRep.png)
+
+The folder structure of your repository will be displayed in VS.
+[![](https://digibp.github.io/images/wiki/VS_Git/VS_Git_FolderStruct.png)](https://digibp.github.io/images/wiki/VS_Git/VS_Git_FolderStruct.png)
+
+## 2. Committing changes to the remote repository
+
+Add a file to one of the folders, for example, the pizza_order.bpmn model to the resources folder. VS displays this file with an indicator "U" and a number 1 as shown in the image below, indicating that one file has been added/modified in the local repository.
+
+[![](https://digibp.github.io/images/wiki/VS_Git/VS_Git_NewFile.png)](https://digibp.github.io/images/wiki/VS_Git/VS_Git_NewFile.png)
+
+Click on the Fork icon on the left to go to the Source Control View. The click on the tick sign as highlighted in the image below.
+
+[![](https://digibp.github.io/images/wiki/VS_Git/VS_Git_SourceControlView.png)](https://digibp.github.io/images/wiki/VS_Git/VS_Git_SourceControlView.png)
+
+Click Yes for staging the file and enter a commit message. 
+
+## 3. Synchronizing the repository
+Click on synchronize changes icon at the bottom left and click OK for pushing the changes to GitHub repository.
+
+If you are not logged in to GitHub, a notification to enter GitHub userid and password will appear.
+
+## 4. Managing and collaborating changes to the repository
+
+The team members can pull changes from the repository by synchronizing as described above.
+
+[![](https://digibp.github.io/images/wiki/VS_Git/VS_Git_Diff_Staging.png)](https://digibp.github.io/images/wiki/VS_Git/VS_Git_Diff_Staging.png)
+
+### a. View Difference
+In the Source Control view, if clicked on the changed file, you can see the difference as compared to the version in the GitHub repository.
+
+### b. Staging
+Staging enables committing selected files. Unstaged files do not get committed to GitHub and can be continued to edit. To stage a file, click on the '+' icon next to the file. Refer to the image above.
+
+### c. Discard changes
+In cases of conflict, the changes to the local file can be discarded by clicking on the discard icon as shown in the image above.
+
+### d. View changes by other team members
+The changes made by other team members can be pulled by synchronizing the repository. To view the history of changes, an additional extension 'GitHub History' needs to be installed.

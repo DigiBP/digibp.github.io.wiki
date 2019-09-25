@@ -4,5 +4,6 @@ This is the Wiki space containing tutorials, FAQs and instructions for the FHNW 
 * [Installations](Installations-AS19)
 * [Hands-on Decision Modelling](Decision-Modelling-AS19)
 * [Tutorials](Tutorials-AS19)
+    * [Visual Studio Code integration with GitHub](VS-Integration-with-GitHub-AS19)
 
 #### [Archived Contents (DigiBP SS18, SS19)](Archived-Contents)
