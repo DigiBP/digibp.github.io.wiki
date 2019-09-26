@@ -50,7 +50,7 @@ Click on synchronize changes icon at the bottom left and click OK for pushing th
 
 If you are not logged in to GitHub, a notification to enter GitHub userid and password will appear.
 
-**Step 2 and 3 are both required in order to successfully push a change to the GitHub repository.
+**Step 2 and 3 are both required in order to successfully push a change to the GitHub repository.**
 
 ## 4. Managing and collaborating changes to the repository
 
