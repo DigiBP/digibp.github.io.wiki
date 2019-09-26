@@ -10,6 +10,7 @@ This tutorial will demonstrate how project artifacts can be pushed to a GitHub r
     - [b. Staging](#b-staging)
     - [c. Discard changes](#c-discard-changes)
     - [d. View changes by other team members](#d-view-changes-by-other-team-members)
+    - [e. Resolve conflicts](#e-resolve-conflicts)
 
 ## 1. Cloning a remote GitHub repository
 In order to work on your local machine, you need to clone an existing GitHub repository, specifically the team repository that will be used for the final DigiBP project.
@@ -49,6 +50,8 @@ Click on synchronize changes icon at the bottom left and click OK for pushing th
 
 If you are not logged in to GitHub, a notification to enter GitHub userid and password will appear.
 
+**Step 2 and 3 are both required in order to successfully push a change to the GitHub repository.
+
 ## 4. Managing and collaborating changes to the repository
 
 The team members can pull changes from the repository by synchronizing as described above.
@@ -66,3 +69,8 @@ In cases of conflict, the changes to the local file can be discarded by clicking
 
 ### d. View changes by other team members
 The changes made by other team members can be pulled by synchronizing the repository. To view the history of changes, an additional extension 'GitHub History' needs to be installed.
+
+### e. Resolve Conflicts
+While working in collaboration, a very likely scenario is to face conflicts while modifying the same file. If multiple members commit changes to the same file, Git identifies it as a conflict. Visual Studio code provides the possibility of resolving conflicts by either accepting current (local) changes, accepting the incoming changes (by other members) or accept both changes (if the changes are not interfering with each other). The following image illustrates this behavior:
+
+[![](https://digibp.github.io/images/wiki/VS_Git/VS_Git_Conflict.png)](https://digibp.github.io/images/wiki/VS_Git/VS_Git_Conflict.png)
