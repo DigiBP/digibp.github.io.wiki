@@ -3,6 +3,8 @@ This page contains the required installations before attending the DigiBP classe
 #### Contents:
 [1. Installations for DigiBP Lecture 2](#1-installations-for-digibp-lecture-2)
 
+[2. Registration for DigiBP Lecture 3](#2-registration-for-digibp-lecture-3)
+
 ## 1. Installations for DigiBP Lecture 2
 
 * Install the latest Camunda Modeller https://camunda.com/download/modeler/. 
@@ -10,3 +12,7 @@ This page contains the required installations before attending the DigiBP classe
 * Register to GitHub and create your login - https://github.com/join
 
 * Download and install Visual Studio Code for Mac/Windows - https://code.visualstudio.com/download
+
+## 2. Registration for DigiBP Lecture 3
+
+* Register to Heroku - https://www.heroku.com/ 
