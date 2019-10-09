@@ -39,14 +39,14 @@ Add a file to one of the folders, for example, the pizza_order.bpmn model to the
 
 [![](https://digibp.github.io/images/wiki/VS_Git/VS_Git_NewFile.png)](https://digibp.github.io/images/wiki/VS_Git/VS_Git_NewFile.png)
 
-Click on the Fork icon on the left to go to the Source Control View. The click on the tick sign as highlighted in the image below.
+Click on the Fork icon on the left to go to the Source Control View. Then click on the tick sign as highlighted in the image below.
 
 [![](https://digibp.github.io/images/wiki/VS_Git/VS_Git_SourceControlView.png)](https://digibp.github.io/images/wiki/VS_Git/VS_Git_SourceControlView.png)
 
-Click Yes for staging the file and enter a commit message. 
+Click Yes for staging the file and enter a commit message. The commit message should be a meaningful text that summarizes the change to the repository.
 
 ## 3. Synchronizing the repository
-Click on synchronize changes icon at the bottom left and click OK for pushing the changes to GitHub repository.
+Click on synchronize changes icon at the bottom left and click OK for pushing the changes to GitHub repository - please refer to the image below.
 
 If you are not logged in to GitHub, a notification to enter GitHub userid and password will appear.
 
@@ -68,7 +68,7 @@ Staging enables committing selected files. Unstaged files do not get committed t
 In cases of conflict, the changes to the local file can be discarded by clicking on the discard icon as shown in the image above.
 
 ### d. View changes by other team members
-The changes made by other team members can be pulled by synchronizing the repository. To view the history of changes, an additional extension 'GitHub History' needs to be installed.
+The changes made by other team members can be pulled by synchronizing the repository. To view the history of changes, an additional extension 'GitHub History' ([see instructions](https://marketplace.visualstudio.com/items?itemName=donjayamanne.githistory)) needs to be installed.
 
 ### e. Resolve Conflicts
 While working in collaboration, a very likely scenario is to face conflicts while modifying the same file. If multiple members commit changes to the same file, Git identifies it as a conflict. Visual Studio code provides the possibility of resolving conflicts by either accepting current (local) changes, accepting the incoming changes (by other members) or accept both changes (if the changes are not interfering with each other). The following image illustrates this behavior:
