@@ -2,6 +2,7 @@ This tutorial will demonstrate how project artifacts can be pushed to a GitHub r
 
 #### Contents
 
+- [Pre-requisites - Visual Studio Code, Git, GitHub account](#pre-requisites---visual-studio-code-git-github-account)
 - [1. Cloning a remote GitHub repository](#1-cloning-a-remote-gitHub-repository)
 - [2. Committing changes to the remote repository](#2-committing-changes-to-the-remote-repository)
 - [3. Synchronizing the repository](#3-synchronizing-the-repository)
@@ -11,6 +12,9 @@ This tutorial will demonstrate how project artifacts can be pushed to a GitHub r
     - [c. Discard changes](#c-discard-changes)
     - [d. View changes by other team members](#d-view-changes-by-other-team-members)
     - [e. Resolve conflicts](#e-resolve-conflicts)
+
+## Pre-requisites - Visual Studio Code, Git, GitHub account
+Please install Visual Studio Code and Git(Installations-AS19) and register to GitHub before following this tutorial.
 
 ## 1. Cloning a remote GitHub repository
 In order to work on your local machine, you need to clone an existing GitHub repository, specifically the team repository that will be used for the final DigiBP project.

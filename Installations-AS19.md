@@ -13,6 +13,10 @@ This page contains the required installations before attending the DigiBP classe
 
 * Download and install Visual Studio Code for Mac/Windows - https://code.visualstudio.com/download
 
+* Download and install Git for Mac/Windows - https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
+  
+  **Please verify if you already have Git installed by typing `git --version` in Terminal/Command Prompt**
+
 ## 2. Registration for DigiBP Lecture 3
 
 * Register to Heroku - https://www.heroku.com/ 
