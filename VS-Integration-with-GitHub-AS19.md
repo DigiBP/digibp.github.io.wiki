@@ -19,7 +19,7 @@ Please install [Visual Studio Code](https://github.com/DigiBP/digibp.github.io/w
 After you have installed [Git](https://github.com/DigiBP/digibp.github.io/wiki/Installations-AS19), it is important to configure your Github username and email address for commitments. In this way, Visual Code Studio will allow you to upload local repository changes to Github. <br>
 
 Set global username/email:<br>
-1. Open Git command line <br>
+1. Open Git command line (Git Bash) <br>
     <img src="https://digibp.github.io/images/wiki/VS_Git/VS_Git_ComandLine.jpg" alt="" width="500"> <br>
 
 2. Set user name:<br>
