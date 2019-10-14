@@ -5,6 +5,8 @@ This page contains the required installations before attending the DigiBP classe
 
 [2. Registration for DigiBP Lecture 3](#2-registration-for-digibp-lecture-3)
 
+[3. Installation for DigiBP Lecture 4](#3-installation-for-digibp-lecture-4)
+
 ## 1. Installations for DigiBP Lecture 2
 
 * Install the latest Camunda Modeller https://camunda.com/download/modeler/. 
@@ -21,6 +23,6 @@ This page contains the required installations before attending the DigiBP classe
 
 * Register to Heroku - https://www.heroku.com/ 
 
-## 3. Installations for DigiBP Lecture 4
+## 3. Installation for DigiBP Lecture 4
 
 * Download and install Postman - https://www.getpostman.com/downloads/
