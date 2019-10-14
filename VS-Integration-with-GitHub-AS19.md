@@ -14,7 +14,25 @@ This tutorial will demonstrate how project artifacts can be pushed to a GitHub r
     - [e. Resolve conflicts](#e-resolve-conflicts)
 
 ## Pre-requisites - Visual Studio Code, Git, GitHub account
-Please install Visual Studio Code and Git(Installations-AS19) and register to GitHub before following this tutorial.
+Please install [Visual Studio Code](https://github.com/DigiBP/digibp.github.io/wiki/Installations-AS19), [Git](https://github.com/DigiBP/digibp.github.io/wiki/Installations-AS19) and register to [GitHub](https://github.com/join) before following this tutorial.
+
+After you have installed [Git](https://github.com/DigiBP/digibp.github.io/wiki/Installations-AS19), it is important to configure your Github username and email address for commitments. In this way, Visual Code Studio will allow you to upload local repository changes to Github. <br>
+
+Set global username/email:<br>
+1. Open Git command line
+    <img src="https://digibp.github.io/images/wiki/VS_Git_Bash.jpg" alt="" width="500"> <br>
+    <img src="https://digibp.github.io/images/wiki/VS_Git_ComandLine.jpg" alt="" width="500"> <br>
+
+2. Set user name:<br>
+    type the following command: <br>
+    git config --global user.name "YOUR_GITHUB_USERNAME"<br>
+    <img src="https://digibp.github.io/images/wiki/VS_Git_ComandLine_UserName.jpg" alt="" width="500"> <br>
+
+3. Set user email:<br>
+    type the following command: <br>
+    git config --global user.email "YOUR_@EMAIL_ADDRESS"
+    <img src="https://digibp.github.io/images/wiki/VS_Git_ComandLine_UserEmail.jpg" alt="" width="500"> <br>
+
 
 ## 1. Cloning a remote GitHub repository
 In order to work on your local machine, you need to clone an existing GitHub repository, specifically the team repository that will be used for the final DigiBP project.
