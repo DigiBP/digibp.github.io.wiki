@@ -12,3 +12,5 @@ This page contains the recommended tutorials in preparation for the DigiBP class
     - http://www.omg.org/cgi-bin/doc?dtc/10-06-02.pdf
 
     - https://docs.camunda.org/manual/7.9/reference/dmn11/
+
+* Getting started with Postman and other tutorials - https://learning.getpostman.com/?_ga=2.63067375.1919666276.1552470622-1261617805.1551165838

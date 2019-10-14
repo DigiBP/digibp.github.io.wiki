@@ -20,3 +20,7 @@ This page contains the required installations before attending the DigiBP classe
 ## 2. Registration for DigiBP Lecture 3
 
 * Register to Heroku - https://www.heroku.com/ 
+
+## 3. Installations for DigiBP Lecture 4
+
+* Download and install Postman - https://www.getpostman.com/downloads/
