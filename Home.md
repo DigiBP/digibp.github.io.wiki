@@ -6,6 +6,6 @@ This is the Wiki space containing tutorials, FAQs and instructions for the FHNW 
 * [Hands-on Service Integration](Service-Integration-AS19)
 * [Tutorials](Tutorials-AS19)
     * [Visual Studio Code integration with GitHub](VS-Integration-with-GitHub-AS19)
-    * [Deployment To Heroku](https://github.com/DigiBP/digibp.github.io/wiki/Deployment-To-Heroku)
+    * [Deployment To Heroku](Deployment-To-Heroku-AS19)
 
 #### [Archived Contents (DigiBP SS18, SS19)](Archived-Contents)
