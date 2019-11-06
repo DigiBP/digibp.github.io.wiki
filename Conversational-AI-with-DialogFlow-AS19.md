@@ -171,8 +171,6 @@ PizzaType
 ```
 [![](https://digibp.github.io/images/wiki/hands-on-dialogflow/Entity_PizzaType.png)](https://digibp.github.io/images/wiki/hands-on-dialogflow/Entity_PizzaType.png)
 
-
-
 Size
 ```
     large
