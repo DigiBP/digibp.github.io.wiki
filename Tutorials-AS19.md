@@ -15,6 +15,12 @@ This page contains the recommended tutorials in preparation for the DigiBP class
 
 * Getting started with Postman and other tutorials - https://learning.getpostman.com/?_ga=2.63067375.1919666276.1552470622-1261617805.1551165838
 
-* Getting started with Integromat - https://support.integromat.com/hc/en-us/categories/360000515213-Getting-Started
-* Getting started with Google sheets - https://support.integromat.com/hc/en-us/articles/360006170834-Google-Sheets
-* Integromat help on various modules - https://support.integromat.com/hc/en-us/sections/360001286134-Docs
+* Integromat
+    - Getting started with Integromat - https://support.integromat.com/hc/en-us/categories/360000515213-Getting-Started
+    - Getting started with Google sheets - https://support.integromat.com/hc/en-us/articles/360006170834-Google-Sheets
+    - Integromat help on various modules - https://support.integromat.com/hc/en-us/sections/360001286134-Docs
+
+* DialogFlow
+    - DialogFlow Guide - https://dialogflow.com/docs
+    - DialogFlow Basic and Advanced Tutorials - https://dialogflow.com/docs/tutorial-build-an-agent
+    - DialogFlow Fulfillment samples and Pre-built agents - https://dialogflow.com/docs/samples
