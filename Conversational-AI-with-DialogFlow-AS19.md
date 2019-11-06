@@ -189,6 +189,13 @@ Prompt for Address: ```Where should we deliver your pizza?```
 
 Now your agent can carry on a brief conversation with the user.
 
+### e. Use variables in the default response
+You can now used the variables defined above to define a richer response. For example, notice that in the below response we use the variable $PizzaType and $Topping to include the choices made by the user:
+
+```
+Perfect! You will get the best pizza $PizzaType with $Topping from our Pizzeria! Thank you for your order.
+```
+
 ### e. Test conversational agent
 Now it's time to test your conversational agent. Invoke it by saying hi in the testing section as before. The agent should ask questions as specified in the prompts. Conclude the conversation by saying "bye". 
 
@@ -215,7 +222,11 @@ The parameters defined in the Actions and Parameters can be accessed in the Webh
 
 [![](https://digibp.github.io/images/wiki/hands-on-dialogflow/Webhook_Parameters.png)](https://digibp.github.io/images/wiki/hands-on-dialogflow/Webhook_Parameters.png)
 
-The response can be sent to the agent using the key "fulfillmentText". Please note that the text in the "fulfillmentText" will overwrite the default response of your intent.
+The response can be sent to the agent using the key "fulfillmentText". 
+
+> Please note that the text in the "fulfillmentText" will overwrite the default response of your intent.
+
+In the current example, we do not receive a response from Integromat, hence DialogFlow will display the default response for the pizza ordering intent. Following image shows an example of how the webhook response can be manipulated in Integromat to define a custom response using the key "fulfillmentText". In the below example, the DialogFlow agent displays the available menu to the user.
 
 [![](https://digibp.github.io/images/wiki/hands-on-dialogflow/Webhook_response.png)](https://digibp.github.io/images/wiki/hands-on-dialogflow/Webhook_response.png)
 
@@ -226,6 +237,7 @@ Try out the following features depending upon your usecase:
 * Add Yes/No Follow-up intents
 * Enable multi-language functionality
 * Add input/output contexts
+* Add multiple intents and enable fulfillment for each
 * Trigger intents based on platform-specific or custom events
 * Enable Small Talk
 * Re-use a prebuilt agent
