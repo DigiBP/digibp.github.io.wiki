@@ -82,10 +82,7 @@ Create another intent to actually place an order for the pizza, called `Pizza Or
 Add this four training phrases for the intent as shown below. 
 
 ```
-    I would like to have a pizza prosciutto with tonno, salami, 
-```
-```
-    mozzarella and olives
+    I would like to have a pizza prosciutto with tonno, salami, mozzarella and olives
 ```
 ```
     medium
