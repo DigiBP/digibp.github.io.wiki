@@ -17,7 +17,7 @@ Further information about REST API and all the possible queries can be found her
 
 # Process Mining Tools
 
-There are various tools on the market for evaluating event logs. Some of the best known are listed here. An event log file is available to test the tools and can be downloaded [teleclaims.xes](https://digibp.github.io/_data/teleclaims.xes).
+There are various tools on the market for evaluating event logs. Some of the best known are listed here. An event log file is available to test the tools and can be downloaded  [teleclaims.xes](https://github.com/DigiBP/digibp.github.io/blob/master/_data/teleclaims.xes).
 
 Event Log File comes from the following source: http://www.processmining.org/event_logs_and_models_used_in_book
 
