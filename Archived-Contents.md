@@ -7,6 +7,8 @@
 * [Tutorials](Tutorials-AS19)
     * [Visual Studio Code integration with GitHub](VS-Integration-with-GitHub-AS19)
     * [Deployment To Heroku](Deployment-To-Heroku-AS19)
+* [Process Mining](ProcessMining)
+* [Markdown Syntax](Markdown-Syntax)
 
 #### DigiBP SS19 Contents:
 * [Installations](Installations)
