@@ -1,0 +1,16 @@
+This page contains the list of installations that are needed while attending the DigiBP classes.
+
+#### Contents:
+[1. Installations for DigiBP Lecture 2](#1-installations-for-digibp-lecture-2)
+
+## 1. Installations for DigiBP Lecture 2
+
+* Install the latest Camunda Modeller https://camunda.com/download/modeler/. 
+
+* Register to GitHub and create your login - https://github.com/join
+
+* Download and install Visual Studio Code for Mac/Windows - https://code.visualstudio.com/download
+
+* Download and install Git for Mac/Windows - https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
+  
+  **Please verify if you already have Git installed by typing `git --version` in Terminal/Command Prompt**
