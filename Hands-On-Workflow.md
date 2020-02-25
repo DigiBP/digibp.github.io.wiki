@@ -30,8 +30,53 @@ Change the task to user tasks where suitable. Then re-deploy and try to execute 
 ## 3. Task forms
 You may have experienced that there are just empty task forms. Please investigate how to add tasks forms. Then re-deploy and execute it, and add some data into the generated tasks forms.
 
+```xml
+<bpmn:extensionElements>
+    <camunda:formData>
+        <camunda:formField id="pizzaType" label="Pizza" type="string" />
+        <camunda:formField id="pizzaTopping" label="Topping" type="string" />
+        <camunda:formField id="customerAddress" label="Customer Address" type="string" />
+        <camunda:formField id="pizzaPrice" label="Price" type="string" defaultValue="19.90" />
+        <camunda:formField id="paymentMethod" label="Payment Method" type="string" defaultValue="cash" />
+    </camunda:formData>
+</bpmn:extensionElements>
+```
+
 ## 4. Read-only task forms
 Not all roles require to manipulate the data. The chef and partially the courier only need to read the data. Therefore, form fields can be made read-only by adding "readonly" as a constraint name. Then re-deploy and execute it, and add some data again into the generated tasks forms.
+
+
+```xml
+<bpmn:extensionElements>
+    <camunda:formData>
+        <camunda:formField id="pizzaType" label="Pizza" type="string">
+            <camunda:validation>
+                <camunda:constraint name="readonly" />
+            </camunda:validation>
+        </camunda:formField>
+        <camunda:formField id="pizzaTopping" label="Topping" type="string">
+            <camunda:validation>
+                <camunda:constraint name="readonly" />
+            </camunda:validation>
+        </camunda:formField>
+        <camunda:formField id="customerAddress" label="Customer Address" type="string">
+            <camunda:validation>
+                <camunda:constraint name="readonly" />
+            </camunda:validation>
+        </camunda:formField>
+        <camunda:formField id="pizzaPrice" label="Price" type="string">
+            <camunda:validation>
+                <camunda:constraint name="readonly" />
+            </camunda:validation>
+        </camunda:formField>
+        <camunda:formField id="paymentMethod" label="Payment Method" type="string">
+            <camunda:validation>
+                <camunda:constraint name="readonly" />
+            </camunda:validation>
+        </camunda:formField>
+    </camunda:formData>
+</bpmn:extensionElements>
+```
 
 ## 5. Model a gateway
 Model a xor gateway with two outgoing sequence flows directing whether we have a solvent customer or not. If the customer is illiquid, the process needs to terminate; otherwise, it will continue. Add a default flow marker to the happy-path and your workflow should be executable; otherwise, you will receive an error during deployment.
@@ -39,9 +84,17 @@ Model a xor gateway with two outgoing sequence flows directing whether we have a
 ![](https://digibp.github.io/images/wiki/hands-on-workflow-basics/6-pizza-service.png)
 
 ## 6. Configure a gateway
-Gateways work with workflow data. Add the workflow data for the xor and configure the paths.
+Gateways work with workflow data. Add the workflow data for the xor and configure the paths using '${solvent == true}' and '${!solvent}'.
 
 ![](https://digibp.github.io/images/wiki/hands-on-workflow-basics/7-pizza-service.png)
+
+```xml
+<bpmn:extensionElements>
+    <camunda:formData>
+        <camunda:formField id="solvent" label="Solvent Customer?" type="boolean" defaultValue="true" />
+    </camunda:formData>
+</bpmn:extensionElements>
+```
 
 #### Questions:
 - Where is the workflow data in our process? 
