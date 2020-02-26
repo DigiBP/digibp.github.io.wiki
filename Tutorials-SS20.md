@@ -2,7 +2,9 @@ This page contains the recommended tutorials in preparation for the DigiBP class
 
 * Getting started Visual Studio Code - https://code.visualstudio.com/docs/introvideos/basics
 
-* Markdown for documentation - https://guides.github.com/features/mastering-markdown/
+* Markdown for documentation 
+    - https://guides.github.com/features/mastering-markdown/
+    - https://help.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax
 
 * How GitHub branching works - https://guides.github.com/introduction/flow/
 
@@ -19,3 +21,9 @@ This page contains the recommended tutorials in preparation for the DigiBP class
     - https://docs.camunda.org/get-started/quick-start/?__hstc=252030934.c642471a231f324a065287c19dcacda2.1569248677042.1578662085110.1581261262532.6&__hssc=252030934.9.1581261262532&__hsfp=761948808
 
     - https://camunda.com/learn/videos/
+
+* GitHub Kanban Board
+    - https://help.github.com/en/github/managing-your-work-on-github/adding-notes-to-a-project-board
+    - https://help.github.com/en/github/managing-your-work-on-github/adding-issues-and-pull-requests-to-a-project-board
+    - https://help.github.com/en/github/managing-your-work-on-github/creating-a-label
+    - https://help.github.com/en/github/managing-your-work-on-github/about-task-lists
