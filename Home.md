@@ -5,5 +5,6 @@ This is the Wiki space containing tutorials, FAQs and instructions for the FHNW 
 * [Hands-on Workflow](Hands-On-Workflow)
 * [Tutorials](Tutorials-SS20)
     * [Visual Studio Code integration with GitHub](VS-Integration-with-GitHub-SS20)
+* [Markdown Syntax](Markdown-Syntax)
 
 #### [Archived Contents (DigiBP SS18, SS19, AS19)](Archived-Contents)
