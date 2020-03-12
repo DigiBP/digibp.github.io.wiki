@@ -88,6 +88,18 @@ scoringResult
 
 <img src="https://digibp.github.io/images/wiki/DMN/BP_DMN_PaymentScoring.png" alt="" width=500>
 
+Configure the Input Parameters as shown below:
+
+<!-- [![](https://digibp.github.io/images/wiki/DMN/BP_DMN_ResultVariable.png)](https://digibp.github.io/images/wiki/DMN/BP_DMN_Input_Parameters.png) -->
+
+<img src="https://digibp.github.io/images/wiki/DMN/BP_DMN_Input_Parameters.png" alt="" width=500>
+
+Configure the Output Parameters as shown below:
+
+<!-- [![](https://digibp.github.io/images/wiki/DMN/BP_DMN_ResultVariable.png)](https://digibp.github.io/images/wiki/DMN/BP_DMN_Output_Parameters.png) -->
+
+<img src="https://digibp.github.io/images/wiki/DMN/BP_DMN_Output_Parameters.png" alt="" width=500>
+
 ### b. Deployment
 1. Deploy DMN Decision Model in the Classroom Instance. Deployment URL: https://digibp.herokuapp.com/rest/deployment/create
 2. Deploy Business Process Model in the Classroom Instance using your tenant Id. Deployment URL: https://digibp.herokuapp.com/rest/deployment/create
