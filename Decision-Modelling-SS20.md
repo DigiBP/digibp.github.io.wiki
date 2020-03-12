@@ -74,7 +74,7 @@ explanation
 
 Ensure that the form field names match the input expression of the corresponding column in DT (and not the label of the column, eg. Payment Method).
 
-The name of the Decision table should match the Decision Ref field in the process model. The Resi;t Variable is case-sensitive as well:
+The name of the Decision table should match the Decision Ref field in the process model. The Result Variable is case-sensitive as well:
 
 ```
 scoringResult
