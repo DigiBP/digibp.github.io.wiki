@@ -86,7 +86,7 @@ scoringResult
 
 <!-- [![](https://digibp.github.io/images/wiki/DMN/BP_DMN_PaymentScoring.png)](https://digibp.github.io/images/wiki/DMN/BP_DMN_PaymentScoring.png) -->
 
-<img src="https://digibp.github.io/images/wiki/DMN/BP_DMN_PaymentScoring.png" alt="" width=500>
+<img src="https://digibp.github.io/images/wiki/DMN/BP_DMN_PaymentScoring.png" alt="" width=900>
 
 Configure the Input Parameters as shown below:
 
