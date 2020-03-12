@@ -92,13 +92,13 @@ Configure the Input Parameters as shown below:
 
 <!-- [![](https://digibp.github.io/images/wiki/DMN/BP_DMN_ResultVariable.png)](https://digibp.github.io/images/wiki/DMN/BP_DMN_Input_Parameters.png) -->
 
-<img src="https://digibp.github.io/images/wiki/DMN/BP_DMN_Input_Parameters.png" alt="" width=500>
+<img src="https://digibp.github.io/images/wiki/DMN/BP_DMN_Input_Parameters.png" alt="" width=1000>
 
 Configure the Output Parameters as shown below:
 
 <!-- [![](https://digibp.github.io/images/wiki/DMN/BP_DMN_ResultVariable.png)](https://digibp.github.io/images/wiki/DMN/BP_DMN_Output_Parameters.png) -->
 
-<img src="https://digibp.github.io/images/wiki/DMN/BP_DMN_Output_Parameters.png" alt="" width=500>
+<img src="https://digibp.github.io/images/wiki/DMN/BP_DMN_Output_Parameters.png" alt="" width=1000>
 
 ### b. Deployment
 1. Deploy DMN Decision Model in the Classroom Instance. Deployment URL: https://digibp.herokuapp.com/rest/deployment/create
