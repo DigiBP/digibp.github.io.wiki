@@ -3,6 +3,8 @@ This page contains the list of installations that are needed while attending the
 #### Contents:
 [1. Installations for DigiBP Lecture 2](#1-installations-for-digibp-lecture-2)
 
+[2. Registration for DigiBP Lecture 3](#2-registration-for-digibp-lecture-3)
+
 ## 1. Installations for DigiBP Lecture 2
 
 * Install the latest Camunda Modeller https://camunda.com/download/modeler/. 
@@ -14,3 +16,7 @@ This page contains the list of installations that are needed while attending the
 * Download and install Git for Mac/Windows - https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
   
   **Please verify if you already have Git installed by typing `git --version` in Terminal/Command Prompt**
+
+## 2. Registration for DigiBP Lecture 3
+
+* Register to Heroku - https://www.heroku.com/ 
