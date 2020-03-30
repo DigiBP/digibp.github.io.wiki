@@ -27,3 +27,5 @@ This page contains the recommended tutorials in preparation for the DigiBP class
     - https://help.github.com/en/github/managing-your-work-on-github/adding-issues-and-pull-requests-to-a-project-board
     - https://help.github.com/en/github/managing-your-work-on-github/creating-a-label
     - https://help.github.com/en/github/managing-your-work-on-github/about-task-lists
+
+* Getting started with Postman and other tutorials - https://learning.getpostman.com/?_ga=2.63067375.1919666276.1552470622-1261617805.1551165838
