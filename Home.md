@@ -4,6 +4,7 @@ This is the Wiki space containing tutorials, FAQs and instructions for the FHNW 
 * [Installations](Installations-SS20)
 * [Hands-on Workflow](Hands-On-Workflow)
 * [Hands-on Decision Modelling](Decision-Modelling-SS20)
+* [Hands-on Service Integration](Service-Integration-SS20)
 * [Tutorials](Tutorials-SS20)
     * [Visual Studio Code integration with GitHub](VS-Integration-with-GitHub-SS20)
     * [Deployment to Heroku](Deployment-To-Heroku-SS20)
