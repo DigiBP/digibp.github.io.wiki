@@ -80,7 +80,7 @@ Select "Get menu" and select "Connector" from the **General tab** in the panel p
 Select **Connector tab** and enter `http-connector` (copy and paste) in the Connector Id textbox. Add `method` as input parameter with type Text and Value `GET` (see in the figure below). 
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-Method.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-Method.PNG)
 
-Add the `url` input parameter (see bottom-right corner of the figure below). The URL should refer to the endpoint you tested in Postman for the GET request: `https://putsreq.com/cqGFmirw900XWv0KSaeR`. This could be different from the one displayed in the image.
+Add the `url` input parameter (see bottom-right corner of the figure below). The URL should refer to the endpoint you tested in Postman for the GET request: `https://putsreq.com/fKnLUG0aIsgGXMr0LjWI`. This could be different from the one displayed in the image.
 
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-URL.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-URL.PNG)
 
@@ -185,7 +185,7 @@ Select **Add Pizza** task and select **Connector** from the General tab in the p
 
 ### Step 3: Input Parameter
 
-Select **Add Pizza** task and add the method `POST` as input parameter (see the following figure).
+Select **Add Pizza** task and add `method` as input parameter and its value `POST` (see the following figure).
 
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizza-Method-POSTscenario.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizza-Method-POSTscenario.PNG)
 
@@ -193,7 +193,7 @@ Add `headers` as input parameter of type Map. Add a Key `Content-Type` with Valu
 
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizza-Headers-POSTScenario.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizza-Headers-POSTScenario.PNG)
 
-Add `payload` as input parameter. Copy and paste the following code snippet into the Script area (see the figure below).
+Add `payload` as input parameter. Choose the type Script and enter Script Format as `JavaScript`. Copy and paste the following code snippet into the Script area (see the figure below).
 
 ```JavaScript
 out = JSON.stringify({
