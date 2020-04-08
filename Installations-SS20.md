@@ -5,7 +5,9 @@ This page contains the list of installations that are needed while attending the
 
 [2. Registration for DigiBP Lecture 3](#2-registration-for-digibp-lecture-3)
 
-[3. Installation for DigiBP Lecture 4](#3-installation-for-digibp-lecture-4)
+[3. Installation for DigiBP Lecture 5](#3-installation-for-digibp-lecture-4)
+
+[4. Registrations for DigiBP Lecture 6](#4-registrations-for-digibp-lecture-5)
 
 ## 1. Installations for DigiBP Lecture 2
 
@@ -23,6 +25,12 @@ This page contains the list of installations that are needed while attending the
 
 * Register to Heroku - https://www.heroku.com/ 
 
-## 3. Installation for DigiBP Lecture 4
+## 3. Installation for DigiBP Lecture 5
 
 * Download and install Postman - https://www.getpostman.com/downloads/
+
+## 4. Registrations for DigiBP Lecture 6
+
+* Register on Integromat - https://www.integromat.com/en/register
+
+* Create a Google account - https://accounts.google.com/signup/v2/webcreateaccount?hl=en-GB&flowName=GlifWebSignIn&flowEntry=SignUp
