@@ -3,7 +3,7 @@ This hands-on reuses the two usecases that were demonstrated in the [service int
 > This guide relies on the previously configured settings, such as the Camunda Modeler, a running instantiation of the `digibp-camunda-template` on Heroku, Postman and the knowledge gained in the [Hands-on Service Integration](Service-Integration-SS20) guide.
 
 #### Contents:
-- [Pre-requisites - Integromat, Google account](#pre-requisite---integromat-and-google-account)
+- [Pre-requisites - Integromat, Google account](#pre-requisites---integromat-and-google-account)
 - [1. Get Pizza Menu Service](#1-get-pizza-menu-service)
   - [a. Data Structure/Database](#a-data-structure/database)
   - [b. Create Get Pizza Service API in Integromat](#b-create-get-pizza-service-api-in-integromat)
