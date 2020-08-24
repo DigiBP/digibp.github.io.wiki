@@ -1,3 +1,16 @@
+#### DigiBP SS20 Contents:
+* [Installations](Installations-SS20)
+* [Hands-on Workflow](Hands-On-Workflow)
+* [Hands-on Decision Modelling](Decision-Modelling-SS20)
+* [Hands-on Service Integration](Service-Integration-SS20)
+* [Hands-on Service Integration using Integromat](Service-Integration-Integromat-SS20)
+* [Hands-on Conversational AI with DialogFlow](Conversational-AI-with-DialogFlow-SS20)
+* [Tutorials](Tutorials-SS20)
+    * [Visual Studio Code integration with GitHub](VS-Integration-with-GitHub-SS20)
+    * [Deployment to Heroku](Deployment-To-Heroku-SS20)
+* [Markdown Syntax](Markdown-Syntax)
+* [Process Mining](Process-Mining-SS20)
+
 #### DigiBP AS19 Contents:
 * [Installations](Installations-AS19)
 * [Hands-on Decision Modelling](Decision-Modelling-AS19)
