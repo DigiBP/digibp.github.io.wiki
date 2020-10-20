@@ -111,7 +111,7 @@ While working in collaboration, a very likely scenario is to face conflicts whil
 [![](https://digibp.github.io/images/wiki/VS_Git/VS_Git_Conflict.png)](https://digibp.github.io/images/wiki/VS_Git/VS_Git_Conflict.png)
 
 
-## 5. Edititing Wiki Documentation Locally
+# 5. Editing Wiki documentation locally
 
 The wiki documentation can be created and edited locally from your computer using VS Code.
 
@@ -142,6 +142,7 @@ Create a new folder <image_folder_name> in your main repository (not the Wiki re
 
 
 ### b. Referencing images in Wiki documentation
+You can include the images in your Wiki documentation by using one of the following coding styles
 
 ```HTML
 <img src="https://raw.githubusercontent.com/DigiBP/<your_repository_name>/master/<image_folder_name>/<image_name>" alt="" width="500">
