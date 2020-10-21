@@ -116,11 +116,11 @@ While working in collaboration, a very likely scenario is to face conflicts whil
 The wiki documentation can be created and edited locally from your computer using VS Code.
 
 ### a. Creating First Page
-The first page of your Wiki documentation should be created directly in your Github repository by clicking on the Wiki link and then on the "Create First Page" and then "Save". 
+The first page of your Wiki documentation should be created directly in your Github repository by clicking on the Wiki link and then on the "Create the first page" and then "Save". 
 
 [![](https://digibp.github.io/images/wiki/VS_Git/Create_First_Wiki_Page.PNG)](https://digibp.github.io/images/wiki/VS_Git/Create_First_Wiki_Page.PNG)
 
-As soon as the first page is created, you will notice a Github link that can be cloned.
+As soon as the first page is created, you will notice a Github link that can be cloned (Clone this wiki locally).
 
 [![](https://digibp.github.io/images/wiki/VS_Git/Clone_Wiki_Link.PNG)](https://digibp.github.io/images/wiki/VS_Git/Clone_Wiki_Link.PNG)
 
