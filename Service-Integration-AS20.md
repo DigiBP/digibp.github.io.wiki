@@ -39,7 +39,7 @@ First we are going to create and test an HTTP GET request using Postman.
 
 1. Open **Postman** (see the figure below).
 
-2. Select **Method:** `GET`. Next, copy the **URL** endpoint: `https://hook.integromat.com/txnj9oojyw3rddlcunwsltem8frjhdqc` and paste it in the *Enter request URL* (next to the GET method). 
+2. Select **Method:** `GET`. Next, copy the **URL** endpoint: `https://hook.integromat.com/bvqpvnixf7ygkdcrgla43jkxandf7umi` and paste it in the *Enter request URL* (next to the GET method). 
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration/GETPostman01.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/GETPostman01.PNG)
 
 3. Click on the **Send** button to test the GET request.
@@ -78,18 +78,18 @@ Select "Get menu" and select "Connector" from the **General tab** in the panel p
 ### Step 2: Input Parameter
 
 Select **Connector tab** and enter `http-connector` (copy and paste) in the Connector Id textbox. Add `method` as input parameter with type Text and Value `GET` (see in the figure below). 
-[![](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-Method.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-Method.PNG)
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-Method.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector_4_3_0.PNG)
 
 Add the `url` input parameter (see bottom-right corner of the figure below). The URL should refer to the endpoint you tested in Postman for the GET request: `https://hook.integromat.com/txnj9oojyw3rddlcunwsltem8frjhdqc`. This could be different from the one displayed in the image.
 
-[![](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-URL.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-URL.PNG)
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-URL.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-URL_4_3_0.PNG)
 
 Please note that all parameters (also called variables) are case-sensitive.
 
 ### Step 3: Output Parameters
 
 Add the output parameter `pizzaList` of type Script and Script Format `JavaScript`. This output parameter needs to be transformed into a JSON object, which is done by the script (see bottom-right corner of the figure below).
-[![](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-PizzaList.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-PizzaList.PNG)
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-PizzaList.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-PizzaList_4_3_0.PNG)
 
 Copy and paste the following code into the Script area.
 
