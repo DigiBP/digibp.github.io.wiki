@@ -82,7 +82,7 @@ Select **Connector tab** and enter `http-connector` (copy and paste) in the Conn
 
 Add the `url` input parameter (see bottom-right corner of the figure below). The URL should refer to the endpoint you tested in Postman for the GET request: `https://hook.integromat.com/txnj9oojyw3rddlcunwsltem8frjhdqc`. This could be different from the one displayed in the image.
 
-[![](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-URL_4_3_0.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-URL_4_3_0.PNG)
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-URL_4_3.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-URL_4_3.PNG)
 
 Please note that all parameters (also called variables) are case-sensitive.
 
