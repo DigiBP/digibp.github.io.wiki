@@ -39,7 +39,7 @@ First we are going to create and test an HTTP GET request using Postman.
 
 1. Open **Postman** (see the figure below).
 
-2. Select **Method:** `GET`. Next, copy the **URL** endpoint: `https://putsreq.com/fKnLUG0aIsgGXMr0LjWI` and paste it in the *Enter request URL* (next to the GET method). 
+2. Select **Method:** `GET`. Next, copy the **URL** endpoint: `https://hook.integromat.com/txnj9oojyw3rddlcunwsltem8frjhdqc` and paste it in the *Enter request URL* (next to the GET method). 
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration/GETPostman01.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/GETPostman01.PNG)
 
 3. Click on the **Send** button to test the GET request.
@@ -80,7 +80,7 @@ Select "Get menu" and select "Connector" from the **General tab** in the panel p
 Select **Connector tab** and enter `http-connector` (copy and paste) in the Connector Id textbox. Add `method` as input parameter with type Text and Value `GET` (see in the figure below). 
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-Method.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-Method.PNG)
 
-Add the `url` input parameter (see bottom-right corner of the figure below). The URL should refer to the endpoint you tested in Postman for the GET request: `https://putsreq.com/fKnLUG0aIsgGXMr0LjWI`. This could be different from the one displayed in the image.
+Add the `url` input parameter (see bottom-right corner of the figure below). The URL should refer to the endpoint you tested in Postman for the GET request: `https://hook.integromat.com/txnj9oojyw3rddlcunwsltem8frjhdqc`. This could be different from the one displayed in the image.
 
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-URL.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu-Connector-URL.PNG)
 
@@ -123,7 +123,7 @@ First we are going to create and test an HTTP POST request using Postman.
 
 1. Open **Postman** (see the figure below).
 
-2. Select **Method:** `POST`. Next, copy the **URL** endpoint: `https://putsreq.com/DXmwy8zeMU0RFG9zuNT9` and paste it in the *Enter request URL* (next to the POST method). 
+2. Select **Method:** `POST`. Next, copy the **URL** endpoint: `https://hook.integromat.com/ys6lpnwgk0dus9fedfkiycc8ietgksfj` and paste it in the *Enter request URL* (next to the POST method). 
 
 3. Fill in the **Headers** with 
 - KEY: `Content-Type` 
@@ -150,7 +150,7 @@ In case of **successful response**, the following message will be returned:
     "PizzaMenu": "Margherita, Prosciutto e Funghi, Capricciosa, Boscaiola, Quattro Stagioni, Quattro Formaggi, Bufala, Napoletana"
 }
 ```
-Notice that pizza **Napoletana** has been added to the list of pizza.
+Notice that pizza **Napoletana** has been added to the list of pizza. You can also try with another pizza name, and you will see that the PizzaMenu now has the the other name but no more Napoletana. This is because our service is not smart enough to remember the previously added pizza name :) We will make it smarter in the next session!
 
 **Congrats!!!** You made it!!! Proceed to [Create Add Pizza Process Model](#create-add-pizza-process-model). 
 
