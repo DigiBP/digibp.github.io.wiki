@@ -123,7 +123,7 @@ First we are going to create and test an HTTP POST request using Postman.
 
 1. Open **Postman** (see the figure below).
 
-2. Select **Method:** `POST`. Next, copy the **URL** endpoint: `https://putsreq.com/frJF0garbzbTVPvWTKAj` and paste it in the *Enter request URL* (next to the POST method). 
+2. Select **Method:** `POST`. Next, copy the **URL** endpoint: `https://putsreq.com/DXmwy8zeMU0RFG9zuNT9` and paste it in the *Enter request URL* (next to the POST method). 
 
 3. Fill in the **Headers** with 
 - KEY: `Content-Type` 
