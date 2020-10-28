@@ -13,6 +13,8 @@ This page contains the list of installations that are needed while attending the
 
 * Install the latest Camunda Modeller https://camunda.com/download/modeler/. 
 
+## 2. Registration for DigiBP Lecture 5
+
 * Register to GitHub and create your login - https://github.com/join
 
 * Download and install Visual Studio Code for Mac/Windows - https://code.visualstudio.com/download
@@ -21,15 +23,13 @@ This page contains the list of installations that are needed while attending the
   
   **Please verify if you already have Git installed by typing `git --version` in Terminal/Command Prompt**
 
-## 2. Registration for DigiBP Lecture 3
-
 * Register to Heroku - https://www.heroku.com/ 
 
-## 3. Installation for DigiBP Lecture 5
+## 3. Installation for DigiBP Lecture 7
 
 * Download and install Postman - https://www.getpostman.com/downloads/
 
-## 4. Registrations for DigiBP Lecture 6
+## 4. Registrations for DigiBP Lecture 8
 
 * Register on Integromat - https://www.integromat.com/en/register
 
