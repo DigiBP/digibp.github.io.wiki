@@ -104,13 +104,13 @@ The next task is to create an API that reads the data from the **Pizza Menu** Go
 
 - Finally, add the last module for the response. Click on Add another module, choose Webhooks and select Webhook response.
 
-- In the Body, write the json response as shown in the figure. Drag the variable pizzaList.
+- In the Body, write the json response as shown in the figure. Drag the variable text.
 
-[![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/Webhook_response1.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/Webhook_response1.png)
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/Webhook_response1.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/Webhook_response1_4_3.png)
 
 - Click on Show advanced settings checkbox and the Add Item inside Custom Headers. Enter Key as Content-Type and Value as application/json.
 
-[![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/Webhook_response2.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/Webhook_response2.png)
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/Webhook_response2.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/Webhook_response1_4_3.png)
 
 - Set Scheduling to ON and Run Scenario Immediately and save the scenario.
 
