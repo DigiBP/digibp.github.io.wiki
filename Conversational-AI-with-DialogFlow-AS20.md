@@ -30,20 +30,22 @@ You need a Google account to follow this tutorial.
 
 
 ## 1. Dialogflow SignIn
-Access the Dialogflow on www.dialogflow.com and sign in with your Google account. After successful sign-in, Dialogflow will prompt you for necessary permissions as shown in the figure below.
-
-<!--[![](https://digibp.github.io/images/wiki/hands-on-dialogflow/DialogFlow_Permissions.png)](https://digibp.github.io/images/wiki/hands-on-dialogflow/DialogFlow_Permissions.png)-->
-
-<img src="https://digibp.github.io/images/wiki/hands-on-dialogflow/DialogFlow_Permissions.png" alt="" width="200"> <br>
-
-
-Click on Allow button and you will be directed to the Dialogflow documentation on the Google Cloud. Dialogflow offers two types of services, we will use the "Dialogflow ES" or the essentials service. Click on the "Dialogflow ES" link on the top right corner, as shown in the figure below.
+Access Dialogflow on www.dialogflow.com and you will be directed to the Dialogflow documentation on the Google Cloud. Dialogflow offers two types of services, we will use the "Dialogflow ES" or the essentials service. Click on the "Dialogflow ES" link, as shown in the figure below.
 
 [![](https://digibp.github.io/images/wiki/hands-on-dialogflow/After_Login.png)](https://digibp.github.io/images/wiki/hands-on-dialogflow/After_Login.png)
 
 Next you will be directed to the Dialogflow ES documentation. Click on the "Go To The Dialogflow ES Console" button to start creating your new agent, as shown in the figure below.
 
 [![](https://digibp.github.io/images/wiki/hands-on-dialogflow/ES_Console.png)](https://digibp.github.io/images/wiki/hands-on-dialogflow/ES_Console.png)
+
+You will be asked to sign in with your Google account. After successful sign-in, Dialogflow may prompt you for necessary permissions as shown in the figure below.
+
+<!--[![](https://digibp.github.io/images/wiki/hands-on-dialogflow/DialogFlow_Permissions.png)](https://digibp.github.io/images/wiki/hands-on-dialogflow/DialogFlow_Permissions.png)-->
+
+<img src="https://digibp.github.io/images/wiki/hands-on-dialogflow/DialogFlow_Permissions.png" alt="" width="200"> <br>
+
+
+Click on Allow button.
 
 ## 2. Create a basic agent
 Now you can start creating your basic pizza order agent.
