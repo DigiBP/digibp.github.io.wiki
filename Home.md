@@ -8,5 +8,6 @@ This is the Wiki space containing tutorials, FAQs and instructions for the FHNW 
 * [Hands-on Workflow](Hands-On-Workflow)
 * [Hands-on Service Integration](Service-Integration-AS20)
 * [Hands-on Service Integration using Integromat](Service-Integration-Integromat-AS20)
+* [Hands-on Conversational AI with DialogFlow](Conversational-AI-with-DialogFlow-AS20)
 
 #### [Archived Contents (DigiBP SS18, SS19, AS19)](Archived-Contents)
