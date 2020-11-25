@@ -33,5 +33,6 @@ Then take part in the annual Business Process Intelligence Challenge!
 BPI Challenge 2020: 
 
 Challenge: https://icpmconference.org/2020/bpi-challenge/
+
 Data Set: https://data.4tu.nl/collections/BPI_Challenge_2020/5065541
 
