@@ -1,16 +1,21 @@
 This is the Wiki space containing tutorials, FAQs and instructions for the FHNW module **Digitalisation of Business Processes** of the master of science in business information systems.
 
-#### DigiBP AS20 Contents:
-* [Installations](Installations-AS20)
-* [Tutorials](Tutorials-AS20)
-    * [Visual Studio Code integration with GitHub](VS-Integration-with-GitHub-AS20)
-    * [Deployment to Heroku](Deployment-To-Heroku-AS20)
+#### DigiBP SS21 Contents:
+
+* [Installations](Installations-SS21)
+
+
+<!-- 
+* [Tutorials](Tutorials-SS21)
+    * [Visual Studio Code integration with GitHub](VS-Integration-with-GitHub-SS21)
+    * [Deployment to Heroku](Deployment-To-Heroku-SS21)
 * [Hands-on Workflow](Hands-On-Workflow)
-* [Hands-on Service Integration](Service-Integration-AS20)
-* [Hands-on Service Integration using Integromat](Service-Integration-Integromat-AS20)
-* [Hands-on Conversational AI with DialogFlow](Conversational-AI-with-DialogFlow-AS20)
-* [Process Mining](Process-Mining-AS20)
-[Markdown Syntax](Markdown-Syntax)
+* [Hands-on Service Integration](Service-Integration-SS21)
+* [Hands-on Service Integration using Integromat](Service-Integration-Integromat-SS21)
+* [Hands-on Conversational AI with DialogFlow](Conversational-AI-with-DialogFlow-SS21)
+* [Process Mining](Process-Mining-SS21)
+[Markdown Syntax](Markdown-Syntax) 
+-->
 
 
-#### [Archived Contents (DigiBP SS18, SS19, AS19)](Archived-Contents)
+#### [Archived Contents (DigiBP SS18, SS19, AS19, SS20, AS20)](Archived-Contents)
