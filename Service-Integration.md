@@ -6,7 +6,7 @@ This hands-on contains two usecases for the service integration that can be real
 - [Pre-requisite - Postman](#pre-requisite---postman)
 - [1. Get Pizza Menu Service](#1-get-pizza-menu-service)
   - [Create and Test the HTTP GET request with Postman](#create-and-test-the-http-get-request-with-postman)
-  - [Create the "Get Pizza Menu Process Model"](#create-the-%22get-pizza-menu-process-model%22)
+  - [Create the "Get Pizza Menu Process Model"](#create-the-get-pizza-menu-process-model)
   - [Step 1: HTTP Connector](#step-1-http-connector)
   - [Step 2: Input Parameter](#step-2-input-parameter)
   - [Step 3: Output Parameters](#step-3-output-parameters)
@@ -15,7 +15,7 @@ This hands-on contains two usecases for the service integration that can be real
 - [OPTIONAL: Get Pizza Menu Endpoint on PutsReq](#optional-get-pizza-menu-endpoint-on-putsreq)
 - [2. Add Pizza Service](#2-add-pizza-service)
   - [Create and Test the HTTP POST request with Postman](#create-and-test-the-http-post-request-with-postman)
-  - [Create the "Add Pizza Process Model"](#create-the-%22add-pizza-process-model%22)
+  - [Create the "Add Pizza Process Model"](#create-the-add-pizza-process-model)
   - [Step 1: Form Field](#step-1-form-field)
   - [Step 2: HTTP Connector](#step-2-http-connector)
   - [Step 3: Input Parameter](#step-3-input-parameter)
@@ -102,7 +102,7 @@ Now we are ready to deploy the process and test if it works as expected.
 For that, we are going to use the FHNW DigiBP classroom instantiation. 
 
 - Enter deployment name and your Tenant ID.
-- Enter the deployment endpoint (copy&paste): `https://digibp.herokuapp.com/rest/deployment/create`
+- Enter the deployment endpoint (copy&paste): `https://digibp.herokuapp.com/engine-rest/deployment/create`
 - Go to the DigiBP classroom instantiation welcome and landing page: https://digibp.herokuapp.com
 - If it works, you can yell!!! Else, go back to [step 1](#step-1-http-connector).
 
@@ -224,7 +224,7 @@ Now we are ready to deploy the process and test if it works as expected.
 For that, we are going to use the FHNW DigiBP classroom instantiation. 
 
 - Enter deployment name and your Tenant ID.
-- Enter the deployment endpoint (copy&paste): `https://digibp.herokuapp.com/rest/deployment/create`
+- Enter the deployment endpoint (copy&paste): `https://digibp.herokuapp.com/engine-rest/deployment/create`
 - Go to the DigiBP classroom instantiation welcome and landing page: https://digibp.herokuapp.com
 - If it works, you can yell and dance!!! 
   Else, go back to [step 1](#step-1-form-field).

@@ -158,7 +158,7 @@ The URL should now point to the Webhook endpoint created in Integromat.
 Deploy the process to the FHNW DigiBP classroom instantiation. 
 
 - Enter deployment name and your Tenant ID.
-- Enter the deployment endpoint (copy&paste): `https://digibp.herokuapp.com/rest/deployment/create`
+- Enter the deployment endpoint (copy&paste): `https://digibp.herokuapp.com/engine-rest/deployment/create`
 - Go to the DigiBP classroom instantiation welcome and landing page: https://digibp.herokuapp.com
 
 
@@ -269,7 +269,7 @@ These tasks are exactly similar to those used in the [Get Pizza Menu Process Mod
 Deploy the model on the FHNW DigiBP classroom instantiation. 
 
 - Enter deployment name and your Tenant ID.
-- Enter the deployment endpoint (copy&paste): `https://digibp.herokuapp.com/rest/deployment/create`
+- Enter the deployment endpoint (copy&paste): `https://digibp.herokuapp.com/engine-rest/deployment/create`
 - Go to the DigiBP classroom instantiation welcome and landing page: https://digibp.herokuapp.com
 
 

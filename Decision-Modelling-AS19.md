@@ -75,6 +75,6 @@ The name of the Decision table should match the Decision Ref field in the proces
 <img src="https://digibp.github.io/images/wiki/DMN/BP_DMN_PaymentScoring.png" alt="" width=500>
 
 ### b. Deployment
-1. Deploy DMN Decision Model in the Classroom Instance. Deployment URL: https://digibp.herokuapp.com/rest/deployment/create
-2. Deploy Business Process Model in the Classroom Instance using your tenant Id. Deployment URL: https://digibp.herokuapp.com/rest/deployment/create
+1. Deploy DMN Decision Model in the Classroom Instance. Deployment URL: https://digibp.herokuapp.com/engine-rest/deployment/create
+2. Deploy Business Process Model in the Classroom Instance using your tenant Id. Deployment URL: https://digibp.herokuapp.com/engine-rest/deployment/create
 3. Run the process. Link: digibp.herokuapp.com
