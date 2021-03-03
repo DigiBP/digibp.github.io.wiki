@@ -12,6 +12,7 @@ This tutorial will demonstrate how project artifacts can be pushed to a GitHub r
     - [c. Discard changes](#c-discard-changes)
     - [d. View changes by other team members](#d-view-changes-by-other-team-members)
     - [e. Resolve conflicts](#e-resolve-conflicts)
+    - [f. View the history of changes](#f-View-the-history-of-changes)
 - [5. Editing Wiki documentation locally](#5-editing-wiki-documentation-locally)
     - [a. Creating First Page](#a-creating-first-page)
     - [b. Cloning Wiki locally](#b-cloning-wiki-locally)
