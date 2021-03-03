@@ -110,6 +110,14 @@ While working in collaboration, a very likely scenario is to face conflicts whil
 
 [![](https://digibp.github.io/images/wiki/VS_Git/VS_Git_Conflict.png)](https://digibp.github.io/images/wiki/VS_Git/VS_Git_Conflict.png)
 
+### f. View the history of changes
+To view the history of all the changes performed on a particular file and the corresponding author, one needs to install an additional plugin. Plugins can be installed by visiting the Extensions tab in Visual Studio Code, see the icon in the below image:
+
+[![](https://digibp.github.io/images/wiki/VS_Git/VS_Extensions.png)](https://digibp.github.io/images/wiki/VS_Git/VS_Extensions.png)
+
+Search for "git history" and you will see several extensions, please click on Install button to install the extension that you want. Here we use the extension **GitLens**. As soon as the extension is installed, you will see some additional features that will allow you to view the history of changes to a file, as shown in the below image:
+
+[![](https://digibp.github.io/images/wiki/VS_Git/VS_Git_History.png)](https://digibp.github.io/images/wiki/VS_Git/VS_Git_History.png)
 
 # 5. Editing Wiki documentation locally
 

@@ -21,6 +21,8 @@ This page contains the list of installations that are needed while attending the
   
   **Please verify if you already have Git installed by typing `git --version` in Terminal/Command Prompt**
 
+* (Optional) Download and install GitHub Desktop - https://docs.github.com/en/desktop/installing-and-configuring-github-desktop/installing-github-desktop
+
 ## 2. Registration for DigiBP Lecture 3
 
 * Register to Heroku - https://www.heroku.com/ 
