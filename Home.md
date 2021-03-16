@@ -5,6 +5,7 @@ This is the Wiki space containing tutorials, FAQs and instructions for the FHNW 
 * [Installations](Installations-SS21)
 * [Tutorials](Tutorials-SS21)
 * [Hands-on Workflow](Hands-On-Workflow)
+* [Hands-on Decision Modelling](Decision-Modelling-SS21)
 
 
 <!-- 
