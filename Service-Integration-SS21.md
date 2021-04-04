@@ -73,7 +73,7 @@ Open the Camunda Modeller and create the process model as follows:
 ### Step 1: HTTP Connector
 
 Select "Get menu" and select "Connector" from the **General tab** in the panel properties (see right-hand side of the figure below).
-[![](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu.PNG)
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu_4.6.0.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/GetMenu_4.6.0.PNG)
 
 ### Step 2: Input Parameter
 
@@ -101,7 +101,7 @@ pizzaList=object.PizzaMenu;
 ### Step 4: Show Menu
 
 Select "Show Menu" and add the form field `pizzaList`. This form field will be populated with the available pizza from the Menu once the process runs. 
-[![](https://digibp.github.io/images/wiki/hands-on-service-integration/ShowMenu-GetScenario.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/ShowMenu-GetScenario.PNG)
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration/ShowMenu-GetScenario_4.6.0.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/ShowMenu-GetScenario_4.6.0.PNG)
 
 ### Step 5: Deployment
 
@@ -109,7 +109,7 @@ Now we are ready to deploy the process and test if it works as expected.
 For that, we are going to use the FHNW DigiBP classroom instantiation. 
 
 - Enter deployment name and your Tenant ID.
-- Enter the deployment endpoint (copy&paste): `https://digibp.herokuapp.com/engine-rest/deployment/create`
+- Enter the deployment endpoint (copy&paste): `https://digibp.herokuapp.com/engine-rest`
 - Go to the DigiBP classroom instantiation welcome and landing page: https://digibp.herokuapp.com
 - If it works, you can yell!!! Else, go back to [step 1](#step-1-http-connector).
 
