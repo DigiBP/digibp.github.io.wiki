@@ -28,8 +28,6 @@ This hands-on reuses the two usecases that were demonstrated in the [service int
 
 * Please [register to Integromat and create a Google account](Installations-AS20) before running this tutorial.
 
-* Please use only **Camunda Modeler version 4.3.0** for this hands-on.
-
 ## 1. Get Pizza Menu Service
 We are going to reuse the simple process that displays the menu of Mario's Pizzeria. However, instead of connecting to the putsreq API, we are now going to create our own API.
 
