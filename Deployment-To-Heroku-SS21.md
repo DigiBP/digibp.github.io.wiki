@@ -26,7 +26,7 @@ In this step, we are going to the deploy the `digibp-camunda-template` based pro
 
 Create a new App as shown here (use a different name, possibly the name of your group). Other members can [access the App as collaborators](#adding-collaborators).
 
-![](https://digibp.github.io/images/wiki/2018-03-13_15h57_24.png)
+![](https://digibp.github.io/images/wiki/Heroku_create.PNG)
 
 ### GitHub-based Deployment
 
@@ -34,25 +34,25 @@ Create a new App as shown here (use a different name, possibly the name of your 
 
 Switch to `Deploy` tab, use the GitHub Deployment method, and you may have to authorise Heroku to access your GitHub account (only applies for the first time):
 
-![](https://digibp.github.io/images/wiki/2018-03-13_15h58_16.png)
+![](https://digibp.github.io/images/wiki/Heroku_Git.PNG)
 
 Search for the GitHub repository of your group and connect it (only applies for the first time):
 
-![](https://digibp.github.io/images/wiki/2018-03-13_15h59_26.png)
+![](https://digibp.github.io/images/wiki/Heroku_Git_Connect.PNG)
 
 Finally, you can press the button `Deploy Branch` to trigger the deployment process:
 
-![](https://digibp.github.io/images/wiki/2018-03-13_15h59_37.png)
+![](https://digibp.github.io/images/wiki/Heroku_Deploy_Branch.PNG)
 
 ### Logs and Camunda on Heroku
 
 You may want to have a look at the current Logs, which you can find under `More`:
 
-![](https://digibp.github.io/images/wiki/2018-03-13_16h01_00.png)
+![](https://digibp.github.io/images/wiki/Heroku_log.PNG)
 
 After you see the message `State changed from starting to up`, you can open the app by using the button `Open app`. You should see the Camunda login view:
 
-![](https://digibp.github.io/images/wiki/2018-03-13_16h01_13.png)
+![](https://digibp.github.io/images/wiki/Heroku_Camunda_Login.PNG)
 
 Based on the default configuration, the admin username is `demo`, and the password is as well `demo`.
 
@@ -77,13 +77,13 @@ This section describes the remote testing method on the Heroku PaaS using the Ca
 
 You can deploy BPMN, DMN and CMMN diagrams directly from the modeler.
 
-First, you must have a configured deployment endpoint - preferably to the Heroku instantiation:
+You can deploy the current diagram by clicking on the deploy icon in the menu bar. Enter the deployment name and the deployment endpoint - preferably to the Heroku instantiation. A tenant id is not needed for this deployment:
 
-![](https://digibp.github.io/images/wiki/2018-03-16_18h57_09.gif)
+![](https://digibp.github.io/images/wiki/Heroku_Camunda_Endpoint.PNG)
 
-Then you can deploy the current diagram by clicking the deploy icon in the menu bar and choose `Deploy Current Diagram`:
+![](https://digibp.github.io/images/wiki/Heroku_Camunda_Deployments.PNG)
 
-![](https://digibp.github.io/images/wiki/2018-03-16_19h10_09.gif)
+![](https://digibp.github.io/images/wiki/Camunda_Cockpit_Deployment.PNG)
 
 If you receive a 500 error message, you may have to consult the server logs locally or on Heroku.
 
