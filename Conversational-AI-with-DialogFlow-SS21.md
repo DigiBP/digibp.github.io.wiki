@@ -85,7 +85,7 @@ Create another intent to actually place an order for the pizza, called `Pizza Or
 
 [![](https://digibp.github.io/images/wiki/hands-on-dialogflow/Pizza_Ordering_New_Intent.png)](https://digibp.github.io/images/wiki/hands-on-dialogflow/Pizza_Ordering_New_Intent.png)
 
-Add this four training phrases for the intent as shown below. 
+Add these four training phrases for the *Pizza Ordering* intent as shown below. 
 
 ```
     I would like to have a pizza prosciutto with tonno, salami, mozzarella and olives
@@ -151,10 +151,10 @@ You can also use this section to test your changes with every step. If the agent
 
 
 ## 3. Create a conversational agent
-To make the agent smarter, we need to add a few more features. We will first create Entities.
+To make the agent smarter, we need to add a few more features. We will first create Entities. Entities are the details that the Pizza Ordering detail needs to know to place a pizza order, like type of pizza, toppings, address etc.
 
 ### a. Create Entities
-Click on Entities in the left pane, below Intents. You can see two types of entities - custom and system. Create the following custom entities - `PizzaType`, `Size` and `Topping`. Enter the following values for the respective entities:
+Click on Entities in the left pane, below Intents. You can see two types of entities - custom and system. Custome entities are the ones you can define whereas the system entities are provided by Dialogflow. Create the following custom entities - `PizzaType`, `Size` and `Topping`. Enter the following values for the respective entities:
 
 PizzaType
 ```
@@ -218,12 +218,12 @@ To enable a conversation flow, you can add Actions and Parameters. All the entit
 
 [![](https://digibp.github.io/images/wiki/hands-on-dialogflow/Action_Parameters.png)](https://digibp.github.io/images/wiki/hands-on-dialogflow/Action_Parameters.png)
 
-You can add additional parameters like Name and Address and choose corresponding **System Entities** i.e entity types provided by Dialogflow. Note that the entities you created earlier are the **Developer Entities**. Since it is possible to specify multiple values for the parameter **Topping**, select the checkbox **IS LIST**.
+You can add additional parameters like Name and Address and choose corresponding **System Entities** i.e entity types provided by Dialogflow. Note that the entities you created earlier are the **Custom Entities**. Since it is possible to specify multiple values for the parameter **Topping**, select the checkbox **IS LIST**.
 
 ### d. Add conversation prompts
-Select the checkbox **REQUIRED** for all parameters, because in our example we will be asking the user for each one. When **REQUIRED** field is checked, the **PROMPTS** field become visible.  In the **PROMPTS** column, specify a question for the user for every parameter, as shown below. 
+Select the checkbox **REQUIRED** for all parameters, because in our example we will be asking the user for each one. When **REQUIRED** field is checked, the **PROMPTS** field becomes visible.  In the **PROMPTS** column, specify a question for the user for every parameter, as shown below. 
 
-The sense of **PROMPTS** is, if the end-user during the conversation with the chatbot does not specify exactly which pizza is ordered, which size, which topping, on which name and to which address, then the chatbot asks automatically for this information. 
+The sense of **PROMPTS** is, if the end-user does not specify exactly which pizza is ordered, which size, which topping, on which name and to which address during the conversation with the chatbot, then the chatbot asks automatically for this information. 
 
 Press `Define prompts...` and enter the below specified prompts:
 
@@ -236,7 +236,7 @@ Prompt for Topping: ```What additional toppings would you like on your pizza?```
 
 Prompt for Name: ```May I know your name?```
 
-Prompt for Address: ```Where should we deliver your pizza?```
+Prompt for Address: ```To which address should we deliver your pizza?```
 
 [![](https://digibp.github.io/images/wiki/hands-on-dialogflow/Prompt.png)](https://digibp.github.io/images/wiki/hands-on-dialogflow/Prompt.png)
 
@@ -261,11 +261,11 @@ The first step is to enable the webhook for the intent through the control at th
 [![](https://digibp.github.io/images/wiki/hands-on-dialogflow/Enable_Fulfillment.png)](https://digibp.github.io/images/wiki/hands-on-dialogflow/Enable_Fulfillment.png)
 
 ### b. Add Fulfillment webhook
-The next step is to add the webhook (url) to the intent. Go to Fulfillment section, enable webhook and enter the url for the fulfillment.
+The next step is to add the webhook (url) to the intent. Go to Fulfillment section, enable webhook and enter the url for the fulfillment. Again, don't forget to click the `SAVE` button at the bottom of the page.
 
 [![](https://digibp.github.io/images/wiki/hands-on-dialogflow/Fulfillment_webhook.png)](https://digibp.github.io/images/wiki/hands-on-dialogflow/Fulfillment_webhook.png)
 
-In the ongoing example, a webhook url for an Integromat scenario has been used. The scenario saves the pizza order to a Google sheet. You can use the following url: `https://hook.integromat.com/ndcs49l6u3g7cc7dmj3o72paopgb80qv` or create your own scenario as shown below and use it as a webhook. 
+In the ongoing example, a webhook url for an Integromat scenario has been used. The scenario saves the pizza order to a Google sheet. You can use the following url: `https://hook.integromat.com/u9xw3vpxx2k9ulxx7gdldyn1qp2miqkd` or create your own scenario as shown below and use it as a webhook. 
 
 **Important**: if you create your own scenario, don't forget to start the scenario in the Integromat, then order pizza in Dialoflow (i.e. answer all required questions until you get the final response "Perfect! You will ...") and then parameters will be visible in the Intregromat. 
 
@@ -290,10 +290,10 @@ In the Pizza Ordering example, we do not receive a response from Integromat, hen
 
 [![](https://digibp.github.io/images/wiki/hands-on-dialogflow/Webhook_response.png)](https://digibp.github.io/images/wiki/hands-on-dialogflow/Webhook_response.png)
 
-Creating Integromat scenarios has been explained in [Hands-on Service Integration using Integromat](Service-Integration-Integromat-SS20).
+Creating Integromat scenarios has been explained in [Hands-on Service Integration using Integromat](Service-Integration-Integromat-SS21).
 
 ## 5. Try advanced features
-Try out the following features depending upon your usecase:
+Try out the following features depending upon your use case:
 * Add Yes/No Follow-up intents
 * Enable multi-language functionality
 * Add input/output contexts
@@ -305,4 +305,4 @@ Try out the following features depending upon your usecase:
 
 Have fun creating your Conversational AI agent!
 
-For detailed information about Dialogflow, please have a look on [Dialogflow documentation page](https://cloud.google.com/dialogflow/docs/).
+For detailed information about Dialogflow, please have a look on [Dialogflow ES documentation page](https://cloud.google.com/dialogflow/es/docs).
