@@ -17,7 +17,7 @@ This hands-on gives you a basic introduction into workflow modelling, implementa
 ## 1. Human process flow
 [Watch the hands-on video 📹](https://digibp.github.io/images/wiki/hands-on-workflow-basics/pizza-service%20-%20hands-on-1.mp4)
 
-Model in the four elementary tasks of the pizza service including start and end event. Please select labels that correspond to the BPMN modelling convention. Deploy the process to the workflow engine and try to execute it in the tasklist app. 
+Model the four elementary tasks of the pizza service including start and end event. Please select labels that correspond to the BPMN modelling convention. Deploy the process to the workflow engine and try to execute it in the tasklist app. 
 
 ![](https://digibp.github.io/images/wiki/hands-on-workflow-basics/2-pizza-service.png)
 
