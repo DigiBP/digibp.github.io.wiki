@@ -3,7 +3,9 @@ This is the Wiki space containing tutorials, FAQs and instructions for the FHNW 
 #### DigiBP AS21 Contents:
 
 * [Installations](Installations-AS21)
+* [Tutorial](Tutorials-AS21)
 * [Using Github and VS Code](VS-Integration-with-GitHub-AS21)
+
 <!--
 * [Installations](Installations-SS21)
 * [Tutorials](Tutorials-SS21)
