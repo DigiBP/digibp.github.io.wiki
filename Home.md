@@ -10,6 +10,7 @@ This is the Wiki space containing tutorials, FAQs and instructions for the FHNW 
 * [Hands-on Deployment to Heroku](Deployment-To-Heroku-SS21)
 * [Hands-on Service Integration Integromat](Service-Integration-Integromat-SS21)
 * [Hands-on Conversational AI with DialogFlow](Conversational-AI-with-DialogFlow-SS21)
+* [Process Mining](Process-Mining-SS21)
 
 <!-- 
 * [Tutorials](Tutorials-SS21)
