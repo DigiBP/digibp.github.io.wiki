@@ -1,13 +1,12 @@
-This in-class hands-on gives you a basic introduction to Decision modeling, integration with Business Process models, and execution of models on the Camunda platform.
+This hands-on gives you a basic understanding of Decision Modeling and Automation, integration between Business Process models and DMN models, and execution of Decision-Aware Business Process models on the Camunda platform.
 
 #### Contents:
-- [Create a DMN model Containing the Rules for Possible Money Laundering](#1-create-DMN-decision-model)
-- [Extend basic BPMN Pizza Service to Accommodate a Business Rule Task](#2-extend-BPMN-process-Pizza-Service-With-BusinessRuleTask)
-- [Business Process and Decision Model Integration](#3-business-process-and-decision-model-integration)
+- [1. Create a DMN model Containing the Rules for Possible Money Laundering](#1-create-a-DMN-model-Containing-the-Rules-for-Possible-Money-Laundering)
+- [2. Extend basic BPMN Pizza Service to Accommodate a Business Rule Task](#2-extend-basic-BPMN-Pizza-Service-to-Accommodate-a-Business-Rule-Task)
+- [3. Business Process and Decision Model Integration](#3-business-process-and-decision-model-integration)
 
 #### Scenario:
 Mario hails from Naples. He opened a Pizzeria in Muttenz for 2 months. He is married to Nadine from Appenzell.
-
 Mario makes great pizza. There is already a very high order volume. But Nadine thinks it’s due to money laundering. She asked us to help her!
 
 Tasks: 
