@@ -22,16 +22,16 @@ Tasks:
 ```
 IF "Payment Method" is "Invoice" AND "Entity Type" is "Legal" AND "Order Volume" is between 300 and 1200, THEN "Scoring" = "Orange" and Explanation = "We need to run a credit check"
 ```
-Input variables: 
+Input variables, data types and possible values: 
 ```
 Payment Method: String {Invoice, Cash, Credit Card, Twint, Pre-payment}
 Entity Type: String {Private, Legal}
-Order Volume: Double
+Order Volume: Double [300..1200]
 ```
-Output variables:
+Output variables, data types and possible values:
 ```
 Scoring: String {Green, Orange, Red}
-Explanation: String
+Explanation: String "We need to run a credit check"
 ```
 Ensure that the input expressions of each variable do not contain spaces. 
 
