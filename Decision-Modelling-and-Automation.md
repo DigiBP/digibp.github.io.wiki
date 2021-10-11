@@ -91,3 +91,5 @@ ${scoringResult.explanation}
 1. Deploy DMN Decision Model in the DigiBP Classroom Instance. Deployment URL: https://digibp.herokuapp.com/engine-rest
 2. Deploy Business Process Model in the DigiBP Classroom Instance using your tenant Id. Deployment URL: https://digibp.herokuapp.com/engine-rest
 3. Run the process. Link: digibp.herokuapp.com
+
+Shall you have any questions, get in touch with me: emanuele.laurenzi@fhnw.ch
