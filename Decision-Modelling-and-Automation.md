@@ -62,20 +62,20 @@ explanation
 
 ```
 
-## Important: 
+#### Important: 
 - Ensure that the variable IDs of the input parameters from the BPMN model are exactly the same as the input expressions from the Decision Table, e.g. see the Order Volume in the image below. 
 
 <!-- [![](https://digibp.github.io/images/wiki/DMN/BP_DMN_ResultVariable.png)](https://digibp.github.io/images/wiki/DMN/BP_DMN_Input_Parameters.png) -->
 
 <img src="https://digibp.github.io/images/wiki/DMN/BP_DMN_Input_Parameters.png" alt="" width=1000>
 
-## Explanation about "Input Parameters" in the Business Rule Task:
+#### Explanation about "Input Parameters" in the Business Rule Task:
 Given the limitation of the data type declaration in the BPMN Diagram, a variable can't hold a decimal value. To overcome this issue, we transform the data type "String" into a "Double" one by using the JavaScript method "Number". This is consistent with the data type of input parameter Order Volume from the Decision Table, which is also double. Hence, the input parameter to add to our Business Rule Task is "orderVolume" (same name as the input expression from the Decision Table) and the script looks as follows:
 ```
 Number(pizzaPrice)
 ```
 
-## Explanation about "Output Parameters" in the Business Rule Task:
+#### Explanation about "Output Parameters" in the Business Rule Task:
 The results from the DMN model will be mapped to the Result Variable "scoringResult" according to the selected mapper: singleResult (Map<String, Object). Then one should extract the values from the Result Variable "scoringResult" and assign them to the corresponding process variables. This is important for the selection of one of the three outgoing sequence flows (green, orange or red) after the gateway. For this, two new Output parameters "scoring" and "explanation" are declared in the Business Rule Task "Score payment" with the below expressions respectively: 
 
 ```
