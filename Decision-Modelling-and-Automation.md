@@ -50,7 +50,7 @@ Ensure that the input expressions of each variable do not contain spaces.
 ## 3. Business Process and Decision Model Integration
 
 ### a. Integration
-1. Click on the Business Rule Task "Score Payment" and follow the guide reported on Moodle: https://moodle.fhnw.ch/mod/resource/view.php?id=1595355
+1. Click on the Business Rule Task "Score Payment" and follow the guide on Moodle: https://moodle.fhnw.ch/mod/resource/view.php?id=1595355
 
 These IDs are case sensitive and should not contain spaces, e.g.:
 ```
@@ -82,7 +82,7 @@ The results from the DMN model will be mapped to the Result Variable "scoringRes
 ${scoringResult.scoring}  
 ${scoringResult.explanation}
 ```
-2. Compare your solution with the possible solution, which you find at: https://moodle.fhnw.ch/mod/resource/view.php?id=1595300
+2. Compare your BPMN model with the possible solution, which you find at: https://moodle.fhnw.ch/mod/resource/view.php?id=1595300
 
 ### b. Deployment
 1. Deploy DMN Decision Model in the DigiBP Classroom Instance. Deployment URL: https://digibp.herokuapp.com/engine-rest
