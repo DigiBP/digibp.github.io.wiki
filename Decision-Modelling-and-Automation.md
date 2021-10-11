@@ -42,13 +42,13 @@ Ensure that the input expressions of each variable do not contain spaces.
 1. Download the basic BPMN process Pizza Service from https://moodle.fhnw.ch/mod/resource/view.php?id=1587752
 2. Add a Business Rule Task "Score payment" between User Task "Take pizza order" and "Bake pizza".
 3. Add a Lane "DMN Engine" and place "Score payment" on it. 
-4. Add a Xor gateway after "Score payment" with three outgoing sequence flows: Green, Orange and Red. Green points to the task "Bake Pizza", Orange points to task "Take pizza order" and Red points to an End Event.
+4. Add a XOR gateway after "Score payment" with three outgoing sequence flows: Green, Orange and Red. Green points to the task "Bake Pizza", Orange points to task "Take pizza order" and Red points to an End Event.
 
 <!-- [![](https://digibp.github.io/images/wiki/DMN/BP_DMN_UserTask.png)](https://digibp.github.io/images/wiki/DMN/BP_DMN_UserTask.png) -->
 
 <img src="https://digibp.github.io/images/wiki/DMN/BP_DMN_UserTask.png" alt="" width=400>
 
-5. Extend the Form Fields (attributes) of the User Task "Take pizza order" with two new variables: "scoring" and "explanation" and assign the String Data Type to both. The two Form Fields will be populated with a value after running the Business Rule Task "Score payment"
+5. Extend the Form Fields (attributes) of the User Task "Take pizza order" with two new variables: "scoring" and "explanation" and assign the String data type to both. The two Form Fields will be populated with values after running the Business Rule Task "Score payment"
 
 ## 3. Business Process and Decision Model Integration
 
