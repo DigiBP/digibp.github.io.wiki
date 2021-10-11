@@ -36,7 +36,7 @@ Explanation: String "We need to run a credit check"
 Ensure that the input expressions of each variable do not contain spaces. 
 
 5. Test your DMN model in the online DMN Simulator (we did it in class) and ensure that it works: https://consulting.camunda.com/dmn-simulator/ 
-6. Compare (and if necessary adjust) your DMN model with the possible solution, which you find at: https://moodle.fhnw.ch/mod/resource/view.php?id=1595299  
+6. Compare (and if necessary adjust) your DMN model with the possible solution, which you find at: https://moodle.fhnw.ch/mod/resource/view.php?id=1543634
 
 ## 2. Extend basic BPMN Pizza Service to Accommodate a Business Rule Task
 1. Download the basic BPMN process Pizza Service from https://moodle.fhnw.ch/mod/resource/view.php?id=1587752
