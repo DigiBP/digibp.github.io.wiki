@@ -6,7 +6,7 @@ This is the Wiki space containing tutorials, FAQs and instructions for the FHNW 
 * [Tutorials](Tutorials-AS21)
 * [Using Github and VS Code](VS-Integration-with-GitHub-AS21)
 * [Hands-on Workflow](Hands-On-Workflow)
-* [Hands-on Decision Modelling and Automation](Decision-Modelling)
+* [Hands-on Decision Modelling and Automation](Decision-Modelling-and-Automation)
 
 <!--
 * [Installations](Installations-SS21)
