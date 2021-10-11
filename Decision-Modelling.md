@@ -1,61 +1,59 @@
-This in-class hands-on gives you a basic introduction into Decision modelling, integration with Business Process models and execution of models on the Camunda platform.
+This in-class hands-on gives you a basic introduction to Decision modeling, integration with Business Process models, and execution of models on the Camunda platform.
 
 #### Contents:
-- [1. Execute Decision Model using a simulator](#1-execute-decision-model-using-a-simulator)
-- [2. Model rules to detect possible money laundering](#2-model-rules-to-detect-possible-money-laundering)
-- [3. Business Process and Decision Model Integration](#3-business-process-and-decision-model-integration)
+- [Create a DMN model Containing the Rules for Possible Money Laundering](#1-create-DMN-decision-model)
+- [Extend basic BPMN Pizza Service to Accommodate a Business Rule Task](#2-extend-BPMN-process-Pizza-Service-With-BusinessRuleTask)
+- [Business Process and Decision Model Integration](#3-business-process-and-decision-model-integration)
 
 #### Scenario:
-Mario hails from Naples. He opened a Pizzeria in Muttenz since 2 months. He is married to Nadine from Appenzell.
+Mario hails from Naples. He opened a Pizzeria in Muttenz for 2 months. He is married to Nadine from Appenzell.
 
 Mario makes great pizza. There is already a very high order volume. But Nadine thinks it’s due to money laundering. She asked us to help her!
 
-Task: Identify when money laundering may occur.
+Tasks: 
+1. Create a DMN model containing the rules for possible money laundering.  
+2. Adapt the BPMN process Pizza Service to accommodate a Business Rule Task. 
+3. Integrate the DMN model with the BPMN Pizza Service. Deploy and run the process.
 
+## 1. Create a DMN model Containing the Rules for Possible Money Laundering
+1. Open the Camunda modeler and create new file, DMN Diagram (Camunda Platform)
+2. Create a Decision "Payment Scoring" (DRD level) and select "Decision Table" from it. 
+3. Click on the top-left blue square of the Decision to enter in the editing mode for the Decision Table.
+4. Fill in the Decision Tables with Hit Policy "Unique", input and output variables, and the set of rules. E.g. add rules like: IF "Payment Method" is "Invoice" AND "Entity Type" is "Legal" AND "Order Volume" is between 300 and 1200, THEN "Scoring" = "Orange" and Explanation = "We need to run a credit check"
+Input variables: 
+```
+Payment Method: String {Invoice, Cash, Credit Card, Twint, Pre-payment}
+Entity Type: String {Private, Legal}
+Order Volume: Double
+```
+Output variables:
+```
+Scoring: String {Green, Orange, Red}
+Explanation: String
+```
+Ensure that the input expressions of each variable do not contain spaces. 
 
-## 1. Execute Decision Model using a simulator
-Please carry out the following steps to execute a ready decision model using the Camunda simulator:
+5. Test your DMN model in the online DMN Simulator (we did it in class) and ensure that it works: https://consulting.camunda.com/dmn-simulator/ 
+6. Compare (and if necessary adjust) your DMN model with the possible solution, which you find at: https://moodle.fhnw.ch/mod/resource/view.php?id=1595299  
 
-1. Download the decision table (DT) “First semplified DMN.zip” from Moodle
-2. Go to: https://camunda.com/dmn/simulator/
-3. Drag&Drop the DT into the DMN Simulator
-4. Execute the DT by clicking on "Simulate now"
-
-## 2. Model rules to detect possible money laundering
-
-a. Extend the DT with an additional column "Payment Method" with input and output as shown below:
-
-<!-- [![](https://digibp.github.io/images/wiki/DMN/BP_DMN_ExtendDT.png)](https://digibp.github.io/images/wiki/DMN/BP_DMN_ExtendDT.png) -->
-
-<img src="https://digibp.github.io/images/wiki/DMN/BP_DMN_ExtendDT.png" alt="" width=500>
-
-b. Based on the scenario, an additional Data Input for the possible detection of money laundering is the entity type of whom made the payment
-Entity: Legal vs Private 
-
-A possible rule is:
-IF Payment Method is Invoice AND Entity is legal AND Order Volume is between 300 and 1200, 
-   THEN Scoring = Orange and Explanation = "We need to run a credit check"
-
-Solution:
-Introduce a column "legalEntity" in the DT. Generate additional rules to identify cases of money laundering and complete the DT with "Unique" hit policy.
-
-Execute the new DT on Camunda DMN simulator
-
-## 3. Business Process and Decision Model Integration
-
-### a. Integration
-1. Download “Final_DMN_(UNIQUE).zip” from Moodle
-2. Download “BP_with_EMPTY_Payment_Score.zip” from Moodle
-3. Fill in the needed information in the business rule task (in BP):
-
-Select the user task "Take pizza order".
+## 2. Extend basic BPMN Pizza Service to Accommodate a Business Rule Task
+1. Download the basic BPMN process Pizza Service from https://moodle.fhnw.ch/mod/resource/view.php?id=1587752
+2. Add a Business Rule Task "Score payment" between User Task "Take pizza order" and "Bake pizza".
+3. Add a Lane "DMN Engine" and place "Score payment" on it. 
+4. Add a Xor gateway after "Score payment" with three outgoing sequence flows: Green, Orange and Red. Green points to the task "Bake Pizza", Orange points to task "Take pizza order" and Red points to an End Event.
 
 <!-- [![](https://digibp.github.io/images/wiki/DMN/BP_DMN_UserTask.png)](https://digibp.github.io/images/wiki/DMN/BP_DMN_UserTask.png) -->
 
 <img src="https://digibp.github.io/images/wiki/DMN/BP_DMN_UserTask.png" alt="" width=400>
 
-Click on the Forms tab of the properties of the above user task. Include all fields involved in calculation of the scoring based on the DT to be integrated. Please note that the form fields are case-sensitive:
+5. Extend the Form Fields (attributes) of the User Task "Take pizza order" with two new variables: "scoring" and "explanation" and assign the String Data Type to both. The two Form Fields will be populated with a value after running the Business Rule Task "Score payment"
 
+## 3. Business Process and Decision Model Integration
+
+### a. Integration
+1. Click on the Business Rule Task "Score Payment" and follow the guide reported on Moodle: https://moodle.fhnw.ch/mod/resource/view.php?id=1595355
+
+These IDs are case sensitive and should not contain spaces, e.g.:
 ```
 pizzaPrice
 legalEntity
@@ -65,42 +63,29 @@ explanation
 
 ```
 
-
-<!-- [![](https://digibp.github.io/images/wiki/DMN/BP_DMN_FormField.png)](https://digibp.github.io/images/wiki/DMN/BP_DMN_FormField.png) -->
-
-<img src="https://digibp.github.io/images/wiki/DMN/BP_DMN_FormField.png" alt="" width=300>
-
-4. Make sure that entry names are consistent with names in the DMN decision table:
-
-Ensure that the form field names match the input expression of the corresponding column in DT (and not the label of the column, eg. Payment Method).
-
-The name of the Decision table should match the Decision Ref field in the process model. The Result Variable is case-sensitive as well:
-
-```
-scoringResult
-```
-
-<!-- [![](https://digibp.github.io/images/wiki/DMN/BP_DMN_ResultVariable.png)](https://digibp.github.io/images/wiki/DMN/BP_DMN_ResultVariable.png) -->
-
-<img src="https://digibp.github.io/images/wiki/DMN/BP_DMN_ResultVariable.png" alt="" width=300>
-
-<!-- [![](https://digibp.github.io/images/wiki/DMN/BP_DMN_PaymentScoring.png)](https://digibp.github.io/images/wiki/DMN/BP_DMN_PaymentScoring.png) -->
-
-<img src="https://digibp.github.io/images/wiki/DMN/BP_DMN_PaymentScoring.png" alt="" width=900>
-
-Configure the Input Parameters as shown below:
+Important: 
+- Ensure that the variable IDs of the input parameters from the BPMN model are exactly the same as the input expressions from the Decision Table, e.g. see the Order Volume in the image below. 
 
 <!-- [![](https://digibp.github.io/images/wiki/DMN/BP_DMN_ResultVariable.png)](https://digibp.github.io/images/wiki/DMN/BP_DMN_Input_Parameters.png) -->
 
 <img src="https://digibp.github.io/images/wiki/DMN/BP_DMN_Input_Parameters.png" alt="" width=1000>
 
-Configure the Output Parameters as shown below:
+Explanation about "Input Parameters" in the Business Rule Task:
+Given the limitation of the data type declaration in the BPMN Diagram, a variable can't hold a decimal value. To overcome this issue, we transform the data type "String" into a "Double" one by using the JavaScript method "Number". This is consistent with the data type of input parameter Order Volume from the Decision Table, which is also double. Hence, the input parameter to add to our Business Rule Task is "orderVolume" (same name as the input expression from the Decision Table) and the script looks as follows:
+```
+Number(pizzaPrice)
+```
 
-<!-- [![](https://digibp.github.io/images/wiki/DMN/BP_DMN_ResultVariable.png)](https://digibp.github.io/images/wiki/DMN/BP_DMN_Output_Parameters.png) -->
+Explanation about "Output Parameters" in the Business Rule Task:
+The results from the DMN model will be mapped to the Result Variable "scoringResult" according to the selected mapper: singleResult (Map<String, Object). Then one should extract the values from the Result Variable "scoringResult" and assign them to the corresponding process variables. This is important for the selection of one of the three outgoing sequence flows (green, orange or red) after the gateway. For this, two new Output parameters "scoring" and "explanation" are declared in the Business Rule Task "Score payment" with the below expressions respectively: 
 
-<img src="https://digibp.github.io/images/wiki/DMN/BP_DMN_Output_Parameters.png" alt="" width=1000>
+```
+${scoringResult.scoring}  
+${scoringResult.explanation}
+```
+2. Compare your solution with the possible solution, which you find at: https://moodle.fhnw.ch/mod/resource/view.php?id=1595300
 
 ### b. Deployment
-1. Deploy DMN Decision Model in the Classroom Instance. Deployment URL: https://digibp.herokuapp.com/engine-rest
-2. Deploy Business Process Model in the Classroom Instance using your tenant Id. Deployment URL: https://digibp.herokuapp.com/engine-rest
+1. Deploy DMN Decision Model in the DigiBP Classroom Instance. Deployment URL: https://digibp.herokuapp.com/engine-rest
+2. Deploy Business Process Model in the DigiBP Classroom Instance using your tenant Id. Deployment URL: https://digibp.herokuapp.com/engine-rest
 3. Run the process. Link: digibp.herokuapp.com
