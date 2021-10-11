@@ -18,7 +18,10 @@ Tasks:
 1. Open the Camunda modeler and create new file, DMN Diagram (Camunda Platform)
 2. Create a Decision "Payment Scoring" (DRD level) and select "Decision Table" from it. 
 3. Click on the top-left blue square of the Decision to enter in the editing mode for the Decision Table.
-4. Fill in the Decision Tables with Hit Policy "Unique", input and output variables, and the set of rules. E.g. add rules like: IF "Payment Method" is "Invoice" AND "Entity Type" is "Legal" AND "Order Volume" is between 300 and 1200, THEN "Scoring" = "Orange" and Explanation = "We need to run a credit check"
+4. Fill in the Decision Tables with Hit Policy "Unique", input and output variables, and the set of rules. E.g. add rules like the following one: 
+```
+IF "Payment Method" is "Invoice" AND "Entity Type" is "Legal" AND "Order Volume" is between 300 and 1200, THEN "Scoring" = "Orange" and Explanation = "We need to run a credit check"
+```
 Input variables: 
 ```
 Payment Method: String {Invoice, Cash, Credit Card, Twint, Pre-payment}
