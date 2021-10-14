@@ -33,7 +33,8 @@ In this usecase we model a simple process that will display the menu of Mario's 
 ## 1.1 Create the "Get Pizza Menu Process Model"
 Open the Camunda Modeller and create the process model as follows:
 
-[![](https://digibp.github.io\images\wiki\hands-on-service-integration-integromat\GetPizzaMenuProcessModel.png)](https://digibp.github.io\images\wiki\hands-on-service-integration-integromat\GetPizzaMenuProcessModel.png)
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/GetPizzaMenuProcessModel.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/GetPizzaMenuProcessModel.png)
+
 
 
 > **_HINT:_** We are modeling an executable process, so our process should have a specific ID. When the process is deployed, we can quickly identify the process on Task List based on this ID. Click on the canvas (outside your modeled process) and change the ID on **Properties Panel** tab **General**.
@@ -42,7 +43,8 @@ Open the Camunda Modeller and create the process model as follows:
 
 ## Step 1: Get Menu
 Select "Get Menu" service task and choose implementation "External" from the **General** tab. Set a **topic name**. 
-[![](https://digibp.github.io\images\wiki\hands-on-service-integration-integromat\GetPizzaMenuGetMenuExternal.png)](https://digibp.github.io\images\wiki\hands-on-service-integration-integromat\GetPizzaMenuGetMenuExternal.png)
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/GetPizzaMenuGetMenuExternal.png)](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/GetPizzaMenuGetMenuExternal.png)
+
 
 > **_HINT:_** Topic name does not have spaces in it. Topic is needed for the communication between the process engine and the external task worker. As part of the confugiration of the external worker (which we are going to build later in this tutorial) Topic will be used to communicate the process engine which type of work it can perform.
   
@@ -50,7 +52,7 @@ Select "Get Menu" service task and choose implementation "External" from the **G
 Select "Show Menu" user task and click on tab **Fields** located on Properties Panel. Add a new form field by clicking on the plus sign, right from  **Form Fields**. Name the form field `pizzaList`. 
 <br>This form field will be populated with the available pizza from the Menu once the process runs.
 
-[![](https://digibp.github.io\images\wiki\hands-on-service-integration-integromat\GetPizzaMenuShowMenuFormFields.png)](https://digibp.github.io\images\wiki\hands-on-service-integration-integromat\GetPizzaMenuShowMenuFormFields.png)
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/GetPizzaMenuShowMenuFormFields.png)](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/GetPizzaMenuShowMenuFormFields.png)
 
   
 ## Step 3: Deployment
