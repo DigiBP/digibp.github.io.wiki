@@ -71,7 +71,7 @@ Before starting with the external task worker, we need to create our "database" 
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/Datastructure.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/Datastructure.png)
 
 ## 1.3 Create an external task worker in Integromat
-We will be creating an external service worker that will poll* all requests sent to a certain topic. For this reason, the external service worker needs to be configured by defining a topic. We will then use the Camunda REST API to retrieve the open external tasks subscribed to this topic. The following picture explains how the interaction between a process model and an external service worker takes place. For more details, you can visit [this page](https://camunda.com/best-practices/invoking-services-from-the-process/#_understanding_and_using_strong_external_tasks_strong). 
+We will be creating an external task worker that will poll* all requests sent to a certain topic. For this reason, the external service worker needs to be configured by defining a topic. We will then use the Camunda REST API to retrieve the open external tasks subscribed to this topic. The following picture explains how the interaction between a process model and an external service worker takes place. For more details, you can visit [this page](https://camunda.com/best-practices/invoking-services-from-the-process/#_understanding_and_using_strong_external_tasks_strong). 
 
 \* Pooling means that the worked will ask periodically the process engine if there are any units of work waiting for processing.
 
@@ -166,7 +166,7 @@ Next, add a new module by searching Tools and selecting the **Text Aggregator**.
 ## Step 6: Add Tools Set Variable
 Add a new module by searching again for Tools and selecting **Set variable**. In the step before we created a comma separated list of all the pizza names and now we create a variable to store this list. 
 
-[![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/IntegromatCreateNewScenarioToolsSetVariable.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/IntegromatCreateNewScenarioToolsSetVariable.png) -->
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/IntegromatCreateNewScenarioToolsSetVariable.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/IntegromatCreateNewScenarioToolsSetVariable.png) 
 
 
 
@@ -226,4 +226,142 @@ Run your scenario (by clicking on **Run once**) and go back to Camunda Heroku cl
 If not, don't worry, go back to the beginning of this tutorial and try it again (start from scratch).
 
 
-## 2. Add Pizza Menu Service
+## 2. Add Pizza Service
+In the previous tutorial we get e list with the vailable pizzas, but now Marios Pizzeria expand and the list of available pizzas need to be extended.
+
+In this Tutorial we are going to learn how to add a new pizza to the existing database (in our case Google sheets).
+
+## 2.1 Create the "Add Pizza Process Model"
+Open the Camunda Modeller and create the process model as follows:
+
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/Add_Pizza_Model.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/Add_Pizza_Model.png)
+
+> **_HINT:_** Use your process model created in the previous tutorial, add a new service task **Add Pizza** and save the process under a new name. Don't forgett to change the process id (eg. Add_Pizza_YourName).
+
+The configuration of the service task **Get Menu** and user task **Show Menu** remain the same. In this process we use knowledge acquired in the previous tutorial and additionally learn how new data can be stored in a database. 
+
+## Step 1: Add Form Field to Start Event
+We want to get a form field to add a new pizza as soon we start our process. For this reason, we need to add a form field directly to the start event. 
+
+Select the **Start Event** and create a new form filed `name`:
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/AddPizzaProcessModelStartEventForm.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizzaProcessModelStartEventForm.png)
+
+
+## Step 2: Add Pizza
+The procedure is the same as we did to get the pizza list. Select "Get Menu" service task and choose implementation "External" from the **General** tab. Set a **topic name**. 
+
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/AddPizzaProcessModelServiceTaskAddPizza.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizzaProcessModelServiceTaskAddPizza.png)
+
+
+## Step 3: Deployment
+Now we are ready to deploy the process. For that, we are going to use the FHNW DigiBP classroom instantiation. For now, we are not going to run the process. We still have some work to do 😉.
+- Enter deployment name and your Tenant ID.
+- Enter the deployment endpoint (copy&paste): `https://digibp.herokuapp.com/engine-rest`
+- Go to the DigiBP classroom instantiation welcome and landing page: https://digibp.herokuapp.com
+
+
+## 2.3 Create an external task worker in Integromat
+
+We will be creating an external task worker that will poll all requests sent to a certain topic. For this reason, the external service worker needs to be configured by defining a topic.
+
+## Step 1: Create New Scenario "Add Pizza"
+Open Integromat and create a new scenario as we did before for "Get Pizza" tutorial.
+
+> **_HINT:_** Integromat offers the possability to `Clone`an existing scenario. If you want to try Integromat out without jeopardizing your existing scenario, is this function beneficial. 
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/IntegromatCloneScenario.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/IntegromatCloneScenario.png)
+
+## Step 2: Add HTTP Module and Configure it
+The URL is our class room instance on Heroku extended with the REST API `/external-task/fetchAndLock`<br>
+- Enter the URL (copy&paste): `https://digibp.herokuapp.com/engine-rest/external-task/fetchAndLock`
+- Select Methode **POST**
+- Body type **Raw**
+- Content type **JSON (application/json)
+- Tick **Parse response**
+
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/IntegromatCreateNewScenarioHTTPMakeARequestConfig1.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/IntegromatCreateNewScenarioHTTPMakeARequestConfig1.png)
+
+
+Now we have to define the **Request content**, also the body (Please copy&paste).<br>
+This is done based on Camunda REST API documentation for external task. For a detailed definition of the properties used in the body, please have a look [here](https://docs.camunda.org/manual/latest/reference/rest/external-task/fetch/).
+
+```JSON
+{
+  "workerId":"IntegromatWorker",
+  "maxTasks":1,
+  "asyncResponseTimeout":29000,
+  "topics":[
+    {
+      "topicName":"addPizza",
+      "lockDuration":20000,
+      "tenantId":"as21"
+    }
+  ]
+}
+```
+> **_HINT:_** Don't forget to change the tenantId! User you own tenantId.<br> The propertie **topicName** (in our case getPizza) must be the same as you defined in Camunde modeler for the Get Menu service task. If you used a different name to define the Topic in Camunda modeler, please change it accordingly. 
+
+Now press OK in the lower right corner to save your settings. If you do not press OK (which is generally true for all modules you need to configure in Integromat), all the settings you made will disappear.
+
+
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/AddPizzaIntegromatHTTPMakeRequest.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizzaIntegromatHTTPMakeRequest.png)
+
+## Step 3: Start the Add Pizza Process
+To be able to add the new pizza name to our database (in our case it would be Google Sheets), we need to run our process in order to provide content of the defined variable `name` to our Integromat scenario. 
+
+- Go to [Camunda Heroku class instance](https://digibp.herokuapp.com/)
+- Login with your tenant
+- Select Tasklist
+- Start process by selecting your own process (if you changed the name of the process, you will have no issue to find it 😉).
+- Form field will appear where you have to put one pizza name (you can choose what ever you want, even Hawaii 😂).
+- Go back to Integromat and start only the first module of your scenario:
+    - Click with the right mouse on the first module **Make a request" and select **Run this module only**:
+    - Afterwords you will get all the properties, including the variabel `name`, which we defined in Camunda Modeler. See here:
+    [![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/AddPizzaIntegromatHTTPMakeRequestVariableName.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizzaIntegromatHTTPMakeRequestVariableName.png)
+
+## Step 4: Add Google Sheets and Action "Add a Row"
+Click to add a new module (+ symbol):
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/IntegromatAddNewModule.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/IntegromatAddNewModule.png)
+
+As there are many modules, search for and select **Google Sheets**. As we want to add new content to our Google sheet, choose the action **Add a Row**.
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/AddPizzaIntegromatGoogleSheetsAddARow.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizzaIntegromatGoogleSheetsAddARow.png)
+
+
+Add a new connection `add-pizza` and connect to Google Sheets by allowing access to Integromat. Choose spreadsheet PizzaMenu and Sheet1 (or in this case Sheet1 was renamed to Pizza). In the values, choose the `value` from the variable **name** as determined by the HTTP module as a result of the successful POST request. When adding new pizza name to the Google sheet, the next free row will be selected automatically and the value will be stored there. 
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/AddPizzaIntegromatGoogleSheetsAddARowConfig.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizzaIntegromatGoogleSheetsAddARowConfig.png)
+
+## Step 5: Add HTTP Make a request Module
+Our external task worker need to send an POST request back to confirm, that the task is done. The last module is going to be again HTTP Make a request.
+
+- Enter the URL: `https://digibp.herokuapp.com/engine-rest/external-task/{id}/complete`
+  - The **{id}** need to be adjusted. Delete **{id}** from the URL and select the ID from the list which apears on the left side. 
+- Select Methode **POST**
+- Select Body type **Raw**
+- Select Content type **JSON (application/json)**
+- Tick the box **Parse response**
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/IntegromatCreateNewScenarioHTTPMakeARequestEND1.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/IntegromatCreateNewScenarioHTTPMakeARequestEND1.png)
+
+
+Almost done! The last task is to configure the **Request content**. As we are not sending any variable back to the process, our request body looks almost empty. We just mention the worker Id.
+Copy and paste following content:
+
+```JSON
+{
+  "workerId":"IntegromatWorker",
+}
+```
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/AddPizzaIntegromatHTTPMakeRequestEND.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizzaIntegromatHTTPMakeRequestEND.png)
+
+
+At the end, your add pizza Integromat scenario should look like this:
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/AddPizzaIntegromatFullScenario.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizzaIntegromatFullScenario.png)
+
+## Step 6: Run the Scenario Get Pizza
+If we run our process at this stage, the token is going to move forward to the next task "Get Menu". See picture:
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/AddPizzaProcessExecution1.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizzaProcessExecution1.png)
+
+In order to execute the whole process we need to start the scenraio we created before. Go to your get pizza menu Integromat scenario and run it once. 
+The toke is going to move to the next task `Show Menu`and a new user task will appear on your Camunda Tasklist containing the new added pizza name.
+
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/AddPizzaShowMenu.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizzaShowMenu.png)
+
+
