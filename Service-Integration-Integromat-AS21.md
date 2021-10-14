@@ -18,7 +18,19 @@
     - [Step 5: Add Tools Text Aggregator](#step-5-add-tools-text-aggregator)
     - [Step 6: Add Tools Set Variable](#step-6-add-sools-set-variable)
     - [Step 7: Add HTTP Make a request](#step-7-add-http-make-a-request)
-- [2. Add Pizza Menu Service](#2-add-pizza-menu-service)
+- [2. Add Pizza Service](#2-add-pizza-service)
+  - [2.1 Create the "Add Pizza Process Model"](#21-create-the-add-pizza-process-model)
+    - [Step 1: Add Form Field to Start Event](#step-1-add-form-field-to-start-event)
+    - [Step 2: Add Pizza](#step-2-add-pizza)
+    - [Step 3: Deployment](#step-3-deployment-1)
+  - [2.2 Create an external task worker in Integromat](#22-create-an-external-task-worker-in-integromat)
+    - [Step 1: Create New Scenario "Add Pizza"](#step-1-create-new-scenario-add-pizza)
+    - [Step 2: Add HTTP Module and Configure it](#step-2-add-http-module-and-configure-it)
+    - [Step 3: Start the Add Pizza Process](#step-3-start-the-add-pizza-process)
+    - [Step 4: Add Google Sheets and Action "Add a Row"](#step-4-add-google-sheets-and-action-add-a-row)
+    - [Step 5: Add HTTP Make a request Module](#step-5-add-http-make-a-request-module)
+    - [Step 6: Run the Scenario Get Pizza](#step-6-run-the-scenario-get-pizza)
+  
 
 
 
@@ -260,7 +272,7 @@ Now we are ready to deploy the process. For that, we are going to use the FHNW D
 - Go to the DigiBP classroom instantiation welcome and landing page: https://digibp.herokuapp.com
 
 
-## 2.3 Create an external task worker in Integromat
+## 2.2 Create an external task worker in Integromat
 
 We will be creating an external task worker that will poll all requests sent to a certain topic. For this reason, the external service worker needs to be configured by defining a topic.
 
@@ -320,9 +332,11 @@ To be able to add the new pizza name to our database (in our case it would be Go
 
 ## Step 4: Add Google Sheets and Action "Add a Row"
 Click to add a new module (+ symbol):
+
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/IntegromatAddNewModule.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/IntegromatAddNewModule.png)
 
 As there are many modules, search for and select **Google Sheets**. As we want to add new content to our Google sheet, choose the action **Add a Row**.
+
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/AddPizzaIntegromatGoogleSheetsAddARow.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizzaIntegromatGoogleSheetsAddARow.png)
 
 
@@ -364,4 +378,6 @@ The toke is going to move to the next task `Show Menu`and a new user task will a
 
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/AddPizzaShowMenu.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizzaShowMenu.png)
 
+Now we are done! Congratulation!
 
+If your process or Integromat scenario does not work, don't worry, go back to the beginning of this tutorial and try it again (start from scratch).
