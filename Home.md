@@ -7,6 +7,7 @@ This is the Wiki space containing tutorials, FAQs and instructions for the FHNW 
 * [Using Github and VS Code](VS-Integration-with-GitHub-AS21)
 * [Hands-on Workflow](Hands-On-Workflow)
 * [Hands-on Decision Modelling and Automation](Decision-Modelling-and-Automation)
+* [Hands-on Service Integration Integromat](Service-Integration-Integromat-AS21)
 
 <!--
 * [Installations](Installations-SS21)
