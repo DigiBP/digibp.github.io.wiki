@@ -76,10 +76,10 @@ Select "Show Menu" user task and click on tab **Fields** located on Properties P
 
   
 ## Step 3: Deployment
-Now we are ready to deploy the process. For that, we are going to use the FHNW DigiBP classroom instantiation. For now, we are not going to run the process. We still have some work to do 😉.
+Now we are ready to deploy the process. For that, we are going to use the DigiBP classroom instance. For now, we are not going to run the process. We still have some work to do 😉.
 - Enter deployment name and your Tenant ID.
 - Enter the deployment endpoint (copy&paste): `https://digibp.herokuapp.com/engine-rest`
-- Go to the DigiBP classroom instantiation welcome and landing page: https://digibp.herokuapp.com
+- Go to the DigiBP classroom instance welcome and landing page: https://digibp.herokuapp.com
 
 ## 1.2 Data Structure/Database "Pizza Menu"
 Before starting with the external task worker, we need to create our "database" to store the names of pizzas available in Mario's pizzeria. Please create a new Google sheet **Pizza Menu** and create a very simple data structure with just one column "Name" and add data as shown in the figure below.
@@ -118,7 +118,7 @@ The first service we need is HTTP. Search for HTTP, click on the HTTP icon and t
 
 ## Step 3: Configure HTTP Make a request
 We perform a REST API call in order to check if some units of work (identified by Topic name) is waiting for the worker. 
-The worker will fetch the tasks and lock the tasks for a certain duration to prevent that one task is being fetched by multiple workers at the same time. To be able to fetch and lock a task, we need to define the URL. The URL is our classroom instance on Heroku extended with the REST API endpoint `/external-task/fetchAndLock`<br>
+The worker will fetch the tasks and lock the tasks for a certain duration to prevent that one task is being fetched by multiple workers at the same time. To be able to fetch and lock a task, we need to define the URL. The URL is our DigiBP classroom instance on Heroku extended with the REST API endpoint `/external-task/fetchAndLock`<br>
 - Enter the URL (copy&paste): `https://digibp.herokuapp.com/engine-rest/external-task/fetchAndLock`
 - Select Method **POST**
 - Body type **Raw**
@@ -189,8 +189,8 @@ Add a new module by searching again for Tools and selecting **Set variable**. In
 Finally, add the last module for the response. Add a new module by searching for HTTP and selecting **Make a request**.
 This module is going to send the pizza list back to our running process. Before we configure our last module, we need to run our scenario as an "unfinished" scenario. Don't forget to save your scenario - you will get an error message, press **Save anyway**!
 
-To complete the external task we need to know the ID of this specific external task. If you had a look on the Camunda documentation for [fetch and lock external tasks](https://docs.camunda.org/manual/latest/reference/rest/external-task/fetch/), our first module HTTP Make a request is going to receive this ID. We would like to reuse this ID in order to send the response back. Now, we have to run our process on [Camunda Heroku class instance](https://digibp.herokuapp.com/) and we have to execute our scenario in Integromat (even if its not finished yet).
-- Go to [Camunda Heroku class instance](https://digibp.herokuapp.com/)
+To complete the external task we need to know the ID of this specific external task. If you had a look on the Camunda documentation for [fetch and lock external tasks](https://docs.camunda.org/manual/latest/reference/rest/external-task/fetch/), our first module HTTP Make a request is going to receive this ID. We would like to reuse this ID in order to send the response back. Now, we have to run our process on [DigiBP classroom instance](https://digibp.herokuapp.com/) and we have to execute our scenario in Integromat (even if its not finished yet).
+- Go to [DigiBP classroom instance](https://digibp.herokuapp.com/)
 - Login with your userid
 - Select Tasklist
 - Start process by selecting your own process (if you changed the name of the process, you will have no issue to find it 😉).
@@ -202,7 +202,7 @@ To complete the external task we need to know the ID of this specific external t
 
 > **_HINT:_** If one of the modules in your Integromat scenario received data - indicated by the number in the upper right corner of the module (see picture above) - you can have a look on the input as well the output of this specific module when you click on this number (in the picture above is 1).
 
-Now is the time to configure our last module. Click on the last Module in your scenario HTTP **Make a request**. As we need to complete the external task, we need to send a request to the REST API endpoint **/external-task/{id}/complete**. For more information, have a look on [Camunda dokumentation](https://docs.camunda.org/manual/latest/reference/rest/external-task/post-complete/).
+Now is the time to configure our last module. Click on the last Module in your scenario HTTP **Make a request**. As we need to complete the external task, we need to send a request to the REST API endpoint **/external-task/{id}/complete**. For more information, have a look on [Camunda documentation](https://docs.camunda.org/manual/latest/reference/rest/external-task/post-complete/).
 - Enter the URL: `https://digibp.herokuapp.com/engine-rest/external-task/{id}/complete`
   - The **{id}** needs to be adjusted. Delete **{id}** from the URL and select the ID from the list which apears on the left side. 
 - Select Method **POST**
@@ -234,14 +234,14 @@ As the property **{{4.pizzaMenuList}}** need to be connected to the variable we 
 
 Now we are done! Congratulations!
 
-Run your scenario (by clicking on **Run once**) and go back to Camunda Heroku class instance and hopefully, you will see your pizza list.
+Run your scenario (by clicking on **Run once**) and go back to DigiBP classroom instance and hopefully, you will see your pizza list.
 
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/GetPizzaMenuCamundaFormFieldWithPizzas.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/GetPizzaMenuCamundaFormFieldWithPizzas.png)
 
 If not, don't worry, go back to the beginning of this tutorial and try it again (start from scratch).
 
 ### Step 8: Scheduling your scenario
-Oops, still one more task is remaining :wink:!
+Oops, still one more task is remaining 😉!
 
 In the previous step, you executed your scenario by clicking on the **Run once** option. As you can imagine, it can be very cumbersome to click this option every time you would like to run your process and get a response from your custom Get Pizza service. To avoid this, you can schedule your scenario by moving the **SCHEDULING** slider (bottom left) to ON. You can view the Schedule Settings by clicking the watch symbol (:clock4:) next to the slider. Here you will see that this scenario can be executed only every 15 minutes, and not before that. What if you would like to execute the scenario as soon as the process asks for a response? For that, you can use the following workaround!
 
@@ -251,11 +251,11 @@ Remember that your scenario is currently polling the workflow engine every 15 mi
 
 - Search for "webhook" by clicking on the + symbol at the bottom. Choose the Custom Webhook module and connect it to the HTTP request fetch and lock module such that the Custom Webhook is the first module in your scenario.
 
-[![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/Create_New_Scenario4.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/Create_New_Webhook.png)
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/Create_New_Webhook.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/Create_New_Webhook.png)
 
-- Now your scenario should like like in the below image.
+- Now your scenario should look as shown in the below image.
 
-[![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/Create_New_Scenario4.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/Webhook_Notify_Get.PNG)
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/Webhook_Notify_Get.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/Webhook_Notify_Get.PNG)
 
 - Next, click on the Add button on the webhook, enter the webhook name "get-pizza-menu" as shown in the image and click Save.
 
@@ -273,15 +273,15 @@ After adding a webhook to your scenario, you need to make some changes to your p
 - Open the process that you modeled earlier and click on the sequence flow between the start event and the Get Menu service task.
 - Next, add a new execution listener by clicking on the Listener tab in the Properties Panel. 
 
-[![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/Webhook_Endpoint.png)](https://digibp.github.io/images/wiki/Notify1.PNG)
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/Notify1.PNG)](https://digibp.github.io/images/wiki/Notify1.PNG)
 
 - The Event Type should be "take". Enter the expression `${notify}` (copy&paste) into Expression textbox.
 - Scroll down and add a new Field Injection, enter the name `URL` (copy&paste) into the Name textbox. The type should be String.
 - Finally, enter the unique url of your webhook that you added in Integromat in the Value textbox.
 
-[![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/Webhook_Endpoint.png)](https://digibp.github.io/images/wiki/Notify2.PNG)
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/Notify2.PNG)](https://digibp.github.io/images/wiki/Notify2.PNG)
 
-- You know what you need to do next :smiley: - you will have to re-deploy your model! From the classroom instance, start your process again and hopefully you will get the list of pizzas right away!
+- You know what you need to do next 😉 - you will have to re-deploy your model! From the DigiBP classroom instance, start your process again and hopefully you will get the list of pizzas right away!
 
 ## 2. Add Pizza Service
 In the previous tutorial we got a list with the available pizzas, but now Mario's Pizzeria has expanded and the list of available pizzas needs to be extended.
@@ -311,10 +311,10 @@ The procedure is the same as we did to get the pizza list. Select "Add Menu" ser
 
 
 ## Step 3: Deployment
-Now we are ready to deploy the process. For that, we are going to use the FHNW DigiBP classroom instantiation. For now, we are not going to run the process. We still have some work to do 😉.
+Now we are ready to deploy the process. For that, we are going to use the DigiBP classroom instance. For now, we are not going to run the process. We still have some work to do 😉.
 - Enter deployment name and your Tenant ID.
 - Enter the deployment endpoint (copy&paste): `https://digibp.herokuapp.com/engine-rest`
-- Go to the DigiBP classroom instantiation welcome and landing page: https://digibp.herokuapp.com
+- Go to the DigiBP classroom instance welcome and landing page: https://digibp.herokuapp.com
 
 
 ## 2.2 Create an external task worker in Integromat
@@ -365,7 +365,7 @@ Now press OK in the lower right corner to save your settings. If you do not pres
 ## Step 3: Start the Add Pizza Process
 To be able to add the new pizza name to our database (in our case it would be Google Sheets), we need to run our process in order to provide content of the defined variable `name` to our Integromat scenario. 
 
-- Go to [Camunda Heroku class instance](https://digibp.herokuapp.com/)
+- Go to [Camunda Heroku classrrom instance](https://digibp.herokuapp.com/)
 - Login with your tenant
 - Select Tasklist
 - Start process by selecting your own process (if you changed the name of the process, you will have no issue to find it 😉).
@@ -434,7 +434,7 @@ Once done, your scenario should look like this:
 
 - Now your scenario should like like in the below image.
 
-[![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/Create_New_Scenario4.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/Webhook_Notify_Add.PNG)
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/Webhook_Notify_Add.PNG)](https://digibp.github.io/images/wiki/hands-on-service-integration/Webhook_Notify_Add.PNG)
 
 ## References
 - https://docs.camunda.org/manual/latest/user-guide/process-engine/external-tasks/
