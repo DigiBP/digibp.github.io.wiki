@@ -14,6 +14,8 @@ This page contains the recommended tutorials in preparation for the DigiBP class
 
     - https://camunda.com/learn/videos/
 
+    - https://docs.camunda.org/manual/latest/reference/rest/
+
 * Visual Studio Code
     - Getting started Visual Studio Code - https://code.visualstudio.com/docs/introvideos/basics
     - [Visual Studio Code integration with GitHub](VS-Integration-with-GitHub-SS21)
