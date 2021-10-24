@@ -119,7 +119,7 @@ The worker will fetch the tasks and lock the tasks to prevent that one task is b
 - Enter the URL (copy&paste): `https://digibp.herokuapp.com/engine-rest/external-task/fetchAndLock`
 - Select Methode **POST**
 - Body type **Raw**
-- Content type **JSON (application/json)
+- Content type **JSON (application/json)**
 - Tick **Parse response**
 
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/IntegromatCreateNewScenarioHTTPMakeARequestConfig1.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/IntegromatCreateNewScenarioHTTPMakeARequestConfig1.png)
@@ -192,7 +192,7 @@ To complete the external task we need to know the ID of this specific external t
 - Select Tasklist
 - Start process by selecting your own process (if you changed the name of the process, you will have no issue to find it 😉).
 - Go back to Integromat and start only the first module of your scenario:
-    - Click with the right mouse on the first module **Make a request" and select **Run this module only**:
+    - Click with the right mouse on the first module **Make a request** and select **Run this module only**:
     [![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/IntegromatCreateNewScenarioRunThisModuleOnly.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/IntegromatCreateNewScenarioRunThisModuleOnly.png)
     - Afterwords you will get all the properties, including the **ID**, which we need for the configuration of the last module.
 
