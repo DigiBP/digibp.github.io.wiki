@@ -139,14 +139,14 @@ This is done based on Camunda REST API documentation for external task. For a de
   "asyncResponseTimeout":29000,
   "topics":[
     {
-      "topicName":"getPizza",
+      "topicName":"getPizza<yourTenantId>",
       "lockDuration":20000,
-      "tenantId":"<your tenant id>"
+      "tenantId":"<yourTenantId>"
     }
   ]
 }
 ```
-> **_HINT:_** Don't forget to change the tenantId! User you own tenantId within the quotes.<br> The property **topicName** (in our case getPizza) must be the same as you defined in Camunda modeler for the Get Menu service task. If you used a different name to define the topic in Camunda modeler, please change it accordingly. 
+> **_HINT:_** Don't forget to change the tenantId! User you own tenantId within the quotes.<br> The property **topicName** (in our case getPizza<yourTenantId>) must be the same as you defined in Camunda modeler for the Get Menu service task. If you used a different name to define the topic in Camunda modeler, please change it accordingly. 
 
 Now press OK in the lower right corner to save your settings. If you do not press OK (which is generally true for all modules you need to configure in Integromat), all the settings you made will disappear.
 
@@ -247,7 +247,7 @@ In the previous step, you executed your scenario by clicking on the **Run once**
 
 #### a. Add a webhook to the scenario
 
-Remember that your scenario is currently polling the workflow engine every 15 minutes to check if there is any task waiting for the topic getPizza. To change this behavior, you can add a webhook *before* the HTTP request fetch and lock module (the first module in your current scenario).
+Remember that your scenario is currently polling the workflow engine every 15 minutes to check if there is any task waiting for the topic getPizza<yourTenantId>. To change this behavior, you can add a webhook *before* the HTTP request fetch and lock module (the first module in your current scenario).
 
 - Search for "webhook" by clicking on the + symbol at the bottom. Choose the Custom Webhook module and connect it to the HTTP request fetch and lock module such that the Custom Webhook is the first module in your scenario.
 
@@ -319,7 +319,7 @@ Now we are ready to deploy the process. For that, we are going to use the DigiBP
 
 ## 2.2 Create an external task worker in Integromat
 
-We will be creating an external task worker that will poll all requests sent to a new topic - addPizza.
+We will be creating an external task worker that will poll all requests sent to a new topic - addPizza<yourTenantId>.
 
 ## Step 1: Create New Scenario "Add Pizza"
 Open Integromat and create a new scenario as we did before for "Get Pizza" tutorial.
@@ -348,14 +348,14 @@ This is done based on Camunda REST API documentation for external task. For a de
   "asyncResponseTimeout":29000,
   "topics":[
     {
-      "topicName":"addPizza",
+      "topicName":"addPizza<yourTenantId>",
       "lockDuration":20000,
-      "tenantId":"<your tenant id>"
+      "tenantId":"<yourTenantId>"
     }
   ]
 }
 ```
-> **_HINT:_** Don't forget to change the tenantId! User you own tenantId.<br> The property **topicName** (in our case addPizza) must be the same as you defined in Camunda modeler for the Add Menu service task. If you used a different name to define the Topic in Camunda modeler, please change it accordingly. 
+> **_HINT:_** Don't forget to change the tenantId! User you own tenantId.<br> The property **topicName** (in our case addPizza<yourTenantId>) must be the same as you defined in Camunda modeler for the Add Menu service task. If you used a different name to define the Topic in Camunda modeler, please change it accordingly. 
 
 Now press OK in the lower right corner to save your settings. If you do not press OK (which is generally true for all modules you need to configure in Integromat), all the settings you made will disappear.
 
