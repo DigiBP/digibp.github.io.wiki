@@ -266,7 +266,7 @@ The next step is to add the webhook (url) to the intent. Go to Fulfillment secti
 
 [![](https://digibp.github.io/images/wiki/hands-on-dialogflow/Fulfillment_webhook.png)](https://digibp.github.io/images/wiki/hands-on-dialogflow/Fulfillment_webhook.png)
 
-In the ongoing example, a webhook url for an Integromat scenario has been used. The scenario saves the pizza order to a Google sheet. You can use the following url: `https://hook.integromat.com/u9xw3vpxx2k9ulxx7gdldyn1qp2miqkd` or create your own scenario as shown below and use it as a webhook. 
+In the ongoing example, a webhook url for an Integromat scenario has been used. The scenario saves the pizza order to a Google sheet. You can use the following url: `https://hook.integromat.com/hg8ua2haxapb02t1o8fs9art40sjbt7s` or create your own scenario as shown below and use it as a webhook. 
 
 **Important**: if you create your own scenario, don't forget to start the scenario in the Integromat, then order pizza in Dialoflow (i.e. answer all required questions until you get the final response "Perfect! You will ...") and then parameters will be visible in the Intregromat. 
 
