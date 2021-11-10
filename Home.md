@@ -8,6 +8,7 @@ This is the Wiki space containing tutorials, FAQs and instructions for the FHNW 
 * [Hands-on Workflow](Hands-On-Workflow)
 * [Hands-on Decision Modelling and Automation](Decision-Modelling-and-Automation)
 * [Hands-on Service Integration Integromat](Service-Integration-Integromat-AS21)
+* [Hands-on Conversational AI with DialogFlow](Conversational-AI-with-DialogFlow-AS21)
 
 <!--
 * [Installations](Installations-SS21)
