@@ -1,3 +1,14 @@
+#### DigiBP AS21 Contents:
+
+* [Installations](Installations-AS21)
+* [Tutorials](Tutorials-AS21)
+* [Using Github and VS Code](VS-Integration-with-GitHub-AS21)
+* [Hands-on Workflow](Hands-On-Workflow)
+* [Hands-on Decision Modelling and Automation](Decision-Modelling-and-Automation)
+* [Hands-on Service Integration Integromat](Service-Integration-Integromat-AS21)
+* [Hands-on Conversational AI with DialogFlow](Conversational-AI-with-DialogFlow-AS21)
+* [Process Minig](Process-Mining-AS21)
+
 #### DigiBP SS21 Contents:
 
 * [Installations](Installations-SS21)

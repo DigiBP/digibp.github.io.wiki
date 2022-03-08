@@ -1,5 +1,12 @@
 This is the Wiki space containing tutorials, FAQs and instructions for the FHNW module **Digitalisation of Business Processes** of the Master of Science in Business Information Systems.
 
+#### DigiBP SS22
+
+* [Installations](Installations-SS22)
+* [Tutorials](Tutorials-SS22)
+* [Hands-on Workflow](Hands-On-Workflow)
+
+<!--
 #### DigiBP AS21 Contents:
 
 * [Installations](Installations-AS21)
@@ -9,7 +16,8 @@ This is the Wiki space containing tutorials, FAQs and instructions for the FHNW 
 * [Hands-on Decision Modelling and Automation](Decision-Modelling-and-Automation)
 * [Hands-on Service Integration Integromat](Service-Integration-Integromat-AS21)
 * [Hands-on Conversational AI with DialogFlow](Conversational-AI-with-DialogFlow-AS21)
-* [Process Minig](Process-Mining-AS21)
+* [Process Mining](Process-Mining-AS21)
+-->
 <!--
 * [Installations](Installations-SS21)
 * [Tutorials](Tutorials-SS21)
@@ -23,4 +31,4 @@ This is the Wiki space containing tutorials, FAQs and instructions for the FHNW 
 
 -->
 
-#### [Archived Contents (DigiBP SS18, SS19, AS19, SS20, AS20, SS21)](Archived-Contents)
+#### [Archived Contents (DigiBP SS18, SS19, AS19, SS20, AS20, SS21, AS21)](Archived-Contents)
