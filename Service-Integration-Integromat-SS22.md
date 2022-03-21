@@ -37,7 +37,7 @@
 
 ## Pre-requisites - Integromat and Google account
 
-* Please [register to Integromat and create a Google account](Installations-AS21) before running this tutorial.
+* Please [register to Integromat and create a Google account](Installations-SS22) before running this tutorial.
 
 ## Service Integration using External Task Worker
 
