@@ -5,6 +5,7 @@ This is the Wiki space containing tutorials, FAQs and instructions for the FHNW 
 * [Installations](Installations-SS22)
 * [Tutorials](Tutorials-SS22)
 * [Hands-on Workflow](Hands-On-Workflow)
+* [Using Github and VS Code](VS-Integration-with-GitHub-SS22)
 * [Hands-on Service Integration Integromat](Service-Integration-Integromat-SS22)
 
 <!--
