@@ -405,7 +405,7 @@ Copy and paste following content:
 
 ```JSON
 {
-  "workerId":"IntegromatWorker",
+  "workerId":"IntegromatWorker"
 }
 ```
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/AddPizzaIntegromatHTTPMakeRequestEND.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizzaIntegromatHTTPMakeRequestEND.png)
