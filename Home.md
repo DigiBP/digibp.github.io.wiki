@@ -7,7 +7,6 @@ This is the Wiki space containing tutorials, FAQs and instructions for the FHNW 
 * [Hands-on Workflow](Hands-On-Workflow)
 * [Using Github and VS Code](VS-Integration-with-GitHub-SS22)
 * [Hands-on Service Integration Integromat](Service-Integration-Integromat-SS22)
-* [Hands-on Deployment to Heroku](Deployment-To-Heroku-SS22)
 * [Hands-on Conversational Interface with DialogFlow](Conversational-Interface-with-DialogFlow-SS22)
 
 <!--
