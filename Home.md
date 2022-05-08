@@ -8,6 +8,7 @@ This is the Wiki space containing tutorials, FAQs and instructions for the FHNW 
 * [Using Github and VS Code](VS-Integration-with-GitHub-SS22)
 * [Hands-on Service Integration Integromat](Service-Integration-Integromat-SS22)
 * [Hands-on Conversational Interface with DialogFlow](Conversational-Interface-with-DialogFlow-SS22)
+* [Process Mining](Process-Mining-SS22)
 
 <!--
 #### DigiBP AS21 Contents:
