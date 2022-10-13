@@ -1,14 +1,14 @@
 This is the Wiki space containing tutorials, FAQs and instructions for the FHNW module **Digitalisation of Business Processes** of the Master of Science in Business Information Systems.
 
-#### DigiBP SS22
+#### DigiBP AS22
 
-* [Installations](Installations-SS22)
-* [Tutorials](Tutorials-SS22)
+* [Installations](Installations-AS22)
+* [Tutorials](Tutorials-AS22)
 * [Hands-on Workflow](Hands-On-Workflow)
-* [Using Github and VS Code](VS-Integration-with-GitHub-SS22)
-* [Hands-on Service Integration Integromat](Service-Integration-Integromat-SS22)
-* [Hands-on Conversational Interface with DialogFlow](Conversational-Interface-with-DialogFlow-SS22)
-* [Process Mining](Process-Mining-SS22)
+* [Using Github and VS Code](VS-Integration-with-GitHub-AS22)
+* [Hands-on Service Integration Integromat](Service-Integration-Integromat-AS22)
+* [Hands-on Conversational Interface with DialogFlow](Conversational-Interface-with-DialogFlow-AS22)
+* [Process Mining](Process-Mining-AS22)
 
 <!--
 #### DigiBP AS21 Contents:
@@ -35,4 +35,4 @@ This is the Wiki space containing tutorials, FAQs and instructions for the FHNW 
 
 -->
 
-#### [Archived Contents (DigiBP SS18, SS19, AS19, SS20, AS20, SS21, AS21)](Archived-Contents)
+#### [Archived Contents (DigiBP SS18, SS19, AS19, SS20, AS20, SS21, AS21, SS22)](Archived-Contents)
