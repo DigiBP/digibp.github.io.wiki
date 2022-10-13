@@ -1,4 +1,4 @@
-This is the Wiki space containing tutorials, FAQs and instructions for the FHNW module **Digitalisation of Business Processes** of the Master of Science in Business Information Systems.
+This is the Wiki space containing tutorials, FAQs and instructions for the FHNW module **Digitalisation of Business Processes** of the Master of Science in Medical Informatics.
 
 #### DigiBP AS22
 
