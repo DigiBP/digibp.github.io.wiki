@@ -3,14 +3,14 @@
 <!-- This guide relies on the previously configured settings, such as the Camunda Modeler, a running instantiation of the `digibp-camunda-template` on Heroku, Postman and the knowledge gained in the [Hands-on Service Integration](Service-Integration-AS20) guide. -->
 
 #### Contents:
-- [Pre-requisites - Integromat, Google account](#pre-requisites---integromat-and-google-account)
+- [Pre-requisites - Make (Integromat), Google account](#pre-requisites---integromat-and-google-account)
 - [1. Get Pizza Menu Service](#1-get-pizza-menu-service)
   - [1.1 Create the "Get Pizza Menu Process Model"](#11-create-the-get-pizza-menu-process-model)
     - [Step 1: Get Menu](#step-1-get-menu)
     - [Step 2: Show Menu](#step-2-show-menu)
     - [Step 3: Deployment](#step-3-deployment)
   - [1.2 Data Structure/Database "Pizza Menu"](#12-data-structuredatabase-pizza-menu)
-  - [1.3 Create an external task worker in Integromat](#13-create-an-external-task-worker-in-integromat)
+  - [1.3 Create an external task worker in Make](#13-create-an-external-task-worker-in-make)
     - [Step 1: Sign In and Create New Scenario](#step-1-sign-in-and-create-new-scenario)
     - [Step 2: Add HTTP module](#step-2-add-http-module)
     - [Step 3: Configure HTTP Make a request](#step-3-configure-http-make-a-request)
@@ -24,7 +24,7 @@
     - [Step 1: Add Form Field to Start Event](#step-1-add-form-field-to-start-event)
     - [Step 2: Add Pizza](#step-2-add-pizza)
     - [Step 3: Deployment](#step-3-deployment-1)
-  - [2.2 Create an external task worker in Integromat](#22-create-an-external-task-worker-in-integromat)
+  - [2.2 Create an external task worker in Make](#22-create-an-external-task-worker-in-make)
     - [Step 1: Create New Scenario "Add Pizza"](#step-1-create-new-scenario-add-pizza)
     - [Step 2: Add HTTP Module and Configure it](#step-2-add-http-module-and-configure-it)
     - [Step 3: Start the Add Pizza Process](#step-3-start-the-add-pizza-process)
@@ -35,9 +35,9 @@
 
 
 
-## Pre-requisites - Integromat and Google account
+## Pre-requisites - Make (Integromat) and Google account
 
-* Please [register to Integromat and create a Google account](Installations-AS22) before running this tutorial.
+* Please [register to Make (Integromat) and create a Google account](Installations-AS22) before running this tutorial.
 
 ## Service Integration using External Task Worker
 
@@ -90,16 +90,16 @@ Before starting with the external task worker, we need to create our "database" 
 
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/Datastructure.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/Datastructure.png)
 
-## 1.3 Create an external task worker in Integromat
-The next step is to create our service using an external task worker. We will be using Integromat to create a scenario that will fetch the list of pizzas available in Mario's Pizzeria.
+## 1.3 Create an external task worker in Make
+The next step is to create our service using an external task worker. We will be using Make to create a scenario that will fetch the list of pizzas available in Mario's Pizzeria.
 
 ## Step 1: Sign In and Create New Scenario
-Sign in to [Integromat](https://www.integromat.com/en/login). <br>
+Sign in to [Make](https://www.make.com/en/login). <br>
 Click on Create a new Scenario button (see the figure below).
 
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/IntegromatCreateNewScenario.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/IntegromatCreateNewScenario.png)
 
-You will land on a page with a plus sign in the middle of page and by clicking on it, a collection  of services that can be integrated in your scenario is displayed. In Integromat, every service consists of modules which can be combined in a sequence to create a scenario. 
+You will land on a page with a plus sign in the middle of page and by clicking on it, a collection  of services that can be integrated in your scenario is displayed. In Make, every service consists of modules which can be combined in a sequence to create a scenario. 
 
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/IntegromatCreateNewScenarioPlusSign.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/IntegromatCreateNewScenarioPlusSign.png)
 
@@ -148,7 +148,7 @@ This is done based on Camunda REST API documentation for external task. For a de
 ```
 > **_HINT:_** Don't forget to change the tenantId! User you own tenantId within the quotes.<br> The property **topicName** (in our case getPizza<yourTenantId>) must be the same as you defined in Camunda modeler for the Get Menu service task. If you used a different name to define the topic in Camunda modeler, please change it accordingly. 
 
-Now press OK in the lower right corner to save your settings. If you do not press OK (which is generally true for all modules you need to configure in Integromat), all the settings you made will disappear.
+Now press OK in the lower right corner to save your settings. If you do not press OK (which is generally true for all modules you need to configure in Make), all the settings you made will disappear.
 
 
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/IntegromatCreateNewScenarioHTTPMakeARequestConfig2.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/IntegromatCreateNewScenarioHTTPMakeARequestConfig2.png)
@@ -165,9 +165,9 @@ As there are many modules, search for and select **Google Sheets**:
 As we want to read the contents of the **Pizza Menu** sheet, choose the action **Search Rows**.
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/IntegromatCreateNewScenarioGoogleSheetsSearchRow1.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/IntegromatCreateNewScenarioGoogleSheetsSearchRow1.png)
 
-Click on Add and create a new connection "read-pizza-menu" and click Continue. You will be redirected to the Google sign-in page asking you to trust Integromat. Click on Allow button.
+Click on Add and create a new connection "read-pizza-menu" and click Continue. You will be redirected to the Google sign-in page asking you to trust Make. Click on Allow button.
 
-Back in Integromat, choose the spreadsheet **Pizza Menu** and the sheet Pizza (or however you named your sheet - default is Sheet1 if you did not modify the sheet name). Add Filter to check that the column *Name* exists. Scroll down and set the Maximum number of returned rows to 50. Press OK.
+Back in Make, choose the spreadsheet **Pizza Menu** and the sheet Pizza (or however you named your sheet - default is Sheet1 if you did not modify the sheet name). Add Filter to check that the column *Name* exists. Scroll down and set the Maximum number of returned rows to 50. Press OK.
 
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/IntegromatCreateNewScenarioGoogleSheetsSearchRow2.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/IntegromatCreateNewScenarioGoogleSheetsSearchRow2.png)
 
@@ -189,18 +189,18 @@ Add a new module by searching again for Tools and selecting **Set variable**. In
 Finally, add the last module for the response. Add a new module by searching for HTTP and selecting **Make a request**.
 This module is going to send the pizza list back to our running process. Before we configure our last module, we need to run our scenario as an "unfinished" scenario. Don't forget to save your scenario - you will get an error message, press **Save anyway**!
 
-To complete the external task we need to know the ID of this specific external task. If you had a look on the Camunda documentation for [fetch and lock external tasks](https://docs.camunda.org/manual/latest/reference/rest/external-task/fetch/), our first module HTTP Make a request is going to receive this ID. We would like to reuse this ID in order to send the response back. Now, we have to run our process on [DigiBP classroom instance](https://digibp.herokuapp.com/) and we have to execute our scenario in Integromat (even if its not finished yet).
+To complete the external task we need to know the ID of this specific external task. If you had a look on the Camunda documentation for [fetch and lock external tasks](https://docs.camunda.org/manual/latest/reference/rest/external-task/fetch/), our first module HTTP Make a request is going to receive this ID. We would like to reuse this ID in order to send the response back. Now, we have to run our process on [DigiBP classroom instance](https://digibp.herokuapp.com/) and we have to execute our scenario in Make (even if its not finished yet).
 - Go to [DigiBP classroom instance](https://digibp.herokuapp.com/)
 - Login with your userid
 - Select Tasklist
 - Start process by selecting your own process (if you changed the name of the process, you will have no issue to find it 😉).
-- Go back to Integromat and start only the first module of your scenario:
+- Go back to Make and start only the first module of your scenario:
     - Click with the right mouse on the first module **Make a request** and select **Run this module only**:
     [![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/IntegromatCreateNewScenarioRunThisModuleOnly.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/IntegromatCreateNewScenarioRunThisModuleOnly.png)
     - Afterwards you will get all the properties, including the **ID**, which we need for the configuration of the last module.
 
 
-> **_HINT:_** If one of the modules in your Integromat scenario received data - indicated by the number in the upper right corner of the module (see picture above) - you can have a look on the input as well the output of this specific module when you click on this number (in the picture above is 1).
+> **_HINT:_** If one of the modules in your Make scenario received data - indicated by the number in the upper right corner of the module (see picture above) - you can have a look on the input as well the output of this specific module when you click on this number (in the picture above is 1).
 
 Now is the time to configure our last module. Click on the last Module in your scenario HTTP **Make a request**. As we need to complete the external task, we need to send a request to the REST API endpoint **/external-task/{id}/complete**. For more information, have a look on [Camunda documentation](https://docs.camunda.org/manual/latest/reference/rest/external-task/post-complete/).
 - Enter the URL: `https://digibp.herokuapp.com/engine-rest/external-task/{id}/complete`
@@ -261,7 +261,7 @@ Remember that your scenario is currently polling the workflow engine every 15 mi
 
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/Add_Webhook.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/Add_Webhook.png)
 
-- You will now see a URL generated by Integromat - this is the endpoint to which we will notify from the Camunda model every time our process needs a response from our custom Get Pizza service. Click OK.
+- You will now see a URL generated by Make - this is the endpoint to which we will notify from the Camunda model every time our process needs a response from our custom Get Pizza service. Click OK.
     > Please note that every webhook has a unique URL. You should use the one from your own webhook by clicking on **Copy address to clipboard** button, and not the one shown in the image below.
 
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/Webhook_Endpoint.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/Webhook_Endpoint.png)
@@ -277,7 +277,7 @@ After adding a webhook to your scenario, you need to make some changes to your p
 
 - The Event Type should be "take". Enter the expression `${notify}` (copy&paste) into Expression textbox.
 - Scroll down and add a new Field Injection, enter the name `URL` (copy&paste) into the Name textbox. The type should be String.
-- Finally, enter the unique url of your webhook that you added in Integromat in the Value textbox.
+- Finally, enter the unique url of your webhook that you added in Make in the Value textbox.
 
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/Notify2.PNG)](https://digibp.github.io/images/wiki/Notify2.PNG)
 
@@ -317,14 +317,14 @@ Now we are ready to deploy the process. For that, we are going to use the DigiBP
 - Go to the DigiBP classroom instance welcome and landing page: https://digibp.herokuapp.com
 
 
-## 2.2 Create an external task worker in Integromat
+## 2.2 Create an external task worker in Make
 
 We will be creating an external task worker that will poll all requests sent to a new topic - addPizza<yourTenantId>.
 
 ## Step 1: Create New Scenario "Add Pizza"
-Open Integromat and create a new scenario as we did before for "Get Pizza" tutorial.
+Open Make and create a new scenario as we did before for "Get Pizza" tutorial.
 
-> **_HINT:_** Integromat offers the possability to `Clone` an existing scenario. If you want to try Integromat out without jeopardizing your existing scenario, this function is beneficial. 
+> **_HINT:_** Make offers the possability to `Clone` an existing scenario. If you want to try out Make without jeopardizing your existing scenario, this function is beneficial. 
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/IntegromatCloneScenario.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/IntegromatCloneScenario.png)
 
 ## Step 2: Add HTTP Module and Configure it
@@ -357,20 +357,20 @@ This is done based on Camunda REST API documentation for external task. For a de
 ```
 > **_HINT:_** Don't forget to change the tenantId! User you own tenantId.<br> The property **topicName** (in our case addPizza<yourTenantId>) must be the same as you defined in Camunda modeler for the Add Menu service task. If you used a different name to define the Topic in Camunda modeler, please change it accordingly. 
 
-Now press OK in the lower right corner to save your settings. If you do not press OK (which is generally true for all modules you need to configure in Integromat), all the settings you made will disappear.
+Now press OK in the lower right corner to save your settings. If you do not press OK (which is generally true for all modules you need to configure in Make), all the settings you made will disappear.
 
 
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/AddPizzaIntegromatHTTPMakeRequest.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizzaIntegromatHTTPMakeRequest.png)
 
 ## Step 3: Start the Add Pizza Process
-To be able to add the new pizza name to our database (in our case it would be Google Sheets), we need to run our process in order to provide content of the defined variable `name` to our Integromat scenario. 
+To be able to add the new pizza name to our database (in our case it would be Google Sheets), we need to run our process in order to provide content of the defined variable `name` to our Make scenario. 
 
-- Go to [Camunda Heroku classrrom instance](https://digibp.herokuapp.com/)
+- Go to [Camunda Heroku classroom instance](https://digibp.herokuapp.com/)
 - Login with your tenant
 - Select Tasklist
 - Start process by selecting your own process (if you changed the name of the process, you will have no issue to find it 😉).
 - A textbox will appear where you have to enter one pizza name (you can choose whatever you want, even Hawaii 😂).
-- Go back to Integromat and start only the first module of your scenario:
+- Go back to Make and start only the first module of your scenario:
     - Click with the right mouse on the first module **Make a request" and select **Run this module only**:
     - Afterwords you will get all the properties, including the variable `name`, which we defined in Camunda Modeler. See here:
     [![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/AddPizzaIntegromatHTTPMakeRequestVariableName.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizzaIntegromatHTTPMakeRequestVariableName.png)
@@ -385,7 +385,7 @@ As there are many modules, search for and select **Google Sheets**. As we want t
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/AddPizzaIntegromatGoogleSheetsAddARow.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizzaIntegromatGoogleSheetsAddARow.png)
 
 
-Add a new connection `add-pizza` and connect to Google Sheets by allowing access to Integromat. Choose spreadsheet PizzaMenu and Sheet1 (or in this case Sheet1 was renamed to Pizza). In the values, choose the `value` from the variable **name** as determined by the HTTP module as a result of the successful POST request. When adding new pizza name to the Google sheet, the next free row will be selected automatically and the value will be stored there. 
+Add a new connection `add-pizza` and connect to Google Sheets by allowing access to Make. Choose spreadsheet PizzaMenu and Sheet1 (or in this case Sheet1 was renamed to Pizza). In the values, choose the `value` from the variable **name** as determined by the HTTP module as a result of the successful POST request. When adding new pizza name to the Google sheet, the next free row will be selected automatically and the value will be stored there. 
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/AddPizzaIntegromatGoogleSheetsAddARowConfig.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizzaIntegromatGoogleSheetsAddARowConfig.png)
 
 ## Step 5: Add HTTP Make a request Module
@@ -411,21 +411,21 @@ Copy and paste following content:
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/AddPizzaIntegromatHTTPMakeRequestEND.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizzaIntegromatHTTPMakeRequestEND.png)
 
 
-At the end, your add pizza Integromat scenario should look like this:
+At the end, your add pizza Make scenario should look like this:
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/AddPizzaIntegromatFullScenario.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizzaIntegromatFullScenario.png)
 
 ## Step 6: Run the Scenario Get Pizza
 If we run our process at this stage, the token is going to move forward to the next task "Get Menu". See picture:
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/AddPizzaProcessExecution1.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizzaProcessExecution1.png)
 
-In order to execute the whole process we need to start the scenraio we created before. Go to your get pizza menu Integromat scenario and run it once. 
+In order to execute the whole process we need to start the scenraio we created before. Go to your get pizza menu Make scenario and run it once. 
 The toke is going to move to the next task `Show Menu`and a new user task will appear on your Camunda Tasklist containing the new added pizza name.
 
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/AddPizzaShowMenu.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizzaShowMenu.png)
 
 Now we are done! Congratulations!
 
-If your process or Integromat scenario does not work, don't worry, go back to the beginning of this tutorial and try it again (start from scratch).
+If your process or Make scenario does not work, don't worry, go back to the beginning of this tutorial and try it again (start from scratch).
 
 ## Step 7: Scheduling the scenario
 Ah, don't forget to schedule your scenario like before! Please follow the exact same steps as in [Step 8](#step-8-scheduling-your-scenario) of the Get Pizza use case. Remember to send a separate notification before the Add Pizza service task and the Get Menu service task!

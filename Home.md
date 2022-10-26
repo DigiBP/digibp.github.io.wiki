@@ -8,7 +8,7 @@ This is the Wiki space containing tutorials, FAQs and instructions for the FHNW 
 * [Hands-on Decision Modelling and Automation](Decision-Modelling-and-Automation)
 * [Working with GitHub Dev](https://tube.switch.ch/embed/s8nA62ejW8)
 * [Using Github and VS Code](VS-Integration-with-GitHub-AS22)
-* [Hands-on Service Integration Integromat](Service-Integration-Integromat-AS22)
+* [Hands-on Service Integration Make](Service-Integration-Make-AS22)
 * [Hands-on Conversational Interface with DialogFlow](Conversational-Interface-with-DialogFlow-AS22)
 * [Process Mining](Process-Mining-AS22)
 
