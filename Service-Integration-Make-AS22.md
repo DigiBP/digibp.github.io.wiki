@@ -69,7 +69,7 @@ Select "Get Menu" service task and choose implementation "External" from the **G
 > **_HINT:_** Topic name does not have spaces in it. A topic is needed for the communication between the workflow engine and the external task worker. As part of the configuration of the external worker (which we are going to build later in this tutorial), the topic will be used to communicate with the workflow engine what type of work it can perform.
   
 ## Step 2: Show Menu
-Select "Show Menu" user task and click on tab **Fields** located on Properties Panel. Add a new form field by clicking on the plus sign, right from  **Form Fields**. Name the form field `pizzaList`. 
+Select "Show Menu" user task and click on the property **Forms** located on Properties Panel. From the dropdown, choose the option Generated Task Forms. Next, click on the plus icon next to the option **Form Fields** and add a new form field with ID `pizzaList`. The Type should be string.
 <br>This form field will be populated with the available pizzas from the Menu once the process runs.
 
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/GetPizzaMenuShowMenuFormFields.png)](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/GetPizzaMenuShowMenuFormFields.png)
@@ -139,14 +139,14 @@ This is done based on Camunda REST API documentation for external task. For a de
   "asyncResponseTimeout":29000,
   "topics":[
     {
-      "topicName":"getPizza<yourTenantId>",
+      "topicName":"getPizza<yourName>",
       "lockDuration":20000,
       "tenantId":"<yourTenantId>"
     }
   ]
 }
 ```
-> **_HINT:_** Don't forget to change the tenantId! User you own tenantId within the quotes.<br> The property **topicName** (in our case getPizza<yourTenantId>) must be the same as you defined in Camunda modeler for the Get Menu service task. If you used a different name to define the topic in Camunda modeler, please change it accordingly. 
+> **_HINT:_** Don't forget to change the tenantId! User you own tenantId within the quotes.<br> The property **topicName** (in our case getPizza\<yourName\>) must be the same as you defined in Camunda modeler for the Get Menu service task. If you used a different name to define the topic in Camunda modeler, please change it accordingly. 
 
 Now press OK in the lower right corner to save your settings. If you do not press OK (which is generally true for all modules you need to configure in Make), all the settings you made will disappear.
 
@@ -247,7 +247,7 @@ In the previous step, you executed your scenario by clicking on the **Run once**
 
 #### a. Add a webhook to the scenario
 
-Remember that your scenario is currently polling the workflow engine every 15 minutes to check if there is any task waiting for the topic getPizza<yourTenantId>. To change this behavior, you can add a webhook *before* the HTTP request fetch and lock module (the first module in your current scenario).
+Remember that your scenario is currently polling the workflow engine every 15 minutes to check if there is any task waiting for the topic getPizza\<yourName\>. To change this behavior, you can add a webhook *before* the HTTP request fetch and lock module (the first module in your current scenario).
 
 - Search for "webhook" by clicking on the + symbol at the bottom. Choose the Custom Webhook module and connect it to the HTTP request fetch and lock module such that the Custom Webhook is the first module in your scenario.
 
@@ -271,15 +271,13 @@ Remember that your scenario is currently polling the workflow engine every 15 mi
 After adding a webhook to your scenario, you need to make some changes to your process model to send a notification to the Get Pizza service scenario. As soon as the scenario receives the notification, the HTTP request fetch and lock module will poll to check if there is any task waiting.
 
 - Open the process that you modeled earlier and click on the sequence flow between the start event and the Get Menu service task.
-- Next, add a new execution listener by clicking on the Listener tab in the Properties Panel. 
+- Next, add a new execution listener by clicking on the plus icon next to Execution Listener option in the Properties Panel. 
 
 [![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/Notify1.PNG)](https://digibp.github.io/images/wiki/Notify1.PNG)
 
-- The Event Type should be "take". Enter the expression `${notify}` (copy&paste) into Expression textbox.
-- Scroll down and add a new Field Injection, enter the name `URL` (copy&paste) into the Name textbox. The type should be String.
+- The Event Type should be "take". Choose Delegate Expression in the Listener type dropdown and enter the expression `${notify}` (copy&paste) into the Delegate expression textbox.
+- Scroll down and add a new Field Injection by clicking on the plus icon next to it, enter the name `URL` (copy&paste) into the Name textbox. The type should be String.
 - Finally, enter the unique url of your webhook that you added in Make in the Value textbox.
-
-[![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/Notify2.PNG)](https://digibp.github.io/images/wiki/Notify2.PNG)
 
 - You know what you need to do next 😉 - you will have to re-deploy your model! From the DigiBP classroom instance, start your process again and hopefully you will get the list of pizzas right away!
 
@@ -319,7 +317,7 @@ Now we are ready to deploy the process. For that, we are going to use the DigiBP
 
 ## 2.2 Create an external task worker in Make
 
-We will be creating an external task worker that will poll all requests sent to a new topic - addPizza<yourTenantId>.
+We will be creating an external task worker that will poll all requests sent to a new topic - addPizza\<yourName\>.
 
 ## Step 1: Create New Scenario "Add Pizza"
 Open Make and create a new scenario as we did before for "Get Pizza" tutorial.
@@ -348,14 +346,14 @@ This is done based on Camunda REST API documentation for external task. For a de
   "asyncResponseTimeout":29000,
   "topics":[
     {
-      "topicName":"addPizza<yourTenantId>",
+      "topicName":"addPizza<yourName>",
       "lockDuration":20000,
       "tenantId":"<yourTenantId>"
     }
   ]
 }
 ```
-> **_HINT:_** Don't forget to change the tenantId! User you own tenantId.<br> The property **topicName** (in our case addPizza<yourTenantId>) must be the same as you defined in Camunda modeler for the Add Menu service task. If you used a different name to define the Topic in Camunda modeler, please change it accordingly. 
+> **_HINT:_** Don't forget to change the tenantId! User you own tenantId.<br> The property **topicName** (in our case addPizza\<yourName\>) must be the same as you defined in Camunda modeler for the Add Menu service task. If you used a different name to define the Topic in Camunda modeler, please change it accordingly. 
 
 Now press OK in the lower right corner to save your settings. If you do not press OK (which is generally true for all modules you need to configure in Make), all the settings you made will disappear.
 
