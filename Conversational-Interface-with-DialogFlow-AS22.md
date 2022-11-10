@@ -266,9 +266,9 @@ The next step is to add the webhook (url) to the intent. Go to Fulfillment secti
 
 [![](https://digibp.github.io/images/wiki/hands-on-dialogflow/Fulfillment_webhook.png)](https://digibp.github.io/images/wiki/hands-on-dialogflow/Fulfillment_webhook.png)
 
-In the ongoing example, a webhook url for an Integromat scenario has been used. The scenario saves the pizza order to a Google sheet. You can use the following url: `https://hook.integromat.com/hg8ua2haxapb02t1o8fs9art40sjbt7s` or create your own scenario as shown below and use it as a webhook. 
+In the ongoing example, a webhook url for an Make scenario has been used. The scenario saves the pizza order to a Google sheet. To access your pizza order, you will have to create your own scenario as shown below and use it as a webhook. 
 
-**Important**: if you create your own scenario, don't forget to start the scenario in the Integromat, then order pizza in Dialoflow (i.e. answer all required questions until you get the final response "Perfect! You will ...") and then parameters will be visible in the Intregromat. 
+**Important**: don't forget to start the scenario in Make, then order pizza in Dialoflow (i.e. answer all required questions until you get the final response "Perfect! You will ...") and then parameters will be visible in the Intregromat. 
 
 
 [![](https://digibp.github.io/images/wiki/hands-on-dialogflow/Integromat_Pizza_Order.png)](https://digibp.github.io/images/wiki/hands-on-dialogflow/Integromat_Pizza_Order.png)
@@ -287,11 +287,11 @@ Consider an agent that retrieves the list of available pizzas from a Google shee
 
 > Please note that the text in the "fulfillmentText" will overwrite the default response of your intent.
 
-In the Pizza Ordering example, we do not receive a response from Integromat, hence Dialogflow will display the default response for the pizza ordering intent. Following image shows an example of how the webhook response can be manipulated in Integromat to define a custom response using the key "fulfillmentText". In the below example, the Dialogflow agent displays the available menu to the user.
+In the Pizza Ordering example, we do not receive a response from Make, hence Dialogflow will display the default response for the pizza ordering intent. Following image shows an example of how the webhook response can be manipulated in Make to define a custom response using the key "fulfillmentText". In the below example, the Dialogflow agent displays the available menu to the user.
 
 [![](https://digibp.github.io/images/wiki/hands-on-dialogflow/Webhook_response.png)](https://digibp.github.io/images/wiki/hands-on-dialogflow/Webhook_response.png)
 
-Creating Integromat scenarios has been explained in [Hands-on Service Integration using Integromat](Service-Integration-Integromat-AS21).
+Creating Make scenarios has been explained in [Hands-on Service Integration Make](Service-Integration-Make-AS22).
 
 ## 5. Start a process in Camunda Engine
 
@@ -310,8 +310,8 @@ Change the Process Id to `ViewAndBake`. We start with a simple start event. The 
 
 The final task "Bake Pizza" is a manual task.
 
-### b. Modify the Integromat scenario
-Next we need to change our Integromat scenario to send a trigger to start our process. For this we will use the [Start Process Instance Camunda REST API](https://docs.camunda.org/manual/latest/reference/rest/process-definition/post-start-process-instance/). This is how the scenario will look: 
+### b. Modify the Make scenario
+Next we need to change our Make scenario to send a trigger to start our process. For this we will use the [Start Process Instance Camunda REST API](https://docs.camunda.org/manual/latest/reference/rest/process-definition/post-start-process-instance/). This is how the scenario will look: 
 
 [![](https://digibp.github.io/images/wiki/hands-on-dialogflow/ScenarioToStartProcess.png)](https://digibp.github.io/images/wiki/hands-on-dialogflow/ScenarioToStartProcess.png)
 
