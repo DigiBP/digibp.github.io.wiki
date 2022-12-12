@@ -37,4 +37,4 @@ This is the Wiki space containing tutorials, FAQs and instructions for the FHNW 
 
 -->
 
-#### [Archived Contents(DigiBP SS18, SS19, AS19, SS20, AS20, SS21, AS21, SS22)](Archived-Contents)
+#### [Archived Contents(DigiBP SS18, SS19, AS19, SS20, AS20, SS21, AS21, SS22)](Archived-Contents-AS22)
