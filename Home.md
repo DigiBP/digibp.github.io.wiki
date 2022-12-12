@@ -11,6 +11,7 @@ This is the Wiki space containing tutorials, FAQs and instructions for the FHNW 
 * [Hands-on Service Integration Make](Service-Integration-Make-AS22)
 * [Hands-on Conversational Interface with DialogFlow](Conversational-Interface-with-DialogFlow-AS22)
 * [Process Mining](Process-Mining-AS22)
+* [Archived Contents](Archived-Contents-AS22)
 
 <!--
 #### DigiBP AS21 Contents:
@@ -35,6 +36,7 @@ This is the Wiki space containing tutorials, FAQs and instructions for the FHNW 
 * [Hands-on Conversational AI with DialogFlow](Conversational-AI-with-DialogFlow-SS21)
 
 
--->
+
 
 #### [Archived Contents(DigiBP SS18, SS19, AS19, SS20, AS20, SS21, AS21, SS22)](Archived-Contents-AS22)
+-->
