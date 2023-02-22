@@ -5,7 +5,7 @@ In the example described below, different dishes are to be prepared depending on
 #### Contents:
 - [1. DRD Dish](#1-DRD-Dish)
 - [2. Decision Table Guests](#2-decision-table-guests)
-- [3. Decision Table Guests](#3-decision-table-guests)
+- [3. Decision Table Dish](#3-decision-table-dish)
 - [4. Business Rule Task](#4-business-rule-task)
 - [5. Camunda Forms](#5-camunda-forms)
 - [6. Optional Decision Table with FEEL](#6-optional-decision-table-with-feel)
