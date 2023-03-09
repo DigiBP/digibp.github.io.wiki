@@ -1,3 +1,25 @@
+#### DigiBP AS22
+
+* [Installations](Installations-AS22)
+* [Tutorials](Tutorials-AS22)
+* [Hands-on Workflow](Hands-On-Workflow)
+* [Hands On Decision Automation](Hands-On-Decision-Automation)
+* [Working with GitHub Dev](https://tube.switch.ch/embed/s8nA62ejW8)
+* [Using Github and VS Code](VS-Integration-with-GitHub-AS22)
+* [Hands-on Service Integration Make](Service-Integration-Make-AS22)
+* [Hands-on Conversational Interface with DialogFlow](Conversational-Interface-with-DialogFlow-AS22)
+* [Process Mining](Process-Mining-AS22)
+
+#### DigiBP SS22
+
+* [Installations](Installations-SS22)
+* [Tutorials](Tutorials-SS22)
+* [Hands-on Workflow](Hands-On-Workflow)
+* [Using Github and VS Code](VS-Integration-with-GitHub-SS22)
+* [Hands-on Service Integration Integromat](Service-Integration-Integromat-SS22)
+* [Hands-on Conversational Interface with DialogFlow](Conversational-Interface-with-DialogFlow-SS22)
+* [Process Mining](Process-Mining-SS22)
+
 #### DigiBP SS22
 
 * [Installations](Installations-SS22)

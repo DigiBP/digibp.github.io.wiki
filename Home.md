@@ -1,5 +1,19 @@
 This is the Wiki space containing tutorials, FAQs and instructions for the FHNW module **Digitalisation of Business Processes** of the Master of Science in Medical Informatics.
 
+#### DigiBP SS23
+
+* [Installations](Installations-SS23)
+* [Tutorials](Tutorials-SS23)
+* [Hands-on Workflow](Hands-On-Workflow)
+* [Hands On Decision Automation](Hands-On-Decision-Automation)
+* [Working with GitHub Dev](https://tube.switch.ch/embed/s8nA62ejW8)
+* [Using Github and VS Code](VS-Integration-with-GitHub-SS23)
+* [Hands-on Service Integration Make](Service-Integration-Make-SS23)
+* [Hands-on Conversational Interface with DialogFlow](Conversational-Interface-with-DialogFlow-SS23)
+* [Process Mining](Process-Mining-SS23)
+* [Archived Contents](Archived-Contents)
+
+<!--
 #### DigiBP AS22
 
 * [Installations](Installations-AS22)
@@ -12,7 +26,7 @@ This is the Wiki space containing tutorials, FAQs and instructions for the FHNW 
 * [Hands-on Conversational Interface with DialogFlow](Conversational-Interface-with-DialogFlow-AS22)
 * [Process Mining](Process-Mining-AS22)
 * [Archived Contents](Archived-Contents-AS22)
-
+-->
 <!--
 #### DigiBP AS21 Contents:
 
