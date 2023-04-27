@@ -18,3 +18,5 @@ This page contains the list of installations that are needed while attending the
 * Register for Make Academic License - https://www.make.com/en/register?promo=fhnw
 
 * Create a Google account - https://accounts.google.com/signup/v2/webcreateaccount?hl=en-GB&flowName=GlifWebSignIn&flowEntry=SignUp
+
+* Register to Budibase app builder - https://budibase.com/
