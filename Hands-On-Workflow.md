@@ -1,7 +1,7 @@
 This hands-on gives you a basic introduction into workflow modelling, implementation and execution with the Camunda platform.
 
 #### Contents:
-- [1. Use Case Process](#2-use-case-process)
+- [1. Use Case Process](#1-use-case-process)
 - [2. Human process flow](#2-human-process-flow)
 - [3. User tasks](#3-user-tasks)
 - [4. Task forms](#4-task-forms)
