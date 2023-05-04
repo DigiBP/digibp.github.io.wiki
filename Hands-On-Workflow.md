@@ -1,6 +1,7 @@
 This hands-on gives you a basic introduction into workflow modelling, implementation and execution with the Camunda platform.
 
 #### Contents:
+- [1. Use Case Process](#2-use-case-process)
 - [2. Human process flow](#2-human-process-flow)
 - [3. User tasks](#3-user-tasks)
 - [4. Task forms](#4-task-forms)
@@ -10,7 +11,7 @@ This hands-on gives you a basic introduction into workflow modelling, implementa
 - [8. Pools, lanes and message flows](#8-pools-lanes-and-message-flows)
 - [9. Roles and groups](#9-roles-and-groups)
 
-## 1. Human process flow
+## 1. Use Case Process
 The goal is to produce and digitalize a similar pizza service process as depicted in the following:
 
 ![](https://digibp.github.io/images/wiki/hands-on-workflow-basics/1-pizza-service.png)
