@@ -31,7 +31,7 @@ Now it is about creating the following Make scenario:
 
 Now as Make has retrieved the data structure.
 
-## 2. Completing Make scenario
+## 3. Completing Make scenario
 [Watch the hands-on video 📹](https://digibp.github.io/images/wiki/hands-on-low-code-service-integration/Weather-Example-3.mp4)
 
 As Make has now retrieved the data structure, it is possible to complete the above depicted Make scenario with two further Make Apps.
