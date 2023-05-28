@@ -29,13 +29,17 @@ The goal is now to transform the process into a hybrid process with human inclus
 The first step is about a BPMN model transformation due to the service integration. You may replace and/or remove specific tasks with a service task. The service task will be introduced and implemented/realised with the “API Connect” template.
 
 ## Step 2: Setting-up a Make Scenario
-The next step is now to set up a Make scenario and select the following apps:
+The next step is now to set up a Make scenario, as depicted in the following image:
+![Day Trip Planning - Make](https://digibp.github.io/images/wiki/Hands%20On%20Low%20Code%20Service%20Integration%20Example/day%20trip%20make.png)
+
+You may select the following apps:
 1. HTTP
 2. Weather
-3. GPS
+3. GPS:
+![](https://digibp.github.io/images/wiki/Hands%20On%20Low%20Code%20Service%20Integration%20Example/day%20trip%20make%203.png)
+4. JSON:
+![](https://digibp.github.io/images/wiki/Hands%20On%20Low%20Code%20Service%20Integration%20Example/day%20trip%20make%202.png)
 
-As depicted in the following:
-![Day Trip Planning - Make](https://digibp.github.io/images/wiki/Hands%20On%20Low%20Code%20Service%20Integration%20Example/day%20trip%20make.png)
 
 ## Step 3: Deploy the Workflow
 Once you have finally transformed the BPMN model and impleaded the Make scenario, you can put it into production.
