@@ -1,7 +1,6 @@
-# Hands On Low Code Service Integration—Example II
+# Example: Day Trip Planning
 This is an example of a low-code BPMN service integration with Camunda and Make.
 
-## Example: Day Trip Planning
 The following BPMN diagram shows a day trip planning process where you plan, e.g., cycling, “coffee-and-cake”, motorbike or hiking tour, etc.
 
 ### As-Is Process
