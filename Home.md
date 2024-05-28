@@ -8,8 +8,8 @@ This is the Wiki space containing tutorials, FAQs and instructions for the FHNW 
 * [Hands-on Decision Automation](Hands-On-Decision-Automation)
 * [Hands-on Low-Code Service Integration](Hands-on-Low-Code-Service-Integration)
 * [Hands-on Service Integration Make](Service-Integration-Make)
-<!--* [Hands-on Conversational Interface with Voiceflow](Conversational-Interface-with-Voiceflow)
-* [Archived Contents](Archived-Contents)-->
+<!--* [Hands-on Conversational Interface with Voiceflow](Conversational-Interface-with-Voiceflow) -->
+* [Archived Contents](Archived-Contents)
 
 <!--
 #### DigiBP SS23
