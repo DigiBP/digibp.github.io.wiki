@@ -163,8 +163,8 @@ Please configure the service task and the user task by following steps similar t
 Deploy the process to the FHNW DigiBP classroom instantiation. 
 
 - Enter deployment name and your Tenant ID.
-- Enter the deployment endpoint (copy&paste): `https://digibp.herokuapp.com/engine-rest/deployment/create`
-- Go to the DigiBP classroom instantiation welcome and landing page: https://digibp.herokuapp.com
+- Enter the deployment endpoint (copy&paste): `https://digibp.engine.martinlab.science/engine-rest/deployment/create`
+- Go to the DigiBP classroom instantiation welcome and landing page: https://digibp.engine.martinlab.science
 
 
 ## 2. Add Pizza Service
@@ -251,7 +251,7 @@ Configure the service task using the API template and paste the **url** with val
 Deploy the model on the FHNW DigiBP classroom instantiation. 
 
 - Enter deployment name and your Tenant ID.
-- Enter the deployment endpoint (copy&paste): `https://digibp.herokuapp.com/engine-rest`
-- Go to the DigiBP classroom instantiation welcome and landing page: https://digibp.herokuapp.com
+- Enter the deployment endpoint (copy&paste): `https://digibp.engine.martinlab.science/engine-rest`
+- Go to the DigiBP classroom instantiation welcome and landing page: https://digibp.engine.martinlab.science
 
 Congratulations! You have successfully created your own webservice and integrated it into your process model!
