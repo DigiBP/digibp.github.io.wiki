@@ -243,7 +243,13 @@ Open the Camunda Modeller and create the process model as follows:
 
 **Do remember to save the model inside camunda-modeling folder to access the API template.**
 
-#### Step 1: Configure service task
+#### Step 1: Add Form Field to Start Event
+We want to get a form field to add a new pizza as soon we start our process. For this reason, we need to add a form field directly to the start event. 
+
+Select the **Start Event** and create a new form field `name`:
+[![](https://digibp.github.io/images/wiki/hands-on-service-integration-integromat/AddPizzaProcessModelStartEventForm.png)](https://digibp.github.io/images/wiki/hands-on-service-integration/AddPizzaProcessModelStartEventForm.png)
+
+#### Step 2: Configure service task
 Configure the service task using the API template and paste the **url** with value copied from the Add Pizza Service webhook endpoint.
 
 #### Step 2: Deployment
