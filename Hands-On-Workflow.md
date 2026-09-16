@@ -14,7 +14,7 @@ This hands-on gives you a basic introduction into workflow modeling, implementat
 ## Use Case Process
 The goal is to produce and digitalize a similar pizza service process as depicted in the following:
 
-![](https://digibp.github.io/images/wiki/hands-on-workflow-basics/1-pizza-service.png)
+![](https://digibp.github.io/images/wiki/hands-on-workflow-basics/8-pizza-service.png)
 
 ## 1. Human process flow
 [Watch the hands-on video 📹](https://digibp.github.io/images/wiki/hands-on-workflow-basics/pizza-service%20-%20hands-on-2.mp4)
