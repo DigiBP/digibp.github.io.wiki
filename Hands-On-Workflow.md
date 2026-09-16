@@ -1,4 +1,4 @@
-This hands-on gives you a basic introduction into workflow modelling, implementation and execution with the Camunda platform.
+This hands-on gives you a basic introduction into workflow modeling, implementation, and execution with the CIB seven platform.
 
 #### Contents:
 - [Use Case Process](#use-case-process)
