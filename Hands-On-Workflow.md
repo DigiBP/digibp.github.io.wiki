@@ -1,94 +1,164 @@
-This hands-on gives you a basic introduction into workflow modeling, implementation, and execution with the CIB seven platform.
+This hands-on gives you a basic introduction to workflow modeling, implementation, deployment, and execution with the CIB seven platform. You will incrementally build a simple pizza service process and explore how BPMN models, user tasks, forms, workflow data, gateways, and collaboration diagrams are handled in an executable workflow.
 
 #### Contents:
 - [Use Case Process](#use-case-process)
-- [1. Human process flow](#1-human-process-flow)
-- [2. User tasks](#2-user-tasks)
-- [3. Task forms](#3-task-forms)
-- [4. Read-only task forms](#4-read-only-task-forms)
-- [5. Model a gateway](#5-model-a-gateway)
-- [6. Configure a gateway](#6-configure-a-gateway)
-- [7. Pools, lanes and message flows](#7-pools-lanes-and-message-flows)
-- [8. Roles and groups](#8-roles-and-groups)
+- [1. Model the process flow](#1-model-the-process-flow)
+- [2. User tasks and process execution](#2-user-tasks-and-process-execution)
+- [3. Generated task forms](#3-generated-task-forms)
+- [4. Custom task forms](#4-custom-task-forms)
+- [5. Gateway and workflow data](#5-gateway-and-workflow-data)
+- [6. Pools, lanes, and message flows](#6-pools-lanes-and-message-flows)
 
 ## Use Case Process
-The goal is to produce and digitalize a similar pizza service process as depicted in the following:
 
-![](https://digibp.github.io/images/wiki/hands-on-workflow-basics/8-pizza-service.png)
+The goal is to model and implement a simple pizza service process. We start with a basic process flow and then gradually extend it with executable elements.
 
-## 1. Human process flow
-[Watch the hands-on video 📹](https://digibp.github.io/images/wiki/hands-on-workflow-basics/pizza-service%20-%20hands-on-2.mp4)
+## 1. Model the process flow
 
-Model the four elementary tasks of the pizza service, including start and end event. Please select labels that correspond to the BPMN modelling convention.
+[Watch the hands-on video 📹](https://digibp.github.io/images/wiki/hands-on-workflow-new/pizza-service-1.mp4)
 
-![](https://digibp.github.io/images/wiki/hands-on-workflow-basics/2-pizza-service.png)
+Create a new BPMN process for the pizza service.
 
-## 2. User tasks
-[Watch the hands-on video 📹](https://digibp.github.io/images/wiki/hands-on-workflow-basics/pizza-service%20-%20hands-on-3.mp4)
+Model the following basic flow:
 
-Change the task to user tasks where suitable. Then deploy and try to execute it. Now, some tasks should appear in the “All Tasks” filter of the tasklist app. You may also consult the cockpit app.
+1. Take pizza order
+2. Bake pizza
+3. Deliver pizza
+4. Process payment
 
-#### Question:
-- Please investigate the tasklist app—what can you see now? You may also consult the cockpit app too.
+Add an appropriate start event and end event. Use short activity labels following the BPMN naming convention, preferably using a verb and an object.
 
-![](https://digibp.github.io/images/wiki/hands-on-workflow-basics/3-pizza-service.png)
+![](https://digibp.github.io/images/wiki/hands-on-workflow-new/pizza-service-1.png)
 
-## 3. Task forms
-[Watch the hands-on video 📹](https://digibp.github.io/images/wiki/hands-on-workflow-basics/pizza-service%20-%20hands-on-4.mp4)
+At this stage, concentrate on the process logic rather than implementation details.
 
-You may have experienced that there are just empty task forms. Please investigate how to add tasks forms. Then re-deploy and execute it, and add some data into the generated tasks forms.
+## 2. User tasks and process execution
 
-```xml
-<bpmn:extensionElements>
-    <camunda:formData>
-        <camunda:formField id="pizzaType" label="Pizza:" type="string" />
-        <camunda:formField id="customerAddress" label="Address:" type="string" />
-        <camunda:formField id="pizzaPrice" label="Price:" type="string" defaultValue="19.90" />
-        <camunda:formField id="solvent" label="Solvent?" type="boolean" defaultValue="true" />
-    </camunda:formData>
-</bpmn:extensionElements>
-```
+[Watch the hands-on video 📹](https://digibp.github.io/images/wiki/hands-on-workflow-new/pizza-service-2.mp4)
 
-#### Question:
-- Please investigate the tasklist app—what can you see now?
+Some activities in our process require human interaction. Change the corresponding activities to **User Tasks**.
 
-## 4. Read-only task forms
-[Watch the hands-on video 📹](https://digibp.github.io/images/wiki/hands-on-workflow-basics/pizza-service%20-%20hands-on-5.mp4)
+Deploy the process and start a new process instance. Then open the **Tasklist** application and inspect the tasks created by the workflow.
 
-Not all roles require manipulating the data. The chef and partially the courier only need to read the data. Therefore, form fields can be made read-only by adding “readonly” as a constraint name. Then re-deploy and execute it, and add some data again into the generated tasks forms.
+![](https://digibp.github.io/images/wiki/hands-on-workflow-new/pizza-service-2.png)
 
-#### Question:
-- Please investigate the tasklist app; claim and complete some tasks—what do the forms look like?
+Try to:
 
-## 5. Model a gateway
-[Watch the hands-on video 📹](https://digibp.github.io/images/wiki/hands-on-workflow-basics/pizza-service%20-%20hands-on-6.mp4)
+- find the task in the **All Tasks** filter,
+- assign a task to yourself,
+- complete the task,
+- observe how the next task becomes available.
 
-Model a xor gateway with two outgoing sequence flows directing whether we have a solvent customer or not. If the customer is illiquid, the process needs to terminate; otherwise, it will continue.
-
-![](https://digibp.github.io/images/wiki/hands-on-workflow-basics/6-pizza-service.png)
-
-## 6. Configure a gateway
-[Watch the hands-on video 📹](https://digibp.github.io/images/wiki/hands-on-workflow-basics/pizza-service%20-%20hands-on-7.mp4)
-
-Gateways work with workflow data. Configure the paths using '${solvent}' and '${solvent == false}'.
-
-![](https://digibp.github.io/images/wiki/hands-on-workflow-basics/7-pizza-service.png)
+You may also inspect the running process instance in the Cockpit application.
 
 #### Questions:
-- Where is the workflow data in our process? 
 
-## 7. Pools, lanes and message flows
-[Watch the hands-on video 📹](https://digibp.github.io/images/wiki/hands-on-workflow-basics/pizza-service%20-%20hands-on-8.mp4)
+- What changes when you complete a user task?
+- Which task is active at each stage of the process?
 
-Add a “Pizza Service” pool, following the three lanes: “Chef”, “Assistant”, “Courier”. Place the tasks on the appropriate lanes and add a “Customer” collapsed pool. Finally, add some message flows for readability.
+## 3. Generated task forms
 
-![](https://digibp.github.io/images/wiki/hands-on-workflow-basics/8-pizza-service.png)
+[Watch the hands-on video 📹](https://digibp.github.io/images/wiki/hands-on-workflow-new/pizza-service-3.mp4)
 
-## 8. Roles and groups
-[Watch the hands-on video 📹](https://digibp.github.io/images/wiki/hands-on-workflow-basics/pizza-service%20-%20hands-on-9.mp4)
+So far, the user tasks do not contain meaningful data. Add a **Generated Task Form** to the *Take pizza order* task.
 
-Assign corresponding candidate groups to the tasks and execute the workflow. Login with the users and investigate tasklist behaviour. Finally, try to assign a task to a user directly.
+Create the following form fields:
 
-- "Chef" lane | "chef" candidate groups
-- "Assistant" lane | "assistant" candidate groups
-- "Courier" lane | "courier" candidate groups
+| Field | Variable | Type |
+| --- | --- | --- |
+| Pizza | `pizzaType` | String |
+| Address | `customerAddress` | String |
+| Price | `pizzaPrice` | String |
+| Solvent? | `solvent` | Boolean |
+
+You may use `19.90` as the default value for the pizza price and `true` as the default value for `solvent`.
+
+Deploy the updated process and start a new instance. Enter some values into the generated task form and complete the task.
+
+The values entered into the form become **process variables** and are therefore part of the workflow data.
+
+#### Questions:
+
+- Where can you see the values entered into the form?
+- What happens to the data after the task has been completed?
+
+## 4. Custom task forms
+
+[Watch the hands-on video 📹](https://digibp.github.io/images/wiki/hands-on-workflow-new/pizza-service-4.mp4)
+
+Generated forms are useful for simple cases, but custom forms provide more control over the user interface.
+
+Create a new CIB seven form, for example `pizza-service.form`, and add fields for the relevant process data such as:
+
+- Pizza
+- Address
+- Price
+
+Bind the form fields to the corresponding process variables created in the previous step.
+
+You can also configure individual fields as **read-only** where users should be able to see information but not modify it.
+
+Assign the custom form to an appropriate user task, deploy the process again, and test it in the Tasklist.
+
+#### Question:
+
+- What is the difference between a generated task form and a custom form?
+
+## 5. Gateway and workflow data
+
+[Watch the hands-on video 📹](https://digibp.github.io/images/wiki/hands-on-workflow-new/pizza-service-5.mp4)
+
+The process should only continue if the customer is solvent.
+
+Add an **Exclusive Gateway (XOR)** after the order has been taken. Create two outgoing sequence flows:
+
+- if the customer is solvent, continue with *Bake pizza*;
+- otherwise, terminate the process with an additional end event such as *Order cancelled*.
+
+![](https://digibp.github.io/images/wiki/hands-on-workflow-new/pizza-service-5.png)
+
+Configure the sequence flows using the `solvent` process variable. For example:
+
+```text
+${solvent}
+```
+
+and
+
+```text
+${solvent == false}
+```
+
+Deploy the process and test both paths by starting process instances with different values for `solvent`.
+
+#### Questions:
+
+- Where does the `solvent` variable originate?
+- At what point does the gateway evaluate the workflow data?
+- What happens when `solvent` is set to `false`?
+
+## 6. Pools, lanes, and message flows
+
+[Watch the hands-on video 📹](https://digibp.github.io/images/wiki/hands-on-workflow-new/pizza-service-6.mp4)
+
+Finally, extend the process model to represent the participants involved in the pizza service.
+
+Add a **Pizza Service** pool and divide it into appropriate lanes for the internal roles. Move the existing activities into the corresponding lanes.
+
+Add a separate collapsed **Customer** pool and use message flows to illustrate the interaction between the customer and the pizza service.
+
+![](https://digibp.github.io/images/wiki/hands-on-workflow-new/pizza-service-6.png)
+
+Remember:
+
+- **Sequence flows** describe the execution order within one process.
+- **Message flows** describe communication between different participants or pools.
+- **Lanes** can be used to show responsibilities within a participant.
+
+The resulting collaboration diagram should make both the process flow and the organizational responsibilities easier to understand.
+
+#### Questions:
+
+- What is the difference between a pool and a lane?
+- Why can message flows connect pools, but not activities within the same pool?
+- Which aspects of the model describe execution logic, and which mainly improve organizational readability?
