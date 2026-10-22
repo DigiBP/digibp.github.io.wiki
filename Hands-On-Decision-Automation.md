@@ -48,6 +48,6 @@ Finally, it is a matter of creating a Camunda form. Here, you need to be consist
 ## 6. Optional Decision Table with FEEL
 [Watch the hands-on video 📹](https://digibp.github.io/images/wiki/hands-on-decision-automation/6_DMN_Decision_Dish_FEEL.mp4)
 
-This optional last step shows how FEEL and an “input variable” (guestsWithKids) can be used in cells to define more complex rules.
+This optional last step shows how FEEL and an “input variable” (guests) can be used in cells to define more complex rules.
 
 ![](https://digibp.github.io/images/wiki/hands-on-decision-automation/6_DMN_Decision_Dish_FEEL.png)
